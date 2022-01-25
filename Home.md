@@ -41,6 +41,11 @@ mkdir -p ~/Developer/_dados
  git clone https://gitlab.tjpa.jus.br/administracao-de-dados/marcuswilliam.git
  ```
 
+- SQLDeveloper
+    - Conexoes
+    - relatórios
+
+
 ## Github
 - [learning](https://github.com/marcuswlima/learning)  
 ```
@@ -83,7 +88,7 @@ $ rpm -Uvh datamodeler-21.4.1*
 ### SQLDeveloper
 
 1. Download Java SE Development Kit 11.0.14 [aqui](https://www.oracle.com/java/technologies/downloads/#java11)
-1. Download SQL Developer Data Modeler [aqui](https://www.oracle.com/tools/downloads/sqldev-downloads.html)
+1. Download SQL Developer [aqui](https://www.oracle.com/tools/downloads/sqldev-downloads.html)
 
 ```
 $ rpm -Uvh jdk-11.0.14*
@@ -93,12 +98,7 @@ $ rpm -Uvh sqldeveloper-21.4.1*
 
 ### ODI
 
-- [SQLDeveloper](https://www.oracle.com/tools/downloads/sqldev-downloads.html)
-    - Conexoes
-    - relatóirios
- - [ODI](https://www.oracle.com/middleware/technologies/data-integrator-downloads.html)
-
-# Developer
+# Developer Tools
 - [VSCode](https://code.visualstudio.com/download)
 - [PyCharm](https://www.jetbrains.com/pycharm/download/#section=linux)
 
