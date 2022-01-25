@@ -87,7 +87,7 @@ $ rpm -Uvh datamodeler-21.4.1*
 
 ```
 $ rpm -Uvh jdk-11.0.14*
-$ rpm -Uvh datamodeler-21.4.1*
+$ rpm -Uvh sqldeveloper-21.4.1*
 ```
 
 
