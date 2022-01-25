@@ -49,7 +49,8 @@ git clone https://github.com/marcuswlima/learning.git
 ```
 
 # Oracle
- - [SQLcl](https://www.oracle.com/tools/downloads/sqlcl-downloads.html)  
+### [SQLcl](https://www.oracle.com/tools/downloads/sqlcl-downloads.html)  
+
 ```
 ### Download
 cd ~/Downloads
@@ -70,16 +71,29 @@ Type=Application
 Path=/home/marcus/Developer/TJPA/marcuswilliam/work_sqlplus
 ```
 
-- [DataModeler](https://www.oracle.com/tools/downloads/sql-data-modeler-downloads.html)
+### DataModeler
+
+1. Download Java SE Development Kit 11.0.14 [aqui](https://www.oracle.com/java/technologies/downloads/#java11)
+1. Download SQL Developer Data Modeler [aqui](https://www.oracle.com/tools/downloads/sql-data-modeler-downloads.html)
+```
+$ rpm -Uvh jdk-11.0.14*
+$ rpm -Uvh datamodeler-21.4.1*
 
 ```
-### Download
-cd ~/Downloads
-wget https://download.oracle.com/otn/java/datamodeler/datamodeler-21.4.1.349.1605-1.noarch.rpm
+### SQLDeveloper
+
+1. Download Java SE Development Kit 11.0.14 [aqui](https://www.oracle.com/java/technologies/downloads/#java11)
+1. Download SQL Developer Data Modeler [aqui](https://www.oracle.com/tools/downloads/sqldev-downloads.html)
+
+```
+$ rpm -Uvh jdk-11.0.14*
+$ rpm -Uvh datamodeler-21.4.1*
 ```
 
 
- - [SQLDeveloper](https://www.oracle.com/tools/downloads/sqldev-downloads.html)
+### ODI
+
+- [SQLDeveloper](https://www.oracle.com/tools/downloads/sqldev-downloads.html)
     - Conexoes
     - relatóirios
  - [ODI](https://www.oracle.com/middleware/technologies/data-integrator-downloads.html)
