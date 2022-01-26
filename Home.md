@@ -98,6 +98,9 @@ $ rpm -Uvh sqldeveloper-21.4.1*
 
 ### ODI
 
+1. Download Oracle Data Integrato [aqui](https://www.oracle.com/middleware/technologies/data-integrator-downloads.html)
+
+
 # Developer Tools
 - [VSCode](https://code.visualstudio.com/download)
 - [PyCharm](https://www.jetbrains.com/pycharm/download/#section=linux)
