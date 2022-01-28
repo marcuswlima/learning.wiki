@@ -19,17 +19,27 @@ apt-get update
 sudo apt install default-jre
 ```
 
+# VPNC
 
-
-# Projetos
-
-## Ambiente
 ```
 mkdir -p ~/Developer/TJPA
 mkdir -p ~/Developer/_dados
 ```
 
-## TJPA
+
+# Projetos
+
+```
+mkdir -p ~/Developer/_dados
+```
+
+
+### TJPA
+
+```
+mkdir -p ~/Developer/TJPA
+```
+
  - [Datawarehouse](https://gitlab.tjpa.jus.br/administracao-de-dados/datawarehouse.git)   
  ```
  cd ~/Developer/TJPA  
@@ -46,7 +56,7 @@ mkdir -p ~/Developer/_dados
     - relatórios
 
 
-## Github
+### Github
 - [learning](https://github.com/marcuswlima/learning)  
 ```
 cd ~/Developer/
