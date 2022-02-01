@@ -65,21 +65,23 @@ git clone https://github.com/marcuswlima/learning.git
 
 # Oracle
 ## [SQLcl](https://www.oracle.com/tools/downloads/sqlcl-downloads.html)  
+### Requirements
+- [Java 11](https://www.oracle.com/java/technologies/downloads/#java11)
+### Install 
 
 ```
 ### Download
 cd ~/Downloads
-wget https://download.oracle.com/otn_software/java/sqldeveloper/sqlcl-21.4.0.348.1716.zip
-
 wget https://download.oracle.com/otn_software/java/sqldeveloper/sqlcl-latest.zip
 
 ### Instalação
 cd /opt
-sudo unzip ~/Downloads/sqlcl-21.4.0.348.1716.zip
+sudo unzip ~/Downloads/sqlcl-latest.zip
 sudo ln -s /opt/sqlcl/bin/sql /usr/local/bin/sqlcl
+```
 
-### desktop shortcut 
-#sqlcl.desktop
+### desktop.sqlcl
+```
 [Desktop Entry]
 Name=Oracle SQLcl
 Exec=/usr/local/bin/sqlcl /nolog
@@ -88,17 +90,28 @@ Type=Application
 Path=/home/marcus/Developer/TJPA/marcuswilliam/work_sqlplus
 ```
 
-### DataModeler
 
+## DataModeler
+
+### Requirements
+- [Java 11](https://www.oracle.com/java/technologies/downloads/#java11)
+
+
+### Steps
 1. Download Java SE Development Kit 11.0.14 [aqui](https://www.oracle.com/java/technologies/downloads/#java11)
 1. Download SQL Developer Data Modeler [aqui](https://www.oracle.com/tools/downloads/sql-data-modeler-downloads.html)
+
 ```
 $ rpm -Uvh jdk-11.0.14*
 $ rpm -Uvh datamodeler-21.4.1*
 
 ```
-### SQLDeveloper
+## SQLDeveloper
 
+### Requirements
+- [Java 11](https://www.oracle.com/java/technologies/downloads/#java11)
+
+### Steps
 1. Download Java SE Development Kit 11.0.14 [aqui](https://www.oracle.com/java/technologies/downloads/#java11)
 1. Download SQL Developer [aqui](https://www.oracle.com/tools/downloads/sqldev-downloads.html)
 
@@ -108,9 +121,9 @@ $ rpm -Uvh sqldeveloper-21.4.1*
 ```
 
 
-### ODI
+## ODI
 
-1. Download Oracle Data Integrato [aqui](https://www.oracle.com/middleware/technologies/data-integrator-downloads.html)
+1. Download Oracle Data Integrator [aqui](https://www.oracle.com/middleware/technologies/data-integrator-downloads.html)
 
 
 # Developer Tools
