@@ -86,9 +86,9 @@ sudo unzip ~/Downloads/sqlcl-latest.zip
 sudo ln -s /opt/sqlcl/bin/sql /usr/local/bin/sqlcl
 ```
 
-### desktop.sqlcl
+### sqlcl.desktop
 ```
-cat <<EOF > /usr/share/applications/desktop.sqlcl
+cat <<EOF > /usr/share/applications/sqlcl.desktop
 [Desktop Entry]
 Name=Oracle SQLcl
 Exec=/usr/local/bin/sqlcl /nolog
