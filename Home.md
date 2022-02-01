@@ -64,12 +64,14 @@ git clone https://github.com/marcuswlima/learning.git
 ```
 
 # Oracle
-### [SQLcl](https://www.oracle.com/tools/downloads/sqlcl-downloads.html)  
+## [SQLcl](https://www.oracle.com/tools/downloads/sqlcl-downloads.html)  
 
 ```
 ### Download
 cd ~/Downloads
 wget https://download.oracle.com/otn_software/java/sqldeveloper/sqlcl-21.4.0.348.1716.zip
+
+wget https://download.oracle.com/otn_software/java/sqldeveloper/sqlcl-latest.zip
 
 ### Instalação
 cd /opt
