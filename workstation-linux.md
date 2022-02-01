@@ -65,8 +65,14 @@ git clone https://github.com/marcuswlima/learning.git
 
 # Oracle
 ## [SQLcl](https://www.oracle.com/tools/downloads/sqlcl-downloads.html)  
-### Requirements
+
+### Requeriments
 - [Java 11](https://www.oracle.com/java/technologies/downloads/#java11)
+
+```
+$ rpm -Uvh jdk-11.0.14*
+```
+
 ### Install 
 
 ```
