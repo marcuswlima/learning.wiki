@@ -66,11 +66,11 @@ git clone https://github.com/marcuswlima/learning.git
 # Oracle
 ## [SQLcl](https://www.oracle.com/tools/downloads/sqlcl-downloads.html)  
 
-### Requeriments
+### Requirements
 - [Java 11](https://www.oracle.com/java/technologies/downloads/#java11)
 
 ```
-$ rpm -Uvh jdk-11.0.14*
+$ sudo rpm -ivh jdk-11.0.14*
 ```
 
 ### Install 
@@ -88,12 +88,14 @@ sudo ln -s /opt/sqlcl/bin/sql /usr/local/bin/sqlcl
 
 ### desktop.sqlcl
 ```
+cat <<EOF > /usr/share/applications/desktop.sqlcl
 [Desktop Entry]
 Name=Oracle SQLcl
 Exec=/usr/local/bin/sqlcl /nolog
 Terminal=true
 Type=Application
 Path=/home/marcus/Developer/TJPA/marcuswilliam/work_sqlplus
+EOF
 ```
 
 
