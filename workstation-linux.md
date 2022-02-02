@@ -184,6 +184,11 @@ $ sudo rpm -ivh code-1.63.2-1639562596.el7.x86_64.rpm
 ## PyCharm
 Download [aqui](https://www.jetbrains.com/pycharm/download/#section=linux)
 
+```
+$ sudo tar -xvzf pycharm-community-2021.3.2.tar.gz -C /opt
+```
+
+
 # Officce
 - [LibreOfficce](https://www.libreoffice.org/download/download/)
 # Internet
