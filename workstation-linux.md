@@ -55,11 +55,6 @@ mkdir -p ~/Developer/TJPA
  git clone https://gitlab.tjpa.jus.br/administracao-de-dados/marcuswilliam.git
  ```
 
-- SQLDeveloper
-    - Conexoes
-    - relatórios
-
-
 ## Github
 - [learning](https://github.com/marcuswlima/learning)  
 ```
