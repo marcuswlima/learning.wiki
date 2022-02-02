@@ -133,6 +133,21 @@ $ sudo rpm -ivh jdk-11.0.14*
 $ rpm -Uvh sqldeveloper-21.4.1*
 ```
 
+<p>
+<details>
+<summary> Restore TJPA Elements </summary>
+
+```
+## Connections
+
+## Reports
+cp -v ~/Developer/TJPA/marcuswilliam/OracleSQLDeveloper/UserReports.xml .sqldeveloper/
+
+```
+
+</details>
+</p>
+
 
 ## Oracle Data Integrator 11gR1 (11.1.1.9.0)
 
