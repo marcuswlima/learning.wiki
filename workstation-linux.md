@@ -203,6 +203,8 @@ sudo cat <<EOF > /usr/share/applications/pycharm.desktop
   Type=Application
   StartupNotify=true
 EOF
+
+$ sudo ln -s /opt/pycharm-community-2021.3.2/bin/pycharm.sh /usr/local/bin/pycharm
 ```
 
 # Officce
