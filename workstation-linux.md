@@ -182,12 +182,28 @@ $ sudo rpm -ivh code-1.63.2-1639562596.el7.x86_64.rpm
 ```
 
 ## PyCharm
+
+### Install 
+
 Download [aqui](https://www.jetbrains.com/pycharm/download/#section=linux)
 
 ```
 $ sudo tar -xvzf pycharm-community-2021.3.2.tar.gz -C /opt
 ```
 
+### pycharm.desktop
+```
+sudo cat <<EOF > /usr/share/applications/pycharm.desktop
+  [Desktop Entry]
+  Name=PyCharm
+  Comment=PyCharm 2121.2.1 (Community Edition)
+  GenericName=Python Tool
+  Exec=/usr/local/bin/pycharm
+  Icon=/opt/pycharm-community-2021.3.2/bin/pycharm.png
+  Type=Application
+  StartupNotify=true
+EOF
+```
 
 # Officce
 - [LibreOfficce](https://www.libreoffice.org/download/download/)
