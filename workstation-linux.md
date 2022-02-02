@@ -173,8 +173,16 @@ $ ./runInstaller -jreLoc /usr/java/jdk-11.0.14/
 ```
 
 # Developer Tools
-- [VSCode](https://code.visualstudio.com/download)
-- [PyCharm](https://www.jetbrains.com/pycharm/download/#section=linux)
+## VSCode
+
+Download [aqui](https://code.visualstudio.com/download)
+
+```
+$ sudo rpm -ivh code-1.63.2-1639562596.el7.x86_64.rpm
+```
+
+## PyCharm
+Download [aqui](https://www.jetbrains.com/pycharm/download/#section=linux)
 
 # Officce
 - [LibreOfficce](https://www.libreoffice.org/download/download/)
