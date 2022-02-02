@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 # Git
 
 RPM-like
@@ -133,21 +135,25 @@ $ sudo rpm -ivh jdk-11.0.14*
 $ rpm -Uvh sqldeveloper-21.4.1*
 ```
 
-<p>
-<details>
-<summary> Restore TJPA Elements </summary>
+### Restore TJPA Elements 
+
+#### 1. Git pull
+
+Providenciar `git pull` do projeto marcuswilliam@gitlab.tjpa.jus.br
+
+#### 2. Connections 
+
+| Step | Screnn Title | Action |
+| --| -- | -- | 
+| 1 | Destilation File |/home/marcus/Developer/TJPA/marcuswilliam/OracleSQLDeveloper/conections.json|
+| 2 | Password Handing | Encripton Key: oracle
+| 3 | Select Connectios| Select all
+
+#### 3. User Defined Reports
 
 ```
-## Connections
-
-## Reports
 cp -v ~/Developer/TJPA/marcuswilliam/OracleSQLDeveloper/UserReports.xml .sqldeveloper/
-
 ```
-
-</details>
-</p>
-
 
 ## Oracle Data Integrator 11gR1 (11.1.1.9.0)
 
