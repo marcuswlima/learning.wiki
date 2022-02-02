@@ -196,7 +196,7 @@ $ sudo tar -xvzf pycharm-community-2021.3.2.tar.gz -C /opt
 sudo cat <<EOF > /usr/share/applications/pycharm.desktop
   [Desktop Entry]
   Name=PyCharm
-  Comment=PyCharm 2121.2.1 (Community Edition)
+  Comment=PyCharm 2121.3.2 (Community Edition)
   GenericName=Python Tool
   Exec=/usr/local/bin/pycharm
   Icon=/opt/pycharm-community-2021.3.2/bin/pycharm.png
