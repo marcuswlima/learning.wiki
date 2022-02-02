@@ -11,20 +11,22 @@ apt-get update
 apt-get install git
 ```
 
-# Java
-
-Debian-like
-```
-apt-get update
-sudo apt install default-jre
-```
-
 # VPNC
+
+## Install
 
 ```
 mkdir -p ~/Developer/TJPA
 mkdir -p ~/Developer/_dados
 ```
+
+## TJPA
+
+| IPSec | Value | 
+| --| -- | 
+| address | vpn-covid19.tjpa.jus.br
+|  ID | tjpa|
+|  secret | tribunal
 
 
 # Projetos
@@ -34,7 +36,7 @@ mkdir -p ~/Developer/_dados
 ```
 
 
-### TJPA
+## TJPA
 
 ```
 mkdir -p ~/Developer/TJPA
@@ -56,7 +58,7 @@ mkdir -p ~/Developer/TJPA
     - relatórios
 
 
-### Github
+## Github
 - [learning](https://github.com/marcuswlima/learning)  
 ```
 cd ~/Developer/
