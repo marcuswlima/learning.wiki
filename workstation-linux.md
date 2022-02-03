@@ -76,6 +76,8 @@ $ git clone https://github.com/marcuswlima/learning.wiki.git
 
 ```
 $ sudo rpm -ivh jdk-11.0.14*
+
+$ sudo dpkg -i jdk-11.0*
 ```
 
 ### Install 
