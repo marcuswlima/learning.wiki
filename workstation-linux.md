@@ -2,13 +2,12 @@
 
 ## Git
 
-RPM-like
 ```
+### rpm 
 $ sudo yum search git
 $ sudo yum install git
-```
-Apt-like
-```
+
+### apt
 $ sudo apt-get update
 $ sudo apt-get install git
 ```
@@ -37,8 +36,10 @@ $ sudo apt-get install vpnc
 Download [aqui](https://www.oracle.com/java/technologies/downloads/#java11)
 
 ```
+### rpm 
 $ sudo rpm -ivh jdk-11.0.14*
 
+### apt
 $ sudo dpkg -i jdk-11.0*
 
 export JAVA_HOME=/usr/lib/jvm/jdk-11.0.12/
