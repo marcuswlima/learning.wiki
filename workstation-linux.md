@@ -22,7 +22,7 @@ mkdir -p ~/Developer/TJPA
 mkdir -p ~/Developer/_dados
 ```
 
-### TJPA
+### Acessing TJPA
 
 | IPSec | Value | 
 | --| -- | 
@@ -31,7 +31,7 @@ mkdir -p ~/Developer/_dados
 |  secret | tribunal
 
 
-# Projetos
+# Projects
 
 ## TJPA
 
@@ -67,7 +67,7 @@ cd ~/Developer/github
 git clone https://github.com/marcuswlima/learning.wiki.git
 ```
 
-# Oracle
+# Oracle Products
 ## [SQLcl](https://www.oracle.com/tools/downloads/sqlcl-downloads.html)  
 
 ### Requirements
@@ -98,7 +98,6 @@ cat <<EOF > /usr/share/applications/sqlcl.desktop
   Exec=/usr/local/bin/sqlcl /nolog
   Terminal=true
   Type=Application
-  Path=/home/marcus/Developer/TJPA/marcuswilliam/work_sqlplus
 EOF
 ```
 
