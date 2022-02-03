@@ -4,13 +4,13 @@
 
 RPM-like
 ```
-yum search git
-yum install git
+$ sudo yum search git
+$ sudo yum install git
 ```
 Debian-like
 ```
-apt-get update
-apt-get install git
+$ sudo apt-get update
+$ sudo apt-get install git
 ```
 
 ## VPNC
@@ -36,18 +36,18 @@ mkdir -p ~/Developer/_dados
 ## TJPA
 
 ```
-mkdir -p ~/Developer/TJPA
+$ mkdir -p ~/Developer/TJPA
 ```
 
  - [Datawarehouse](https://gitlab.tjpa.jus.br/administracao-de-dados/datawarehouse.git)   
  ```
- cd ~/Developer/TJPA  
- git clone https://gitlab.tjpa.jus.br/administracao-de-dados/datawarehouse.git
+ $ cd ~/Developer/TJPA  
+ $ git clone https://gitlab.tjpa.jus.br/administracao-de-dados/datawarehouse.git
  ```  
  - [marcuswilliam](https://gitlab.tjpa.jus.br/administracao-de-dados/marcuswilliam.git)   
  ```
- cd ~/Developer/TJPA
- git clone https://gitlab.tjpa.jus.br/administracao-de-dados/marcuswilliam.git
+ $ cd ~/Developer/TJPA
+ $ git clone https://gitlab.tjpa.jus.br/administracao-de-dados/marcuswilliam.git
  ```
 
 ## Github
@@ -57,14 +57,14 @@ $ mkdir -p ~/Developer/github
 
 - [learning](https://github.com/marcuswlima/learning)  
 ```
-cd ~/Developer/github
-git clone https://github.com/marcuswlima/learning.git
+$ cd ~/Developer/github
+$ git clone https://github.com/marcuswlima/learning.git
 ```
 
 - [learning.wiki](https://github.com/marcuswlima/learning/wiki)  
 ```
-cd ~/Developer/github
-git clone https://github.com/marcuswlima/learning.wiki.git
+$ cd ~/Developer/github
+$ git clone https://github.com/marcuswlima/learning.wiki.git
 ```
 
 # Oracle Products
@@ -81,18 +81,18 @@ $ sudo rpm -ivh jdk-11.0.14*
 
 ```
 ### Download
-cd ~/Downloads
-wget https://download.oracle.com/otn_software/java/sqldeveloper/sqlcl-latest.zip
+$ cd ~/Downloads
+$ wget https://download.oracle.com/otn_software/java/sqldeveloper/sqlcl-latest.zip
 
 ### Instalação
-cd /opt
-sudo unzip ~/Downloads/sqlcl-latest.zip
-sudo ln -s /opt/sqlcl/bin/sql /usr/local/bin/sqlcl
+$ cd /opt
+$ sudo unzip ~/Downloads/sqlcl-latest.zip
+$ sudo ln -s /opt/sqlcl/bin/sql /usr/local/bin/sqlcl
 ```
 
 ### sqlcl.desktop
 ```
-cat <<EOF > /usr/share/applications/sqlcl.desktop
+# cat << EOF > /usr/share/applications/sqlcl.desktop
   [Desktop Entry]
   Name=Oracle SQLcl
   Exec=/usr/local/bin/sqlcl /nolog
@@ -116,7 +116,7 @@ $ sudo rpm -ivh jdk-11.0.14*
 - Download SQL Developer Data Modeler [aqui](https://www.oracle.com/tools/downloads/sql-data-modeler-downloads.html)
 
 ```
-$ rpm -Uvh datamodeler-21.4.1*
+$ sudo rpm -Uvh datamodeler-21.4.1*
 ```
 ## SQLDeveloper
 
@@ -131,7 +131,7 @@ $ sudo rpm -ivh jdk-11.0.14*
 - Download SQL Developer [aqui](https://www.oracle.com/tools/downloads/sqldev-downloads.html)
 
 ```
-$ rpm -Uvh sqldeveloper-21.4.1*
+$ sudo rpm -Uvh sqldeveloper-21.4.1*
 ```
 
 ### Restore TJPA Elements 
@@ -151,7 +151,7 @@ Providenciar `git pull` do projeto marcuswilliam@gitlab.tjpa.jus.br
 #### 3. User Defined Reports
 
 ```
-cp -v ~/Developer/TJPA/marcuswilliam/OracleSQLDeveloper/UserReports.xml .sqldeveloper/
+$ cp -v ~/Developer/TJPA/marcuswilliam/OracleSQLDeveloper/UserReports.xml .sqldeveloper/
 ```
 
 ## Oracle Data Integrator 11gR1 (11.1.1.9.0)
@@ -201,7 +201,7 @@ $ sudo tar -xvzf pycharm-community-2021.3.2.tar.gz -C /opt
 
 ### pycharm.desktop
 ```
-# sudo cat << EOF > /usr/share/applications/pycharm.desktop
+# cat << EOF > /usr/share/applications/pycharm.desktop
   [Desktop Entry]
   Name=PyCharm
   Comment=PyCharm 2121.3.2 (Community Edition)
