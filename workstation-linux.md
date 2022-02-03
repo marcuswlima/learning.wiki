@@ -175,10 +175,14 @@ $ ./runInstaller -jreLoc /usr/java/jdk-11.0.14/
 # Developer Tools
 ## VSCode
 
-Download [aqui](https://code.visualstudio.com/download)
-
 ```
-$ sudo rpm -ivh code-1.63.2-1639562596.el7.x86_64.rpm
+## Adding repository
+$ sudo rpm --import https://packages.microsoft.com/keys/microsoft.asc
+$ sudo sh -c 'echo -e "[code]\nname=Visual Studio Code\nbaseurl=https://packages.microsoft.com/yumrepos/vscode\nenabled=1\ngpgcheck=1\ngpgkey=https://packages.microsoft.com/keys/microsoft.asc" > /etc/yum.repos.d/vscode.repo'
+
+## Update cache and install
+$ dnf check-update
+$ sudo dnf install code
 ```
 
 ## PyCharm
