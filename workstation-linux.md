@@ -7,7 +7,7 @@ RPM-like
 $ sudo yum search git
 $ sudo yum install git
 ```
-Debian-like
+Apt-like
 ```
 $ sudo apt-get update
 $ sudo apt-get install git
@@ -17,9 +17,10 @@ $ sudo apt-get install git
 
 ### Install
 
+Apt-like
 ```
-mkdir -p ~/Developer/TJPA
-mkdir -p ~/Developer/_dados
+$ sudo apt-get update
+$ sudo apt-get install vpnc
 ```
 
 ### Acessing TJPA
