@@ -1,6 +1,6 @@
-[[_TOC_]]
+# Primary Tools
 
-# Git
+## Git
 
 RPM-like
 ```
@@ -13,16 +13,16 @@ apt-get update
 apt-get install git
 ```
 
-# VPNC
+## VPNC
 
-## Install
+### Install
 
 ```
 mkdir -p ~/Developer/TJPA
 mkdir -p ~/Developer/_dados
 ```
 
-## TJPA
+### TJPA
 
 | IPSec | Value | 
 | --| -- | 
@@ -32,11 +32,6 @@ mkdir -p ~/Developer/_dados
 
 
 # Projetos
-
-```
-mkdir -p ~/Developer/_dados
-```
-
 
 ## TJPA
 
@@ -56,10 +51,20 @@ mkdir -p ~/Developer/TJPA
  ```
 
 ## Github
+```
+$ mkdir -p ~/Developer/github
+```
+
 - [learning](https://github.com/marcuswlima/learning)  
 ```
-cd ~/Developer/
+cd ~/Developer/github
 git clone https://github.com/marcuswlima/learning.git
+```
+
+- [learning.wiki](https://github.com/marcuswlima/learning/wiki)  
+```
+cd ~/Developer/github
+git clone https://github.com/marcuswlima/learning.wiki.git
 ```
 
 # Oracle
@@ -197,7 +202,7 @@ $ sudo tar -xvzf pycharm-community-2021.3.2.tar.gz -C /opt
 
 ### pycharm.desktop
 ```
-sudo cat <<EOF > /usr/share/applications/pycharm.desktop
+# sudo cat << EOF > /usr/share/applications/pycharm.desktop
   [Desktop Entry]
   Name=PyCharm
   Comment=PyCharm 2121.3.2 (Community Edition)
