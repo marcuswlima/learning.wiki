@@ -32,6 +32,19 @@ $ sudo apt-get install vpnc
 |  secret | tribunal
 
 
+## Java SE Development Kit 11.0.14
+
+Download [aqui](https://www.oracle.com/java/technologies/downloads/#java11)
+
+```
+$ sudo rpm -ivh jdk-11.0.14*
+
+$ sudo dpkg -i jdk-11.0*
+
+export JAVA_HOME=/usr/lib/jvm/jdk-11.0.12/
+export PATH=$PATH:$JAVA_HOME/bin
+```
+
 # Projects
 
 ## TJPA
@@ -69,16 +82,11 @@ $ git clone https://github.com/marcuswlima/learning.wiki.git
 ```
 
 # Oracle Products
+
 ## [SQLcl](https://www.oracle.com/tools/downloads/sqlcl-downloads.html)  
 
 ### Requirements
-- [Java 11](https://www.oracle.com/java/technologies/downloads/#java11)
-
-```
-$ sudo rpm -ivh jdk-11.0.14*
-
-$ sudo dpkg -i jdk-11.0*
-```
+- JDK 11
 
 ### Install 
 
@@ -113,12 +121,7 @@ EOF
 ## DataModeler
 
 ### Requirements
-- [Java 11](https://www.oracle.com/java/technologies/downloads/#java11)
-
-```
-$ sudo rpm -ivh jdk-11.0.14*
-```
-
+- JDK 11
 
 ### Install 
 - Download SQL Developer Data Modeler [aqui](https://www.oracle.com/tools/downloads/sql-data-modeler-downloads.html)
@@ -129,11 +132,7 @@ $ sudo rpm -Uvh datamodeler-21.4.1*
 ## SQLDeveloper
 
 ### Requirements
-- [Java 11](https://www.oracle.com/java/technologies/downloads/#java11)
-
-```
-$ sudo rpm -ivh jdk-11.0.14*
-```
+- JDK 11
 
 ### Install 
 - Download SQL Developer [aqui](https://www.oracle.com/tools/downloads/sqldev-downloads.html)
