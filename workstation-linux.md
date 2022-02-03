@@ -89,6 +89,10 @@ $ wget https://download.oracle.com/otn_software/java/sqldeveloper/sqlcl-latest.z
 $ cd /opt
 $ sudo unzip ~/Downloads/sqlcl-latest.zip
 $ sudo ln -s /opt/sqlcl/bin/sql /usr/local/bin/sqlcl
+
+### Icon
+$ cp ~/Developer/github/learning.wiki/arquivos/sqlcl.jpg /opt/sqlcl/
+
 ```
 
 ### sqlcl.desktop
@@ -98,6 +102,7 @@ $ sudo ln -s /opt/sqlcl/bin/sql /usr/local/bin/sqlcl
   Name=Oracle SQLcl
   Exec=/usr/local/bin/sqlcl /nolog
   Terminal=true
+  Icon=/opt/sqlcl/sqlcl.jpg
   Type=Application
 EOF
 ```
