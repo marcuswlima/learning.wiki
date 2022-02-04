@@ -142,12 +142,25 @@ EOF
 ### Requirements
 - JDK 11
 
-### Install 
+### Download
 - Download SQL Developer Data Modeler [aqui](https://www.oracle.com/tools/downloads/sql-data-modeler-downloads.html)
 
+
+### Install from RPM
 ```
 $ sudo rpm -Uvh datamodeler-21.4.1*
 ```
+
+
+### Install from RPM
+```
+### Baixar o arquivo .rpm
+$ sudo apt-get install alien  # para traduzir pacote .rpm -> .deb
+$ sudo alien datamodeler*
+$ sudo dpkg -i datamodeler*
+```
+
+
 ## SQLDeveloper
 
 ### Requirements
