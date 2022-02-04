@@ -170,9 +170,9 @@ Novo conteúdo para `/opt/sqldeveloper/sqldeveloper.sh`
 /opt/sqldeveloper/sqldeveloper/bin/sqldeveloper $*
 ```
 
-sqlcl.desktop
+sqldeveloper.desktop
 ```
-# cat << EOF > /usr/share/applications/sqlcl.desktop
+# cat << EOF > /usr/share/applications/sqldeveloper.desktop
 [Desktop Entry]
   Name=Oracle SQL Developer
   Comment=SQL Developer from Oracle
