@@ -147,16 +147,30 @@ $ sudo rpm -Uvh datamodeler-21.4.1*
 ### Requirements
 - JDK 11
 
-### Install 
+### Download 
 - Download SQL Developer [aqui](https://www.oracle.com/tools/downloads/sqldev-downloads.html)
+
+### Install from RPM
 
 ```
 $ sudo rpm -Uvh sqldeveloper-21.4.1*
+```
 
+### Install from Others Plataforms
+
+```
 $ cd /opt
 $ sudo unzip sqldeveloper-*
 $ sudo ln -s /opt/sqldeveloper/sqldeveloper.sh /usr/local/bin/sqldeveloper
 ```
+
+
+Novo conteúdo para `/opt/sqldeveloper/sqldeveloper.sh`
+```
+#!/bin/bash
+/opt/sqldeveloper/sqldeveloper/bin/sqldeveloper $*
+```
+
 
 ### Restore TJPA Elements 
 
