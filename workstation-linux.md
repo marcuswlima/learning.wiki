@@ -5,6 +5,10 @@
 $ sudo dnf install fedora-workstation-repositories
 $ sudo dnf config-manager --set-enabled google-chrome
 $ sudo dnf install google-chrome-stable
+
+$ wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+$ sudo dpkg -i google-chrome-stable_current_amd64.deb
+
 ```
 
 
