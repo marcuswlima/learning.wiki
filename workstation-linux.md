@@ -164,11 +164,25 @@ $ sudo unzip sqldeveloper-*
 $ sudo ln -s /opt/sqldeveloper/sqldeveloper.sh /usr/local/bin/sqldeveloper
 ```
 
-
 Novo conteúdo para `/opt/sqldeveloper/sqldeveloper.sh`
 ```
 #!/bin/bash
 /opt/sqldeveloper/sqldeveloper/bin/sqldeveloper $*
+```
+
+sqlcl.desktop
+```
+# cat << EOF > /usr/share/applications/sqlcl.desktop
+[Desktop Entry]
+  Name=Oracle SQL Developer
+  Comment=SQL Developer from Oracle
+  GenericName=SQL Tool
+  Exec=/usr/local/bin/sqldeveloper
+  Icon=/opt/sqldeveloper/icon.png
+  Type=Application
+  StartupNotify=true
+  Categories=Utility;Oracle;Development;SQL;
+EOF
 ```
 
 
