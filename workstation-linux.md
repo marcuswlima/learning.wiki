@@ -155,6 +155,7 @@ $ sudo rpm -Uvh sqldeveloper-21.4.1*
 
 $ cd /opt
 $ sudo unzip sqldeveloper-*
+$ sudo ln -s /opt/sqldeveloper/sqldeveloper.sh /usr/local/bin/sqldeveloper
 ```
 
 ### Restore TJPA Elements 
