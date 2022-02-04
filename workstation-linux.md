@@ -196,14 +196,14 @@ Providenciar `git pull` do projeto marcuswilliam@gitlab.tjpa.jus.br
 
 | Step | Screnn Title | Action |
 | --| -- | -- | 
-| 1 | Destilation File |/home/marcus/Developer/TJPA/marcuswilliam/OracleSQLDeveloper/conections.json|
+| 1 | Destilation File |/home/marcus/Developer/TJPA/marcuswilliam/OracleSQLDeveloper/connections.json|
 | 2 | Password Handing | Encripton Key: oracle
 | 3 | Select Connectios| Select all
 
 #### 3. User Defined Reports
 
 ```
-$ cp -v ~/Developer/TJPA/marcuswilliam/OracleSQLDeveloper/UserReports.xml .sqldeveloper/
+$ cp -vf ~/Developer/TJPA/marcuswilliam/OracleSQLDeveloper/UserReports.xml .sqldeveloper/
 ```
 
 ## Oracle Data Integrator 11gR1 (11.1.1.9.0)
