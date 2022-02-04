@@ -146,13 +146,13 @@ EOF
 - Download SQL Developer Data Modeler [aqui](https://www.oracle.com/tools/downloads/sql-data-modeler-downloads.html)
 
 
-### Install from RPM
+### Install .rpm
 ```
 $ sudo rpm -Uvh datamodeler-21.4.1*
 ```
 
 
-### Install from RPM
+### Install .deb
 ```
 ### Baixar o arquivo .rpm
 $ sudo apt-get install alien  # para traduzir pacote .rpm -> .deb
