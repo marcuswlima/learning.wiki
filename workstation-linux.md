@@ -152,6 +152,9 @@ $ sudo rpm -Uvh datamodeler-21.4.1*
 
 ```
 $ sudo rpm -Uvh sqldeveloper-21.4.1*
+
+$ cd /opt
+$ sudo unzip sqldeveloper-*
 ```
 
 ### Restore TJPA Elements 
