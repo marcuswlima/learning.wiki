@@ -1,5 +1,13 @@
 # Primary Tools
 
+## Google Chrome
+```
+$ sudo dnf install fedora-workstation-repositories
+$ sudo dnf config-manager --set-enabled google-chrome
+$ sudo dnf install google-chrome-stable
+```
+
+
 ## Git
 
 ```
@@ -226,7 +234,6 @@ $ sudo ln -s /opt/pycharm-community-2021.3.2/bin/pycharm.sh /usr/local/bin/pycha
 # Officce
 - [LibreOfficce](https://www.libreoffice.org/download/download/)
 # Internet
-- Chrome
 - Thunderboard
 - FireFox
 ## Multmidia
