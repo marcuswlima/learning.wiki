@@ -1,3 +1,9 @@
+# TODO list
+1. VCode ubuntu
+1. Adicionar chamadas específicas no sqlcl e colocá-las como recuperação TJPA
+1. Instalação do `vpnc` para OracleLinux
+1. Data Modeler ñ RPM
+
 # Primary Tools
 
 ## Google Chrome
@@ -54,9 +60,8 @@ $ sudo rpm -ivh jdk-11.0.14*
 ### apt
 $ sudo dpkg -i jdk-11.0*
 
-export JAVA_HOME=/usr/lib/jvm/jdk-11.0.12/
-export PATH=$PATH:$JAVA_HOME/bin
 ```
+Adicionar ao arquivo `/etc/profile` a linha export `JAVA_HOME=/usr/lib/jvm/jdk-11/`
 
 # Projects
 
@@ -170,7 +175,7 @@ Novo conteúdo para `/opt/sqldeveloper/sqldeveloper.sh`
 /opt/sqldeveloper/sqldeveloper/bin/sqldeveloper $*
 ```
 
-sqldeveloper.desktop
+####  sqldeveloper.desktop
 ```
 # cat << EOF > /usr/share/applications/sqldeveloper.desktop
 [Desktop Entry]
