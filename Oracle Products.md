@@ -1,6 +1,10 @@
-## Java SE Development Kit 11.0.14
+# Java SE Development Kit 11.0.14
 
-Download [aqui](https://www.oracle.com/java/technologies/downloads/#java11)
+## Download
+
+- https://www.oracle.com/java/technologies/downloads/#java11
+
+## Instalação
 
 ```
 ### rpm 
@@ -10,6 +14,8 @@ $ sudo rpm -ivh jdk-11.0.14*
 $ sudo dpkg -i jdk-11.0*
 
 ```
+## Configuração
+
 Adicionar ao arquivo `/etc/profile` a linha export `JAVA_HOME=/usr/lib/jvm/jdk-11/`
 
 
