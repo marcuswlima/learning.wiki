@@ -97,29 +97,10 @@ $ git clone https://github.com/marcuswlima/learning.wiki.git
 
 - https://github.com/marcuswlima/learning/wiki/Oracle-Products#sqlcl
 
+
 ## DataModeler
 
-### Requirements
-- JDK 11
-
-### Download
-- Download SQL Developer Data Modeler [aqui](https://www.oracle.com/tools/downloads/sql-data-modeler-downloads.html)
-
-
-### Install .rpm
-```
-$ sudo rpm -Uvh datamodeler-21.4.1*
-```
-
-
-### Install .deb
-```
-### Baixar o arquivo .rpm
-$ sudo apt-get install alien  # para traduzir pacote .rpm -> .deb
-$ sudo alien datamodeler*
-$ sudo dpkg -i datamodeler*
-```
-
+- https://github.com/marcuswlima/learning/wiki/Oracle-Products#datamodeler
 
 ## SQLDeveloper
 
