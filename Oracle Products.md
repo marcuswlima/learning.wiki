@@ -55,3 +55,9 @@ $ systemctl stop mysqld
 ### Star/status/stop
 $ mysql -f -v -u root --password=M$ql1974 < script.sql > _script.log
 ```
+
+
+# MySQL Workbench
+
+
+# OracleXe
