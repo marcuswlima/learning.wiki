@@ -27,7 +27,12 @@ Adicionar ao arquivo `/etc/profile` a linha export `JAVA_HOME=/usr/lib/jvm/jdk-1
 ```
 $ sudo rpm -Uvh datamodeler-21.4.1*
 ```
+## Install .deb
 
+```
+$ sudo apt-get update 
+$ apt-get upgrade
+```
 
 # MySQL
 
