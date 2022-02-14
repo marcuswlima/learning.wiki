@@ -104,67 +104,8 @@ $ git clone https://github.com/marcuswlima/learning.wiki.git
 
 ## SQLDeveloper
 
-### Requirements
-- JDK 11
+- https://github.com/marcuswlima/learning/wiki/Oracle-Products#sqldeveloper
 
-### Download 
-- Download SQL Developer [aqui](https://www.oracle.com/tools/downloads/sqldev-downloads.html)
-
-### Install from RPM
-
-```
-$ sudo rpm -Uvh sqldeveloper-21.4.1*
-```
-
-### Install from Others Plataforms
-
-```
-$ cd /opt
-$ sudo unzip sqldeveloper-*
-$ sudo ln -s /opt/sqldeveloper/sqldeveloper.sh /usr/local/bin/sqldeveloper
-```
-
-Novo conteúdo para `/opt/sqldeveloper/sqldeveloper.sh`
-```
-#!/bin/bash
-/opt/sqldeveloper/sqldeveloper/bin/sqldeveloper $*
-```
-
-####  sqldeveloper.desktop
-```
-# cat << EOF > /usr/share/applications/sqldeveloper.desktop
-[Desktop Entry]
-  Name=Oracle SQL Developer
-  Comment=SQL Developer from Oracle
-  GenericName=SQL Tool
-  Exec=/usr/local/bin/sqldeveloper
-  Icon=/opt/sqldeveloper/icon.png
-  Type=Application
-  StartupNotify=true
-  Categories=Utility;Oracle;Development;SQL;
-EOF
-```
-
-
-### Restore TJPA Elements 
-
-#### 1. Git pull
-
-Providenciar `git pull` do projeto marcuswilliam@gitlab.tjpa.jus.br
-
-#### 2. Connections 
-
-| Step | Screnn Title | Action |
-| --| -- | -- | 
-| 1 | Destilation File |/home/marcus/Developer/TJPA/marcuswilliam/OracleSQLDeveloper/connections.json|
-| 2 | Password Handing | Encripton Key: oracle
-| 3 | Select Connectios| Select all
-
-#### 3. User Defined Reports
-
-```
-$ cp -vf ~/Developer/TJPA/marcuswilliam/OracleSQLDeveloper/UserReports.xml .sqldeveloper/
-```
 
 ## Oracle Data Integrator 11gR1 (11.1.1.9.0)
 
