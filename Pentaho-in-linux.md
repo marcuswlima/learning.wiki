@@ -33,18 +33,16 @@ $ sudo rpm -Uvh datamodeler-21.4.1*
 
 ## Downloading
 
-- Download MySQL [aqui](https://dev.mysql.com/downloads/)
+- https://dev.mysql.com/downloads/
+
+## APT Repository
+
+- https://dev.mysql.com/doc/mysql-apt-repo-quick-guide/en/
 
 
-## Adding the MySQL Yum Repository
-```
-$ sudo rpm -Uvh datamodeler-21.4.1*
-```
+## Yum Repository
 
-## 2.5.1 Installing MySQL on Linux Using the MySQL Yum Repository
-
-https://dev.mysql.com/doc/refman/8.0/en/linux-installation-yum-repo.html
-
+- https://dev.mysql.com/doc/refman/8.0/en/linux-installation-yum-repo.html
 
 ## Administração
 ```
