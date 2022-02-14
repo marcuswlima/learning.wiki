@@ -191,13 +191,10 @@ $ cp -vf ~/Developer/TJPA/marcuswilliam/OracleSQLDeveloper/UserReports.xml .sqld
 ## Requirements
 - [Java 11](https://www.oracle.com/java/technologies/downloads/#java11)
 
-```
-$ sudo rpm -ivh jdk-11.0.14*
-```
+## Download  
+- https://www.oracle.com/middleware/technologies/data-integrator-downloads.html
 
-
-## Install 
-- Download Oracle Data Integrator [aqui](https://www.oracle.com/middleware/technologies/data-integrator-downloads.html)
+## Instalação
 
 ```
 $ unzip ofm_odi_generic_11.1.1.9.0_disk1_1of2.zip
