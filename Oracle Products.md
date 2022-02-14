@@ -25,7 +25,7 @@ Adicionar ao arquivo `/etc/profile` a linha export `JAVA_HOME=/usr/lib/jvm/jdk-1
 - JDK 11
 
 ## Download
-- Download SQL Developer Data Modeler [aqui](https://www.oracle.com/tools/downloads/sql-data-modeler-downloads.html)
+- https://www.oracle.com/tools/downloads/sql-data-modeler-downloads.html
 
 
 ## Install .rpm
@@ -82,3 +82,41 @@ $ mysql -f -v -u root --password=M$ql1974 < script.sql > _script.log
 
 
 # OracleXe
+
+
+# SQLcl
+## Download
+- https://www.oracle.com/tools/downloads/sqlcl-downloads.html
+
+## Requirements
+- JDK 11
+
+## Install 
+
+```
+### Download
+$ cd ~/Downloads
+$ wget https://download.oracle.com/otn_software/java/sqldeveloper/sqlcl-latest.zip
+
+### Instalação
+$ cd /opt
+$ sudo unzip ~/Downloads/sqlcl-latest.zip
+$ sudo ln -s /opt/sqlcl/bin/sql /usr/local/bin/sqlcl
+
+### Icon
+$ cp ~/Developer/github/learning.wiki/arquivos/sqlcl.jpg /opt/sqlcl/
+
+```
+
+## sqlcl.desktop
+```
+# cat << EOF > /usr/share/applications/sqlcl.desktop
+  [Desktop Entry]
+  Name=Oracle SQLcl
+  Exec=/usr/local/bin/sqlcl /nolog
+  Terminal=true
+  Icon=/opt/sqlcl/sqlcl.jpg
+  Type=Application
+EOF
+```
+
