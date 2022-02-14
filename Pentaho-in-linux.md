@@ -19,40 +19,9 @@ Adicionar ao arquivo `/etc/profile` a linha export `JAVA_HOME=/usr/lib/jvm/jdk-1
 
 # MySQL
 
-## Downloading
-
-- https://dev.mysql.com/downloads/
-
-## APT Repository
-
-- https://dev.mysql.com/doc/mysql-apt-repo-quick-guide/en/
-
-
-## Yum Repository
-
-- https://dev.mysql.com/doc/refman/8.0/en/linux-installation-yum-repo.html
-
-## Administração
-```
-### gerar a senha
-$ sudo grep 'temporary password' /var/log/mysqld.log
-
-### Acessando
-$ mysql -uroot --password 
-mysql> ALTER USER 'root'@'localhost' IDENTIFIED BY 'M$ql1974';
-$ mysql -uroot --password M$ql1974
-
-### Star/status/stop
-$ systemctl start mysqld
-$ systemctl status mysqld
-$ systemctl stop mysqld
-
-### Star/status/stop
-$ mysql -f -v -u root --password=M$ql1974 < script.sql > _script.log
-```
+- https://github.com/marcuswlima/learning/wiki/Oracle-Products#mysql
 
 ## MySQL Workbench
 
 
-
-# OracleXe
+## OracleXe
