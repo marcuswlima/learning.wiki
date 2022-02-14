@@ -185,3 +185,24 @@ Providenciar `git pull` do projeto marcuswilliam@gitlab.tjpa.jus.br
 $ cp -vf ~/Developer/TJPA/marcuswilliam/OracleSQLDeveloper/UserReports.xml .sqldeveloper/
 ```
 
+# Oracle Data Integrator 11gR1 (11.1.1.9.0)
+
+
+## Requirements
+- [Java 11](https://www.oracle.com/java/technologies/downloads/#java11)
+
+```
+$ sudo rpm -ivh jdk-11.0.14*
+```
+
+
+## Install 
+- Download Oracle Data Integrator [aqui](https://www.oracle.com/middleware/technologies/data-integrator-downloads.html)
+
+```
+$ unzip ofm_odi_generic_11.1.1.9.0_disk1_1of2.zip
+$ unzip ofm_odi_generic_11.1.1.9.0_disk1_2of2.zip
+$ cd Disk1
+$ DISPLAY=:0; export DISPLAY
+$ ./runInstaller -jreLoc /usr/java/jdk-11.0.14/
+```
