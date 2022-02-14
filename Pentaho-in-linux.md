@@ -13,26 +13,9 @@ $ sudo dpkg -i jdk-11.0*
 Adicionar ao arquivo `/etc/profile` a linha export `JAVA_HOME=/usr/lib/jvm/jdk-11/`
 
 
-
 # DataModeler
 
-## Requirements
-- JDK 11
-
-## Download
-- Download SQL Developer Data Modeler [aqui](https://www.oracle.com/tools/downloads/sql-data-modeler-downloads.html)
-
-
-## Install .rpm
-```
-$ sudo rpm -Uvh datamodeler-21.4.1*
-```
-## Install .deb
-
-```
-$ sudo apt-get update 
-$ apt-get upgrade
-```
+- https://github.com/marcuswlima/learning/wiki/Oracle-Products#datamodeler
 
 # MySQL
 
