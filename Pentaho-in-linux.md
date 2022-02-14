@@ -33,7 +33,7 @@ $ sudo rpm -Uvh datamodeler-21.4.1*
 
 
 ## Adding the MySQL Yum Repository
-- Download MySQL [aqui](https://dev.mysql.com/downloads/repo/yum/)
+- Download MySQL [aqui](https://dev.mysql.com/downloads/)
 
 ```
 $ sudo rpm -Uvh datamodeler-21.4.1*
