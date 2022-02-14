@@ -127,7 +127,7 @@ EOF
 - JDK 11
 
 ## Download 
-- Download SQL Developer [aqui](https://www.oracle.com/tools/downloads/sqldev-downloads.html)
+- https://www.oracle.com/tools/downloads/sqldev-downloads.html
 
 ## Install from RPM
 
