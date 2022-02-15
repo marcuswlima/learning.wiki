@@ -60,26 +60,8 @@ $ sudo apt-get install vpnc
 |SQLDeveloper | https://github.com/marcuswlima/learning/wiki/Oracle-Products#sqldeveloper
 |ODI | https://github.com/marcuswlima/learning/wiki/Oracle-Products#oracle-data-integrator-11gr1-111190
 
-
-## SQLcl
-
-- https://github.com/marcuswlima/learning/wiki/Oracle-Products#sqlcl
-
-
-## DataModeler
-
-- https://github.com/marcuswlima/learning/wiki/Oracle-Products#datamodeler
-
-## SQLDeveloper
-
-- https://github.com/marcuswlima/learning/wiki/Oracle-Products#sqldeveloper
-
-
-## Oracle Data Integrator 11gR1 (11.1.1.9.0)
-
-- https://github.com/marcuswlima/learning/wiki/Oracle-Products#oracle-data-integrator-11gr1-111190
-
 # Developer Tools
+
 ## VSCode
 
 ```
