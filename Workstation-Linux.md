@@ -53,6 +53,14 @@ $ sudo apt-get install vpnc
 
 # Oracle Products
 
+| Product    | Wiki | 
+|    ---    |  ------  |
+|SQLcl | https://github.com/marcuswlima/learning/wiki/Oracle-Products#sqlcl
+|DataModeler |https://github.com/marcuswlima/learning/wiki/Oracle-Products#datamodeler
+|SQLDeveloper | https://github.com/marcuswlima/learning/wiki/Oracle-Products#sqldeveloper
+|ODI | https://github.com/marcuswlima/learning/wiki/Oracle-Products#oracle-data-integrator-11gr1-111190
+
+
 ## SQLcl
 
 - https://github.com/marcuswlima/learning/wiki/Oracle-Products#sqlcl
