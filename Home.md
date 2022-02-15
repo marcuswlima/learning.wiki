@@ -6,14 +6,11 @@
 1. ODI
 1. Ajustar o ICONE do SQLDeveloper
 
-# Oracle Products
+# Workstation
 
-- https://github.com/marcuswlima/learning/wiki/Oracle-Products
+- https://github.com/marcuswlima/learning/wiki/Workstation-Linux
 
 # Pentaho
 
 - https://github.com/marcuswlima/learning/wiki/Pentaho-in-linux
 
-# Workstation
-
-- https://github.com/marcuswlima/learning/wiki/Workstation-Linux
