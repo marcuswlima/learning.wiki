@@ -45,20 +45,20 @@ $ sudo dpkg -i datamodeler*
 
 # MySQL
 
-## Downloading
+**Downloading**
 
 - https://dev.mysql.com/downloads/
 
-## APT Repository
+**APT Repository**
 
 - https://dev.mysql.com/doc/mysql-apt-repo-quick-guide/en/
 
 
-## Yum Repository
+**Yum Repository**
 
 - https://dev.mysql.com/doc/refman/8.0/en/linux-installation-yum-repo.html
 
-## Administração
+**Administração**
 ```
 ### gerar a senha
 $ sudo grep 'temporary password' /var/log/mysqld.log
