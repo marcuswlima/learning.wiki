@@ -124,19 +124,19 @@ EOF
 
 # SQLDeveloper
 
-## Requirements
+**Requirements**
 - JDK 11
 
-## Download 
+**Download** 
 - https://www.oracle.com/tools/downloads/sqldev-downloads.html
 
-## Install from RPM
+**Install from RPM**
 
 ```
 $ sudo rpm -Uvh sqldeveloper-21.4.1*
 ```
 
-## Install from Others Plataforms
+**Install from Others Plataforms**
 
 ```
 $ cd /opt
@@ -150,7 +150,7 @@ Novo conteúdo para `/opt/sqldeveloper/sqldeveloper.sh`
 /opt/sqldeveloper/sqldeveloper/bin/sqldeveloper $*
 ```
 
-###  sqldeveloper.desktop
+sqldeveloper.desktop
 ```
 # cat << EOF > /usr/share/applications/sqldeveloper.desktop
 [Desktop Entry]
@@ -166,13 +166,13 @@ EOF
 ```
 
 
-## Restore TJPA Elements 
+**Restore TJPA Elements**
 
-### 1. Git pull
+**1. Git pull**
 
 Providenciar `git pull` do projeto marcuswilliam@gitlab.tjpa.jus.br
 
-### 2. Connections 
+**2. Connections** 
 
 | Step | Screnn Title | Action |
 | --| -- | -- | 
@@ -180,7 +180,7 @@ Providenciar `git pull` do projeto marcuswilliam@gitlab.tjpa.jus.br
 | 2 | Password Handing | Encripton Key: oracle
 | 3 | Select Connectios| Select all
 
-### 3. User Defined Reports
+**3. User Defined Reports**
 
 ```
 $ cp -vf ~/Developer/TJPA/marcuswilliam/OracleSQLDeveloper/UserReports.xml .sqldeveloper/
