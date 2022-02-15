@@ -21,18 +21,18 @@ Adicionar ao arquivo `/etc/profile` a linha export `JAVA_HOME=/usr/lib/jvm/jdk-1
 
 # DataModeler
 
-## Requirements
+**Requirements**
 - JDK 11
 
-## Download
+**Download**
 - https://www.oracle.com/tools/downloads/sql-data-modeler-downloads.html
 
 
-## Install .rpm
+**Install .rpm**
 ```
 $ sudo rpm -Uvh datamodeler-21.4.1*
 ```
-## Install .deb
+**Install .deb**
 
 ```
 $ sudo apt-get update 
