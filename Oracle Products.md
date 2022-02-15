@@ -85,13 +85,14 @@ $ mysql -f -v -u root --password=M$ql1974 < script.sql > _script.log
 
 
 # SQLcl
-## Download
+
+**Download**
 - https://www.oracle.com/tools/downloads/sqlcl-downloads.html
 
-## Requirements
+**Requirements**
 - JDK 11
 
-## Install 
+**Install**
 
 ```
 ### Download
@@ -108,7 +109,7 @@ $ cp ~/Developer/github/learning.wiki/arquivos/sqlcl.jpg /opt/sqlcl/
 
 ```
 
-## sqlcl.desktop
+**sqlcl.desktop**
 ```
 # cat << EOF > /usr/share/applications/sqlcl.desktop
   [Desktop Entry]
