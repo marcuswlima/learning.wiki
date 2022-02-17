@@ -1,4 +1,4 @@
-#todo
+# Todo list
 1. Mysql - install via Yum Repository
 
 # Java SE Development Kit 11.0.14
