@@ -54,7 +54,7 @@ $ sudo dpkg -i datamodeler*
 1. Update system package information
    - `$ sudo apt-get update`
 1. Installing MySQL
-   - `$ sudo apt-get install mysql-server`
+   - `$ sudo apt-get install mysql-community-server`
 1. Adminstration
    - `$ sudo systemctl [status|start|stop] mysql`
 
@@ -81,9 +81,6 @@ $ sudo dpkg -i datamodeler*
 
 **Administração**
 ```
-### gerar a senha
-$ sudo grep 'temporary password' /var/log/mysqld.log
-
 ### Acessando
 $ mysql -uroot --password 
 mysql> ALTER USER 'root'@'localhost' IDENTIFIED BY 'M$ql1974';
