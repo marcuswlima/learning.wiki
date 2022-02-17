@@ -39,7 +39,7 @@ $ sudo rpm -Uvh datamodeler-21.4.1*
 
 ```
 $ sudo apt-get update 
-$ apt-get upgrade
+$ sudo apt-get upgrade
 $ sudo apt-get install alien  # para traduzir pacote .rpm -> .deb
 $ sudo alien datamodeler*
 $ sudo dpkg -i datamodeler*
@@ -99,6 +99,25 @@ $ mysql -f -v -u root --password=M$ql1974 < script.sql > _script.log
 
 
 # OracleXe
+
+**Download**
+
+- https://www.oracle.com/br/database/technologies/xe-downloads.html
+
+**Install .rpm**
+```
+$ sudo rpm -ivh oracle-data-xe*
+```
+
+**Install .deb**
+
+```
+$ sudo apt-get update 
+$ sudo apt-get upgrade
+$ sudo apt-get install alien  # para traduzir pacote .rpm -> .deb
+$ sudo alien oracle-data-xe*
+$ sudo dpkg -i oracle-data-xe*
+```
 
 
 # SQLcl
