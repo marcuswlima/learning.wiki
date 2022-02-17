@@ -86,11 +86,6 @@ $ sudo dpkg -i datamodeler*
 
 **Administração**
 ```
-### Acessando
-$ mysql -uroot --password 
-mysql> ALTER USER 'root'@'localhost' IDENTIFIED BY 'M$ql1974';
-$ mysql -uroot --password M$ql1974
-
 $ mysql -f -v -u root --password=M$ql1974 < script.sql > _script.log
 ```
 
