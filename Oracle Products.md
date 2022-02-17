@@ -70,6 +70,8 @@ $ sudo dpkg -i datamodeler*
    - `$ sudo yum update`
 1. Installing
    - `$ sudo yum install mysql-community-server`
+1. Starting service
+   - `$ sudo systemctl start mysqld`
 1. Reveal root password
    - `$ sudo grep 'temporary password' /var/log/mysqld.log`
 1. Change the root password
