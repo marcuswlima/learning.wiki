@@ -1,3 +1,6 @@
+#todo
+1. Mysql - install via Yum Repository
+
 # Java SE Development Kit 11.0.14
 
 **Download**
