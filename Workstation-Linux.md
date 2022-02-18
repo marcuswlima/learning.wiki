@@ -34,6 +34,8 @@ $ git config --global user.email "marcus.william@tjpa.jus.br"
 **Github**
 ```
 $ mkdir -p ~/Developer/github
+$ git config --global user.name "Marcus William"
+$ git config --global user.email "marcuswlima@gmail.com"
 ```
 
 - [learning](https://github.com/marcuswlima/learning)  
@@ -52,6 +54,8 @@ $ git clone https://github.com/marcuswlima/learning.wiki.git
 
 ```
 $ mkdir -p ~/Developer/TJPA
+$ git config --global user.name "Marcus William"
+$ git config --global user.email "marcus.william@tjpa.jus.br"
 ```
 
  - [Datawarehouse](https://gitlab.tjpa.jus.br/administracao-de-dados/datawarehouse.git)   
