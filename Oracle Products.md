@@ -1,5 +1,6 @@
 # Todo list
-1. Mysql - install via Yum Repository
+1. OK - Mysql - install via Yum Repository
+1. Mysql no Oracle Linux
 
 # Java SE Development Kit 11.0.14
 
