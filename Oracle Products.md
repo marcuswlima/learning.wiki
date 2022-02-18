@@ -77,8 +77,8 @@ $ sudo dpkg -i datamodeler*
    - `$ sudo systemctl start mysqld`
 1. Reveal root password
    - `$ sudo grep 'temporary password' /var/log/mysqld.log`
-1. Change the root password
-   - `mysql> ALTER USER 'root'@'localhost' IDENTIFIED BY 'My$ql1974';`
+1. Configuring MySQL before the first use
+   - `S sudo mysql_secure_installation`
 1. Adminstration
    - `$ sudo systemctl [status|start|stop] mysqld`
 
