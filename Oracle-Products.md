@@ -132,8 +132,7 @@ $ cd ~/Downloads
 $ wget https://download.oracle.com/otn_software/java/sqldeveloper/sqlcl-latest.zip
 
 ### Instalação
-$ cd /opt
-$ sudo unzip ~/Downloads/sqlcl-latest.zip
+$ sudo unzip ~/Downloads/sqlcl-latest.zip -C /opt
 $ sudo ln -s /opt/sqlcl/bin/sql /usr/local/bin/sqlcl
 
 ### Icon

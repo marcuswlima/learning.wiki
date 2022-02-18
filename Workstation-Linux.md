@@ -109,15 +109,16 @@ $ sudo yum install code
 
 ## PyCharm
 
-### Install 
+**Download**
 
-Download [aqui](https://www.jetbrains.com/pycharm/download/#section=linux)
+- https://www.jetbrains.com/pycharm/download/#section=linux
 
+**Install**
 ```
 $ sudo tar -xvzf pycharm-community-2021.3.2.tar.gz -C /opt
 ```
 
-### pycharm.desktop
+**pycharm.desktop**
 ```
 # cat << EOF > /usr/share/applications/pycharm.desktop
   [Desktop Entry]
