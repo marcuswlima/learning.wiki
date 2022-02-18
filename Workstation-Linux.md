@@ -12,7 +12,6 @@ $ sudo dpkg -i google-chrome-stable_current_amd64.deb
 
 ```
 
-
 ## Git
 
 ```
@@ -24,21 +23,26 @@ $ sudo yum install git
 $ sudo apt-get update
 $ sudo apt-get install git
 
-### apt
+### configuring
 git config --global user.email "you@exemple.com"
 git config --global user.name "your name"
 ```
 
+## Projects
+
+- https://github.com/marcuswlima/learning/wiki/Projects
+
+
 ## vpnc
 
-### Install
+**Install**
 
 ```
 $ sudo apt-get update
 $ sudo apt-get install vpnc
 ```
 
-### Acessing TJPA
+**Acessing TJPA**
 
 | IPSec | Value | 
 | --| -- | 
@@ -47,22 +51,15 @@ $ sudo apt-get install vpnc
 |  secret | tribunal
 
 
-## Java SE Development Kit 11.0.14
-
-- https://github.com/marcuswlima/learning/wiki/Oracle-Products#java-se-development-kit-11014
-
-# Projects
-
-- https://github.com/marcuswlima/learning/wiki/Projects
-
 # Oracle Products
 
 | Product    | Wiki | 
 |    ---    |  ------  |
+| JDK | https://github.com/marcuswlima/learning/wiki/Oracle-Products#java-se-development-kit-11014
 |SQLcl | https://github.com/marcuswlima/learning/wiki/Oracle-Products#sqlcl
 |DataModeler |https://github.com/marcuswlima/learning/wiki/Oracle-Products#datamodeler
 |SQLDeveloper | https://github.com/marcuswlima/learning/wiki/Oracle-Products#sqldeveloper
-|ODI | https://github.com/marcuswlima/learning/wiki/Oracle-Products#oracle-data-integrator-11gr1-111190
+|ODI | https://github.com/marcuswlima/learning/wiki/Oracle-Products#oracle-data-integrator-11gr1-111190|
 
 # Developer Tools
 
@@ -102,13 +99,5 @@ $ sudo tar -xvzf pycharm-community-2021.3.2.tar.gz -C /opt
 EOF
 
 $ sudo ln -s /opt/pycharm-community-2021.3.2/bin/pycharm.sh /usr/local/bin/pycharm
-```
 
-# Officce
-- [LibreOfficce](https://www.libreoffice.org/download/download/)
-# Internet
-- Thunderboard
-- FireFox
-## Multmidia
-- Video
-- Audio
+```
