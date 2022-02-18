@@ -24,14 +24,46 @@ $ sudo apt-get update
 $ sudo apt-get install git
 
 ### configuring
-git config --global user.email "you@exemple.com"
-git config --global user.name "your name"
+$ git config --global user.name "Marcus William"
+$ git config --global user.email "marcuswlima@gmail.com"
+$ git config --global user.email "marcus.william@tjpa.jus.br"
 ```
 
 ## Projects
 
-- https://github.com/marcuswlima/learning/wiki/Projects
+**Github**
+```
+$ mkdir -p ~/Developer/github
+```
 
+- [learning](https://github.com/marcuswlima/learning)  
+```
+$ cd ~/Developer/github
+$ git clone https://github.com/marcuswlima/learning.git
+```
+
+- [learning.wiki](https://github.com/marcuswlima/learning/wiki)  
+```
+$ cd ~/Developer/github
+$ git clone https://github.com/marcuswlima/learning.wiki.git
+```
+
+**TJPA**
+
+```
+$ mkdir -p ~/Developer/TJPA
+```
+
+ - [Datawarehouse](https://gitlab.tjpa.jus.br/administracao-de-dados/datawarehouse.git)   
+ ```
+ $ cd ~/Developer/TJPA  
+ $ git clone https://gitlab.tjpa.jus.br/administracao-de-dados/datawarehouse.git
+ ```  
+ - [marcuswilliam](https://gitlab.tjpa.jus.br/administracao-de-dados/marcuswilliam.git)   
+ ```
+ $ cd ~/Developer/TJPA
+ $ git clone https://gitlab.tjpa.jus.br/administracao-de-dados/marcuswilliam.git
+ ```
 
 ## vpnc
 
