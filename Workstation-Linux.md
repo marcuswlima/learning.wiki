@@ -1,3 +1,6 @@
+# Todo
+1. melhorar a eliminaçaõ do VI
+
 # Primary Tools
 
 ## Google Chrome
@@ -78,6 +81,23 @@ $ mkdir -p ~/Developer/TJPA
 $ git config --global user.name "Marcus William"
 $ git config --global user.email "marcus.william@tjpa.jus.br"
 ```
+
+## vim
+
+**Restore ./vimrc**
+
+```
+$ cd ~/Developer/github/learning/vim
+$ ./vim restore-vimrc
+```
+**Eliminate /usr/bin/vi**
+```
+Colocar as duas linhas no arquivo ~/.bashrc
+
+# Marcus William
+alias vi='vim'
+```
+
 
 ## vpnc
 
