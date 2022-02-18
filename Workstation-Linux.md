@@ -23,6 +23,10 @@ $ sudo yum install git
 ### apt
 $ sudo apt-get update
 $ sudo apt-get install git
+
+### apt
+git config --global user.email "you@exemple.com"
+git config --global user.name "your name"
 ```
 
 ## vpnc
