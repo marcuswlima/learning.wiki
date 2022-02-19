@@ -12,5 +12,8 @@
 
 # MySQL Workbench
 
+- https://github.com/marcuswlima/learning/wiki/Oracle-Products#mysql-workbench
 
 # OracleXe
+
+- https://github.com/marcuswlima/learning/wiki/Oracle-Products#oraclexe
