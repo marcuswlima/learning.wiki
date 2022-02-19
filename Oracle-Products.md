@@ -20,7 +20,7 @@ $ sudo dpkg -i jdk-11.0*
 ```
 **Configuração**
 
-Adicionar ao arquivo `/etc/profile` a linha export `JAVA_HOME=/usr/lib/jvm/jdk-11/`
+Adicionar ao arquivo `/etc/profile` a linha export `JAVA_HOME=/usr/java/jdk-11.0.14/`
 
 
 # DataModeler

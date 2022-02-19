@@ -88,7 +88,7 @@ $ git config --global user.email "marcus.william@tjpa.jus.br"
 
 ```
 $ cd ~/Developer/github/learning/vim
-$ ./vim restore-vimrc
+$ ./restore-vimrc
 ```
 **Eliminate /usr/bin/vi**
 ```
