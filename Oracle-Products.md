@@ -95,7 +95,7 @@ $ mysql -f -v -u root --password=M$ql1974 < script.sql > _script.log
 
 **Download**
 - https://dev.mysql.com/downloads/workbench/
-- 
+
 **Install .rpm**
 ```
 $ sudo rpm -ivh mysql-workbench-community*
