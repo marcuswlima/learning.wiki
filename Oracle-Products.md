@@ -109,9 +109,9 @@ $ sudo rpm -ivh mysql-workbench-community*
 - https://www.oracle.com/br/database/technologies/xe-downloads.html
 
 **Install .rpm**
-```
-$ sudo rpm -ivh oracle-data-xe*
-```
+
+- https://docs.oracle.com/en/database/oracle/oracle-database/21/xeinl/installing-oracle-database-xe.html#GUID-728E4F0A-DBD1-43B1-9837-C6A460432733  
+
 
 **Install .deb**
 
