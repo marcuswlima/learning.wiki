@@ -131,25 +131,6 @@ $ sudo apt-get install vpnc
 
 # Database
 
-## PostgreSQL
-
-**Red Hat family**
-
-- https://www.postgresql.org/download/linux/redhat/
-
-**Red Hat family**  
-```
-# postgresql-setup --initdb  
-# systemctl enable postgresql.service  
-# systemctl start postgresql.service  
-$ sudo -i -u postgres  
-$ psql
-
-postgres=# create database dvdrental;
-postgres=# \c dvdrental
-postgres=# create table a(a integer)
-
-```
 
 
 # Developer Tools
