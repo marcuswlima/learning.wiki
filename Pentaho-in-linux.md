@@ -13,5 +13,15 @@
 - https://sourceforge.net/projects/pentaho/
   - Pentaho Server (pentaho-server-ce-*)
   - Pentaho Data Integrator (pdi-ce-*)
-  - Pentaho Reporter Designe (prd-ce-*)
-  - Pentaho Schema Workbench (psw-ce-*)
+  - Pentaho Reporter Designe (prd-rd-*)
+  - Pentaho Schema Workbench (psw-sw-*)
+
+
+**Instalation** 
+```
+# pentaho-home=/opt/Pentaho-9.2
+# unzip pentaho-server-ce-* -d $pentaho-home
+# unzip pdi-ce-* -d $pentaho-home
+# unzip prd-rd-* -d $pentaho-home
+# unzip psw-sw-* -d $pentaho-home
+```
