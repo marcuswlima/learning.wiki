@@ -13,16 +13,55 @@
 - https://sourceforge.net/projects/pentaho/
   - Pentaho Server (pentaho-server-ce-*)
   - Pentaho Data Integrator (pdi-ce-*)
-  - Pentaho Reporter Designe (prd-rd-*)
+  - Pentaho Reporter Designer (prd-rd-*)
   - Pentaho Schema Workbench (psw-sw-*)
 
 
+**Environment** 
+```
+export PENTAHO_HOME=/opt/pentaho-9.2
+export PENTAHO_JAVA_HOME=$JAVA_HOME
+```
+
 **Instalation** 
 ```
-# pentaho_home=/opt/Pentaho-9.2
-# mkdir $pentaho_homemkdir 
-# unzip pentaho-server-ce-* -d $pentaho_home
-# unzip pdi-ce-* -d $pentaho_home
-# unzip prd-ce-* -d $pentaho_home
-# unzip psw-ce-* -d $pentaho_home
+# mkdir $PENTAHO_HOME
+# unzip pentaho-server-ce-* -d $PENTAHO_HOME
+# unzip pdi-ce-* -d $PENTAHO_HOME
+# unzip prd-ce-* -d $PENTAHO_HOME
+# unzip psw-ce-* -d $PENTAHO_HOME
 ```
+
+**Configuring Memory**   
+- Xms - Memória mínima
+- Xmx - Memória máxima
+
+| Module | File  | 
+| -- |    ---    |  
+| Server | $PENTAHO_HOME/pentaho-server/start-pentaho.sh|
+| Data Integrator | $PENTAHO_HOME/data-integration/spoon.sh|
+| Reporter Designer | $PENTAHO_HOME/report-designer/report-designer.sh|
+| Schema Workbench | PENTAHO_HOME/schema-workbench/workbench.sh|
+
+ 
+**Configuring MySQL Connectors**
+
+- https://dev.mysql.com/downloads/connector/j/
+
+```
+#---------------
+#   Fedora 35
+#---------------
+
+# rpm -ivh mysql-connector-java-8.0.28-1.fc35.noarch.rpm
+```
+
+
+
+**Drivers Folders**   
+| Module | Folder  | 
+| -- |    ---    |  
+| Server | $PENTAHO_HOME/pentaho-server/tomcat/lib|
+| Data Integrator | $PENTAHO_HOME/data-integration/lib|
+| Reporter Designer | $PENTAHO_HOME/report-designer/lib/jdbc|
+| Schema Workbench | PENTAHO_HOME/schema-workbench/drivers|
