@@ -85,7 +85,13 @@ $ sudo dpkg -i datamodeler*
 
 - https://dev.mysql.com/doc/refman/8.0/en/linux-installation-yum-repo.html
 
+**MySQL Connectors**
+
+- https://www.mysql.com/products/connector/
+
 **Administração**
+
+
 ```
 $ mysql -f -v -u root --password=M$ql1974 < script.sql > _script.log
 ```

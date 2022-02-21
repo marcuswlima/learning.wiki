@@ -5,3 +5,13 @@
 | 3 | MySQL Server | https://github.com/marcuswlima/learning/wiki/Oracle-Products#mysql
 | 4 | MySQL Workbench | https://github.com/marcuswlima/learning/wiki/Oracle-Products#mysql-workbench
 | 5 | Oracle Xe  | https://github.com/marcuswlima/learning/wiki/Oracle-Products#oraclexe
+
+
+# Pentaho
+
+**Download** 
+- https://sourceforge.net/projects/pentaho/
+  - Pentaho Server (pentaho-server-ce-*)
+  - Pentaho Data Integrator (pdi-ce-*)
+  - Pentaho Reporter Designe (prd-ce-*)
+  - Pentaho Schema Workbench (psw-ce-*)
