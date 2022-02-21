@@ -20,9 +20,9 @@
 **Instalation** 
 ```
 # pentaho_home=/opt/Pentaho-9.2
-# mkdir $pentaho_home
+# mkdir $pentaho_homemkdir 
 # unzip pentaho-server-ce-* -d $pentaho_home
 # unzip pdi-ce-* -d $pentaho_home
-# unzip prd-rd-* -d $pentaho_home
-# unzip psw-sw-* -d $pentaho_home
+# unzip prd-ce-* -d $pentaho_home
+# unzip psw-ce-* -d $pentaho_home
 ```
