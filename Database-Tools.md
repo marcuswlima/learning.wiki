@@ -154,12 +154,10 @@ $ sudo rpm -ivh mysql-workbench-community*
 
 # Pentaho
 
-## Requirements
-
-**Java SE Development Kit 11.0.14**
+**Requirements - Java SE Development Kit 11.0.14**
 - https://github.com/marcuswlima/learning/wiki/Oracle-Products#java-se-development-kit-11014
 
-## Download
+**Download**
 
 - https://sourceforge.net/projects/pentaho/
   - Pentaho Server (pentaho-server-ce-*)
@@ -168,7 +166,7 @@ $ sudo rpm -ivh mysql-workbench-community*
   - Pentaho Schema Workbench (psw-sw-*)
 
 
-## Instalation
+**Instalation**
 
 ```
 export PENTAHO_HOME=/opt/pentaho-9.2  >> /etc/profile
@@ -181,7 +179,7 @@ export PENTAHO_JAVA_HOME=$JAVA_HOME   >> /etc/profile
 # unzip psw-ce-* -d $PENTAHO_HOME
 ```
 
-## Configuring Memory
+**Configuring Memory**
 - Xms - Memória mínima
 - Xmx - Memória máxima
 
@@ -192,7 +190,7 @@ export PENTAHO_JAVA_HOME=$JAVA_HOME   >> /etc/profile
 | Reporter Designer | $PENTAHO_HOME/report-designer/report-designer.sh|
 | Schema Workbench | PENTAHO_HOME/schema-workbench/workbench.sh|
 
-## Drivers Folders
+**Drivers Folders**
  
 | Module | Folder  | 
 | -- |    ---    |  
