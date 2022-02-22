@@ -26,10 +26,6 @@ $ sudo yum install git
 $ sudo apt-get update
 $ sudo apt-get install git
 
-### configuring
-$ git config --global user.name "Marcus William"
-$ git config --global user.email "marcuswlima@gmail.com"
-$ git config --global user.email "marcus.william@tjpa.jus.br"
 ```
 
 ## Projects
@@ -94,15 +90,9 @@ sudo yum install vim-enhanced
 ```
 $ cd ~/Developer/github/learning/vim
 $ ./restore-vimrc
-```
-**Eliminate /usr/bin/vi**
-```
-Colocar as duas linhas no arquivo ~/.bashrc
 
-# Marcus William
-alias vi='vim'
+alias vi='vim' >> ~/.bashrc  #Eliminar /usr/bin/vi
 ```
-
 
 ## vpnc
 
