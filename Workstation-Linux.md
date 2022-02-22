@@ -10,6 +10,7 @@ $ sudo dnf install fedora-workstation-repositories
 $ sudo dnf config-manager --set-enabled google-chrome
 $ sudo dnf install google-chrome-stable
 
+### apt
 $ wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
 $ sudo dpkg -i google-chrome-stable_current_amd64.deb
 
@@ -43,7 +44,7 @@ $ cd ~/Developer/github/learning
 $ git config --global user.name "Marcus William"
 $ git config --global user.email "marcuswlima@gmail.com"
 
-$ export LEARNING=~/Developer/github/learning >> ~/.bashrc
+export LEARNING=~/Developer/github/learning >> ~/.bashrc
 ```
 
 - [learning.wiki](https://github.com/marcuswlima/learning/wiki)  
