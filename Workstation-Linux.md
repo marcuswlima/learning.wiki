@@ -38,6 +38,7 @@ $ git clone https://github.com/marcuswlima/learning.git
 $ cd ~/Developer/github/learning
 $ git config --global user.name "Marcus William"
 $ git config --global user.email "marcuswlima@gmail.com"
+$ git config --global core.editor "vim --nofork"
 
 export LEARNING=~/Developer/github/learning >> ~/.bashrc
 ```
@@ -49,6 +50,7 @@ $ git clone https://github.com/marcuswlima/learning.wiki.git
 $ cd ~/Developer/github/learning.wiki
 $ git config --global user.name "Marcus William"
 $ git config --global user.email "marcuswlima@gmail.com"
+$ git config --global core.editor "vim --nofork"
 ```
 
 **TJPA**
@@ -64,6 +66,7 @@ $ git clone https://gitlab.tjpa.jus.br/administracao-de-dados/datawarehouse.git
 $ cd ~/Developer/TJPA/datawarehouse
 $ git config --global user.name "Marcus William"
 $ git config --global user.email "marcus.william@tjpa.jus.br"
+$ git config --global core.editor "vim --nofork"
 ```  
  - [marcuswilliam](https://gitlab.tjpa.jus.br/administracao-de-dados/marcuswilliam.git)   
 ```
@@ -72,6 +75,7 @@ $ git clone https://gitlab.tjpa.jus.br/administracao-de-dados/marcuswilliam.git
 $ cd ~/Developer/TJPA/marcuswilliam
 $ git config --global user.name "Marcus William"
 $ git config --global user.email "marcus.william@tjpa.jus.br"
+$ git config --global core.editor "vim --nofork"
 ```
 
 # vim
