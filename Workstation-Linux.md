@@ -83,7 +83,7 @@ $ git config --global user.email "marcus.william@tjpa.jus.br"
 
 **Yum**
 ```
-sudo yum install vim-enhanced
+S sudo yum install vim-enhanced
 ```
 
 **Restore ./vimrc**
