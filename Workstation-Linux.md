@@ -43,17 +43,16 @@ $ mkdir -p ~/Developer/github
 ```
 $ cd ~/Developer/github
 $ git clone https://github.com/marcuswlima/learning.git
+$ cd ~/Developer/github/learning
+$ git config --global user.name "Marcus William"
+$ git config --global user.email "marcuswlima@gmail.com"
 ```
 
 - [learning.wiki](https://github.com/marcuswlima/learning/wiki)  
 ```
 $ cd ~/Developer/github
 $ git clone https://github.com/marcuswlima/learning.wiki.git
-
-```
-- Configuring 
-
-```
+$ cd ~/Developer/github/learning.wiki
 $ git config --global user.name "Marcus William"
 $ git config --global user.email "marcuswlima@gmail.com"
 ```
@@ -65,19 +64,18 @@ $ mkdir -p ~/Developer/TJPA
 ```
 
  - [Datawarehouse](https://gitlab.tjpa.jus.br/administracao-de-dados/datawarehouse.git)   
- ```
- $ cd ~/Developer/TJPA  
- $ git clone https://gitlab.tjpa.jus.br/administracao-de-dados/datawarehouse.git
- ```  
- - [marcuswilliam](https://gitlab.tjpa.jus.br/administracao-de-dados/marcuswilliam.git)   
- ```
- $ cd ~/Developer/TJPA
- $ git clone https://gitlab.tjpa.jus.br/administracao-de-dados/marcuswilliam.git
- ```
-
-- Configuring 
-
 ```
+$ cd ~/Developer/TJPA  
+$ git clone https://gitlab.tjpa.jus.br/administracao-de-dados/datawarehouse.git
+$ cd ~/Developer/TJPA/datawarehouse
+$ git config --global user.name "Marcus William"
+$ git config --global user.email "marcus.william@tjpa.jus.br"
+```  
+ - [marcuswilliam](https://gitlab.tjpa.jus.br/administracao-de-dados/marcuswilliam.git)   
+```
+$ cd ~/Developer/TJPA
+$ git clone https://gitlab.tjpa.jus.br/administracao-de-dados/marcuswilliam.git
+$ cd ~/Developer/TJPA/marcuswilliam
 $ git config --global user.name "Marcus William"
 $ git config --global user.email "marcus.william@tjpa.jus.br"
 ```
