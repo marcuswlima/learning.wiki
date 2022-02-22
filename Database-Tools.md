@@ -149,7 +149,7 @@ $ ./runInstaller -jreLoc /usr/java/jdk-11.0.14/
 
 **Install .rpm**
 ```
-$ sudo rpm -ivh mysql-workbench-community*
+$ sudo yum install mysql-workbench-community*
 ```
 
 # Pentaho
