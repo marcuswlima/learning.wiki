@@ -6,11 +6,18 @@
 1. Ajustar o ICONE do SQLDeveloper
 1. OK - Data Modeler ñ RPM
 
-# Workstation
+# Linux Workstation
 
 - https://github.com/marcuswlima/learning/wiki/Workstation-Linux
 
-# Pentaho
+# Database Tools
 
-- https://github.com/marcuswlima/learning/wiki/Pentaho-in-linux
+- https://github.com/marcuswlima/learning/wiki/Database-Tools
 
+# Developer Tools
+
+- https://github.com/marcuswlima/learning/wiki/Developer-tools
+
+# SGDB
+
+- https://github.com/marcuswlima/learning/wiki/SGDB
