@@ -46,6 +46,8 @@ $ git clone https://github.com/marcuswlima/learning.git
 $ cd ~/Developer/github/learning
 $ git config --global user.name "Marcus William"
 $ git config --global user.email "marcuswlima@gmail.com"
+
+$ export LEARNING=~/Developer/github/learning >> ~/.bashrc
 ```
 
 - [learning.wiki](https://github.com/marcuswlima/learning/wiki)  
