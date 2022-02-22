@@ -17,11 +17,9 @@ $ sudo rpm -ivh jdk-11.0.14*
 ### apt
 $ sudo dpkg -i jdk-11.0*
 
+export JAVA_HOME=/usr/java/jdk-11.0.14/ >> /etc/profile
+
 ```
-**Configuração**
-
-Adicionar ao arquivo `/etc/profile` a linha export `JAVA_HOME=/usr/java/jdk-11.0.14/`
-
 
 # DataModeler
 
@@ -88,14 +86,6 @@ $ sudo dpkg -i datamodeler*
 **MySQL Connectors**
 
 - https://www.mysql.com/products/connector/
-
-**Administração**
-
-
-```
-$ mysql -f -v -u root --password=M$ql1974 < script.sql > _script.log
-```
-
 
 # MySQL Workbench
 

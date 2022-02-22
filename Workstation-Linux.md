@@ -113,21 +113,21 @@ $ sudo apt-get install vpnc
 |  secret | tribunal
 
 
-# Oracle Products
+# Databases
 
 | Product    | Wiki | 
 |    ---    |  ------  |
-| JDK | https://github.com/marcuswlima/learning/wiki/Oracle-Products#java-se-development-kit-11014
+|MySql Server|https://github.com/marcuswlima/learning/wiki/Oracle-Products#mysql|
+|OracleXe | https://github.com/marcuswlima/learning/wiki/Oracle-Products#oraclexe
+
+# Database Tools
+
+| Product    | Wiki | 
+|    ---    |  ------  |
 |SQLcl | https://github.com/marcuswlima/learning/wiki/Oracle-Products#sqlcl
 |DataModeler |https://github.com/marcuswlima/learning/wiki/Oracle-Products#datamodeler
 |SQLDeveloper | https://github.com/marcuswlima/learning/wiki/Oracle-Products#sqldeveloper
 |ODI | https://github.com/marcuswlima/learning/wiki/Oracle-Products#oracle-data-integrator-11gr1-111190|
-|MySql Server|https://github.com/marcuswlima/learning/wiki/Oracle-Products#mysql|
-|OracleXe | https://github.com/marcuswlima/learning/wiki/Oracle-Products#oraclexe
-
-# Database
-
-
 
 # Developer Tools
 
