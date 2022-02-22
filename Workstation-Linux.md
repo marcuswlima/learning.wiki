@@ -1,9 +1,4 @@
-# Todo
-1. melhorar a eliminaçaõ do VI
-
-# Primary Tools
-
-## Google Chrome
+# Google Chrome
 ```
 ### Fedora 35
 $ sudo dnf install fedora-workstation-repositories
@@ -16,7 +11,7 @@ $ sudo dpkg -i google-chrome-stable_current_amd64.deb
 
 ```
 
-## Git
+# Git
 
 ```
 ### rpm 
@@ -29,7 +24,7 @@ $ sudo apt-get install git
 
 ```
 
-## Projects
+# Projects
 
 **Github**
 ```
@@ -79,7 +74,7 @@ $ git config --global user.name "Marcus William"
 $ git config --global user.email "marcus.william@tjpa.jus.br"
 ```
 
-## vim
+# vim
 
 **Yum**
 ```
@@ -95,7 +90,7 @@ $ ./restore-vimrc
 alias vi='vim' >> ~/.bashrc  #Eliminar /usr/bin/vi
 ```
 
-## vpnc
+# vpnc
 
 **Install**
 
@@ -113,60 +108,3 @@ $ sudo apt-get install vpnc
 |  secret | tribunal
 
 
-# Databases
-
-| Product    | Wiki | 
-|    ---    |  ------  |
-|MySql Server|https://github.com/marcuswlima/learning/wiki/Oracle-Products#mysql|
-|OracleXe | https://github.com/marcuswlima/learning/wiki/Oracle-Products#oraclexe
-
-# Database Tools
-
-| Product    | Wiki | 
-|    ---    |  ------  |
-|SQLcl | https://github.com/marcuswlima/learning/wiki/Oracle-Products#sqlcl
-|DataModeler |https://github.com/marcuswlima/learning/wiki/Oracle-Products#datamodeler
-|SQLDeveloper | https://github.com/marcuswlima/learning/wiki/Oracle-Products#sqldeveloper
-|ODI | https://github.com/marcuswlima/learning/wiki/Oracle-Products#oracle-data-integrator-11gr1-111190|
-
-# Developer Tools
-
-## VSCode
-
-```
-## Adding repository
-$ sudo rpm --import https://packages.microsoft.com/keys/microsoft.asc
-$ sudo sh -c 'echo -e "[code]\nname=Visual Studio Code\nbaseurl=https://packages.microsoft.com/yumrepos/vscode\nenabled=1\ngpgcheck=1\ngpgkey=https://packages.microsoft.com/keys/microsoft.asc" > /etc/yum.repos.d/vscode.repo'
-
-## Update cache and install
-$ yum check-update
-$ sudo yum install code
-```
-
-## PyCharm
-
-**Download**
-
-- https://www.jetbrains.com/pycharm/download/#section=linux
-
-**Install**
-```
-$ sudo tar -xvzf pycharm-community-2021.3.2.tar.gz -C /opt
-```
-
-**pycharm.desktop**
-```
-# cat << EOF > /usr/share/applications/pycharm.desktop
-  [Desktop Entry]
-  Name=PyCharm
-  Comment=PyCharm 2121.3.2 (Community Edition)
-  GenericName=Python Tool
-  Exec=/usr/local/bin/pycharm
-  Icon=/opt/pycharm-community-2021.3.2/bin/pycharm.png
-  Type=Application
-  StartupNotify=true
-EOF
-
-$ sudo ln -s /opt/pycharm-community-2021.3.2/bin/pycharm.sh /usr/local/bin/pycharm
-
-```
