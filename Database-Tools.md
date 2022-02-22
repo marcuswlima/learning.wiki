@@ -155,7 +155,7 @@ $ sudo rpm -ivh mysql-workbench-community*
 # Pentaho
 
 **Requirements - Java SE Development Kit 11.0.14**
-- https://github.com/marcuswlima/learning/wiki/Oracle-Products#java-se-development-kit-11014
+- https://github.com/marcuswlima/learning/wiki/Developer-tools#java-se-development-kit-11014
 
 **Download**
 
