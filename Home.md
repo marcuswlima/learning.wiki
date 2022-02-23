@@ -4,6 +4,7 @@
 1. Instalação do `vpnc` para OracleLinux
 1. ODI
 1. Ajustar o ICONE do SQLDeveloper
+1. Finalizar OracleXE
 1. OK - Data Modeler ñ RPM
 
 # Linux Workstation
