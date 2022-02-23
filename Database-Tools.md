@@ -15,7 +15,7 @@ $ wget https://download.oracle.com/otn_software/java/sqldeveloper/sqlcl-latest.z
 
 ### Instalação
 $ sudo unzip ~/Downloads/sqlcl-latest.zip -C /opt
-$ sudo ln -s /opt/sqlcl/bin/sql /usr/local/bin/sqlcl
+$ sudo ln -sf /opt/sqlcl/bin/sql /usr/local/bin/sqlcl
 
 ### Icon
 $ cp ~/Developer/github/learning.wiki/arquivos/sqlcl.jpg /opt/sqlcl/
@@ -78,7 +78,7 @@ $ sudo rpm -Uvh sqldeveloper-21.4.1*
 
 ```
 $ sudo unzip sqldeveloper-* -d /opt
-$ sudo ln -s /opt/sqldeveloper/sqldeveloper.sh /usr/local/bin/sqldeveloper
+$ sudo ln -sf /opt/sqldeveloper/sqldeveloper.sh /usr/local/bin/sqldeveloper
 ```
 
 Novo conteúdo para `/opt/sqldeveloper/sqldeveloper.sh`

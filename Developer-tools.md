@@ -55,6 +55,6 @@ $ sudo tar -xvzf pycharm-community-2021.3.2.tar.gz -C /opt
   StartupNotify=true
 EOF
 
-$ sudo ln -s /opt/pycharm-community-2021.3.2/bin/pycharm.sh /usr/local/bin/pycharm
+$ sudo ln -sf /opt/pycharm-community-2021.3.2/bin/pycharm.sh /usr/local/bin/pycharm
 
 ```
