@@ -50,6 +50,8 @@ $ cd ~/Developer/github/learning.wiki
 $ git config --global user.name "Marcus William"
 $ git config --global user.email "marcuswlima@gmail.com"
 $ git config --global core.editor "vim --nofork"
+
+export TJPA=~/Developer/TJPA >> ~/.bashrc
 ```
 
 **TJPA**
