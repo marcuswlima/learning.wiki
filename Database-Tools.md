@@ -113,7 +113,7 @@ Providenciar `git pull` do projeto marcuswilliam@gitlab.tjpa.jus.br
 
 | Step | Screnn Title | Action |
 | --| -- | -- | 
-| 1 | Destilation File |/home/marcus/Developer/TJPA/marcuswilliam/OracleSQLDeveloper/connections.json|
+| 1 | Source File |/home/marcus/Developer/TJPA/marcuswilliam/OracleSQLDeveloper/connections.json|
 | 2 | Password Handing | Encripton Key: oracle
 | 3 | Select Connectios| Select all
 
