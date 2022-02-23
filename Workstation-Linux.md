@@ -21,7 +21,6 @@ $ sudo yum install git
 ### apt
 $ sudo apt-get update
 $ sudo apt-get install git
-
 ```
 
 # Projects

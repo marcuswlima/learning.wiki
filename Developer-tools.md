@@ -8,12 +8,14 @@
 
 ```
 ### rpm 
-$ sudo rpm -ivh jdk-11.0.14*
+$ sudo rpm -ivh jdk-11.0*
+
+export JAVA_HOME=/usr/java/jdk-11.0.14/ >> /etc/profile
 
 ### apt
 $ sudo dpkg -i jdk-11.0*
 
-export JAVA_HOME=/usr/java/jdk-11.0.14/ >> /etc/profile
+export JAVA_HOME=/usr/lib/jvm/jdk-11 >> /etc/profile
 
 ```
 
