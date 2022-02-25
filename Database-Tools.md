@@ -182,12 +182,12 @@ export PENTAHO_JAVA_HOME=$JAVA_HOME   >> /etc/profile
 - Xms - Memória mínima
 - Xmx - Memória máxima
 
-| Module | File  | 
-| -- |    ---    |  
-| Server | $PENTAHO_HOME/pentaho-server/start-pentaho.sh|
-| Data Integrator | $PENTAHO_HOME/data-integration/spoon.sh|
-| Reporter Designer | $PENTAHO_HOME/report-designer/report-designer.sh|
-| Schema Workbench | PENTAHO_HOME/schema-workbench/workbench.sh|
+| Module | File  | Line
+| -- |    ---    |  :---:    |  
+| Server | $PENTAHO_HOME/pentaho-server/start-pentaho.sh|51
+| Data Integrator | $PENTAHO_HOME/data-integration/spoon.sh|250
+| Reporter Designer | $PENTAHO_HOME/report-designer/report-designer.sh|30 e 32
+| Schema Workbench | PENTAHO_HOME/schema-workbench/workbench.sh|62
 
 **Drivers Folders**
  
