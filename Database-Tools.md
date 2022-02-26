@@ -197,3 +197,20 @@ export PENTAHO_JAVA_HOME=$JAVA_HOME   >> /etc/profile
 | Data Integrator | $PENTAHO_HOME/data-integration/lib|
 | Reporter Designer | $PENTAHO_HOME/report-designer/lib/jdbc|
 | Schema Workbench | PENTAHO_HOME/schema-workbench/drivers|
+
+```
+$ sudo ln -sf /opt/pentaho-9.2/data-integrator/spoon.sh /usr/local/bin/spoon
+
+# cat << EOF > /usr/share/applications/spoon.desktop
+[Desktop Entry]
+  Name=Pentaho Data Integrador
+  Comment=Pentaho Data Integrador
+  GenericName=SQL Tool
+  Exec=/usr/local/bin/spoon
+  Icon=/opt/pentaho-9.2/data-integrador/spoon.png
+  Type=Application
+  StartupNotify=true
+  Categories=Utility;Oracle;Development;SQL;
+EOF
+
+```
