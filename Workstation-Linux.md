@@ -104,8 +104,8 @@ Site
 Install 
 
 ```
-mkdir -p ~/.vim/autoload ~/.vim/bundle && \
-curl -LSso ~/.vim/autoload/pathogen.vim https://tpo.pe/pathogen.vim
+$ mkdir -p ~/.vim/autoload ~/.vim/bundle && \
+$ curl -LSso ~/.vim/autoload/pathogen.vim https://tpo.pe/pathogen.vim
 ```
 
 Content to `~/.vimrc`
@@ -122,10 +122,14 @@ Site
 Install 
 
 ```
-cd ~/.vim/bundle/nerdtree
-git clone https://github.com/preservim/nerdtree.git 
+$ cd ~/.vim/bundle
+$ git clone https://github.com/preservim/nerdtree.git 
 ```
 
+Activig
+```
+:NERDTree
+```
 
 # vpnc
 
