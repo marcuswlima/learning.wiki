@@ -95,7 +95,7 @@ $ ./restore-vimrc
 alias vi='vim' >> ~/.bashrc  #Eliminar /usr/bin/vi
 ```
 
-**pathogen.vim**
+**pathogen.vim (plugin manager)**
 
 Site
 - https://github.com/tpope/vim-pathogen
@@ -115,7 +115,7 @@ syntax on
 filetype plugin indent on
 ```
 
-**The NERDTree**  
+**The NERDTree (plugin)**  
 Site
 - https://github.com/preservim/nerdtree
 
