@@ -95,6 +95,38 @@ $ ./restore-vimrc
 alias vi='vim' >> ~/.bashrc  #Eliminar /usr/bin/vi
 ```
 
+**pathogen.vim**
+
+Site
+- https://github.com/tpope/vim-pathogen
+
+
+Install 
+
+```
+mkdir -p ~/.vim/autoload ~/.vim/bundle && \
+curl -LSso ~/.vim/autoload/pathogen.vim https://tpo.pe/pathogen.vim
+```
+
+Content to `~/.vimrc`
+```
+execute pathogen#infect()
+syntax on
+filetype plugin indent on
+```
+
+**The NERDTree**  
+Site
+- https://github.com/preservim/nerdtree
+
+Install 
+
+```
+cd ~/.vim/bundle/nerdtree
+git clone https://github.com/preservim/nerdtree.git 
+```
+
+
 # vpnc
 
 **Install**
