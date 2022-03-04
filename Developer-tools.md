@@ -75,7 +75,7 @@ $ sudo mv /opt/eclipse /opt/eclipse-java
 ```
 **Linking the Eclipse executable**
 ```
-$ sudo ln -sf /opt/eclipse-java/ /usr/bin/eclipse-java
+$ sudo ln -sf /opt/eclipse-java/eclipse /usr/bin/eclipse-java
 ```
 **eclipse-java.desktop**
 ```
@@ -90,3 +90,35 @@ $ sudo ln -sf /opt/eclipse-java/ /usr/bin/eclipse-java
   Type=Application
   Terminal=0
 EOF
+```
+
+
+# Eclipse IDE for C++ Developers
+
+**Download(packages)**
+
+- https://www.eclipse.org/downloads/packages/
+
+**Install**
+```
+$ sudo tar -xzvf eclipse-cpp-2021-12-R-linux-gtk-x86_64.tar.gz -C /opt/
+$ sudo mv /opt/eclipse /opt/eclipse-cpp
+```
+**Linking the Eclipse executable**
+```
+$ sudo ln -sf /opt/eclipse-cpp/eclipse /usr/bin/eclipse-cpp
+```
+**eclipse-cpp.desktop**
+```
+# cat << EOF > /usr/share/applications/eclipse-cpp.desktop
+  [Desktop Entry]
+  Encoding=UTF-8
+  Name=Eclipse IDE c++
+  Comment=Eclipse IDE for c++ Developers
+  Exec=/usr/bin/eclipse-cpp
+  Icon=/opt/eclipse-cpp/icon.xpm
+  Categories=Application;Development;Java;IDE
+  Type=Application
+  Terminal=0
+EOF
+```
