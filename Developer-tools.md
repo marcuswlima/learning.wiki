@@ -64,28 +64,28 @@ $ sudo ln -sf /opt/pycharm-community-2021.3.2/bin/pycharm.sh /usr/local/bin/pych
 
 # Eclipse IDE for Java Developers
 
-**Download**
+**Download(packages)**
 
 - https://www.eclipse.org/downloads/packages/
 
 **Install**
 ```
-$ sudo mkdir -p /opt/eclipse-java
-$ sudo tar -xzvf eclipse-java-2021-12-R-linux-gtk-x86_64.tar.gz -C /opt/eclipse-java
+$ sudo tar -xzvf eclipse-java-2021-12-R-linux-gtk-x86_64.tar.gz -C /opt/
+$ sudo mv /opt/eclipse /opt/eclipse-java
 ```
 **Linking the Eclipse executable**
 ```
-$ sudo ln -sf /opt/eclipse-java/eclipse/eclipse /usr/bin/eclipse-java
+$ sudo ln -sf /opt/eclipse-java/ /usr/bin/eclipse-java
 ```
 **eclipse-java.desktop**
 ```
 # cat << EOF > /usr/share/applications/eclipse-java.desktop
   [Desktop Entry]
   Encoding=UTF-8
-  Name=Eclipse IDE
+  Name=Eclipse IDE Java
   Comment=Eclipse IDE for Java Developers
   Exec=/usr/bin/eclipse-java
-  Icon=/opt/eclipse-java/eclipse/icon.xpm
+  Icon=/opt/eclipse-java/icon.xpm
   Categories=Application;Development;Java;IDE
   Type=Application
   Terminal=0
