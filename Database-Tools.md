@@ -25,12 +25,12 @@ $ cp ~/Developer/github/learning.wiki/arquivos/sqlcl.jpg /opt/sqlcl/
 **sqlcl.desktop**
 ```
 # cat << EOF > /usr/share/applications/sqlcl.desktop
-  [Desktop Entry]
-  Name=Oracle SQLcl
-  Exec=/usr/local/bin/sqlcl /nolog
-  Terminal=true
-  Icon=/opt/sqlcl/sqlcl.jpg
-  Type=Application
+[Desktop Entry]
+Name=Oracle SQLcl
+Exec=/usr/local/bin/sqlcl /nolog
+Terminal=true
+Icon=/opt/sqlcl/sqlcl.jpg
+Type=Application
 EOF
 ```
 
@@ -91,14 +91,14 @@ sqldeveloper.desktop
 ```
 # cat << EOF > /usr/share/applications/sqldeveloper.desktop
 [Desktop Entry]
-  Name=Oracle SQL Developer
-  Comment=SQL Developer from Oracle
-  GenericName=SQL Tool
-  Exec=/usr/local/bin/sqldeveloper
-  Icon=/opt/sqldeveloper/icon.png
-  Type=Application
-  StartupNotify=true
-  Categories=Utility;Oracle;Development;SQL;
+Name=Oracle SQL Developer
+Comment=SQL Developer from Oracle
+GenericName=SQL Tool
+Exec=/usr/local/bin/sqldeveloper
+Icon=/opt/sqldeveloper/icon.png
+Type=Application
+StartupNotify=true
+Categories=Utility;Oracle;Development;SQL;
 EOF
 ```
 
@@ -205,14 +205,14 @@ $ sudo ln -sf /opt/pentaho-9.2/data-integration/spoon.sh /usr/local/bin/spoon
 
 # cat << EOF > /usr/share/applications/spoon.desktop
 [Desktop Entry]
-  Name=Pentaho Data Integrador
-  Comment=Pentaho Data Integrador
-  GenericName=SQL Tool
-  Exec=/usr/local/bin/spoon
-  Icon=/opt/pentaho-9.2/data-integration/spoon.png
-  Type=Application
-  StartupNotify=true
-  Categories=Utility;Oracle;Development;SQL;
+Name=Pentaho Data Integrador
+Comment=Pentaho Data Integrador
+GenericName=SQL Tool
+Exec=/usr/local/bin/spoon
+Icon=/opt/pentaho-9.2/data-integration/spoon.png
+Type=Application
+StartupNotify=true
+Categories=Utility;Oracle;Development;SQL;
 EOF
 
 ```

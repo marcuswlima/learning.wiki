@@ -47,14 +47,14 @@ $ sudo tar -xvzf pycharm-community-2021.3.2.tar.gz -C /opt
 **pycharm.desktop**
 ```
 # cat << EOF > /usr/share/applications/pycharm.desktop
-  [Desktop Entry]
-  Name=PyCharm
-  Comment=PyCharm 2121.3.2 (Community Edition)
-  GenericName=Python Tool
-  Exec=/usr/local/bin/pycharm
-  Icon=/opt/pycharm-community-2021.3.2/bin/pycharm.png
-  Type=Application
-  StartupNotify=true
+[Desktop Entry]
+Name=PyCharm
+Comment=PyCharm 2121.3.2 (Community Edition)
+GenericName=Python Tool
+Exec=/usr/local/bin/pycharm
+Icon=/opt/pycharm-community-2021.3.2/bin/pycharm.png
+Type=Application
+StartupNotify=true
 EOF
 
 $ sudo ln -sf /opt/pycharm-community-2021.3.2/bin/pycharm.sh /usr/local/bin/pycharm
@@ -80,15 +80,15 @@ $ sudo ln -sf /opt/eclipse-java/eclipse /usr/bin/eclipse-java
 **eclipse-java.desktop**
 ```
 # cat << EOF > /usr/share/applications/eclipse-java.desktop
-  [Desktop Entry]
-  Encoding=UTF-8
-  Name=Eclipse IDE Java
-  Comment=Eclipse IDE for Java Developers
-  Exec=/usr/bin/eclipse-java
-  Icon=/opt/eclipse-java/icon.xpm
-  Categories=Application;Development;Java;IDE
-  Type=Application
-  Terminal=0
+[Desktop Entry]
+Encoding=UTF-8
+Name=Eclipse IDE Java
+Comment=Eclipse IDE for Java Developers
+Exec=/usr/bin/eclipse-java
+Icon=/opt/eclipse-java/icon.xpm
+Categories=Application;Development;Java;IDE
+Type=Application
+Terminal=0
 EOF
 ```
 
@@ -111,14 +111,14 @@ $ sudo ln -sf /opt/eclipse-cpp/eclipse /usr/bin/eclipse-cpp
 **eclipse-cpp.desktop**
 ```
 # cat << EOF > /usr/share/applications/eclipse-cpp.desktop
-  [Desktop Entry]
-  Encoding=UTF-8
-  Name=Eclipse IDE c++
-  Comment=Eclipse IDE for c++ Developers
-  Exec=/usr/bin/eclipse-cpp
-  Icon=/opt/eclipse-cpp/icon.xpm
-  Categories=Application;Development;Java;IDE
-  Type=Application
-  Terminal=0
+[Desktop Entry]
+Encoding=UTF-8
+Name=Eclipse IDE c++
+Comment=Eclipse IDE for c++ Developers
+Exec=/usr/bin/eclipse-cpp
+Icon=/opt/eclipse-cpp/icon.xpm
+Categories=Application;Development;Java;IDE
+Type=Application
+Terminal=0
 EOF
 ```
