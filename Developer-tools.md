@@ -110,13 +110,16 @@ $ sudo ln -sf /opt/eclipse-cpp/eclipse /usr/bin/eclipse-cpp
 ```
 **eclipse-cpp.desktop**
 ```
+
+$ sudo cp ~/Developer/github/learning.wiki/arquivos/eclipse-c++.png /opt/eclipse-cpp/
+
 # cat << EOF > /usr/share/applications/eclipse-cpp.desktop
 [Desktop Entry]
 Encoding=UTF-8
-Name=Eclipse IDE c++
+Name=Eclipse c++
 Comment=Eclipse IDE for c++ Developers
 Exec=/usr/bin/eclipse-cpp
-Icon=/opt/eclipse-cpp/icon.xpm
+Icon=/opt/eclipse-cpp/eclipse-c++.png
 Categories=Application;Development;Java;IDE
 Type=Application
 Terminal=0

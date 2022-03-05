@@ -5,7 +5,8 @@
 1. ODI
 1. Ajustar o ICONE do SQLDeveloper
 1. Finalizar OracleXE
-1. OK - Data Modeler ñ RPM
+2. Icon Eclipse c++
+3. OK - Data Modeler ñ RPM
 
 # Linux Workstation
 
