@@ -1,3 +1,16 @@
+# Open JDK
+
+- https://openjdk.java.net/
+
+
+```
+### yum
+$ su -c "yum install java-1.8.0-openjdk"
+
+### apt
+$ sudo apt-get install openjdk-8-jdk
+```
+
 # Java SE Development Kit 11.0.14
 
 **Download**
