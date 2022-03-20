@@ -153,8 +153,8 @@ $ sudo yum install mysql-workbench-community*
 
 # Pentaho
 
-**Requirements - Java SE Development Kit 11.0.14**
-- https://github.com/marcuswlima/learning/wiki/Developer-tools#java-se-development-kit-11014
+**Requirements - OpenJDK 8**
+- https://github.com/marcuswlima/learning/wiki/Developer-tools#open-jdk
 
 **Download**
 
@@ -205,8 +205,8 @@ $ sudo ln -sf /opt/pentaho-9.2/data-integration/spoon.sh /usr/local/bin/spoon
 
 # cat << EOF > /usr/share/applications/spoon.desktop
 [Desktop Entry]
-Name=Pentaho Data Integrador
-Comment=Pentaho Data Integrador
+Name=Pentaho Data Integration
+Comment=Pentaho Data Integration
 GenericName=SQL Tool
 Exec=/usr/local/bin/spoon
 Icon=/opt/pentaho-9.2/data-integration/spoon.png
