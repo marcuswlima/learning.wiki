@@ -5,7 +5,7 @@
 
 ```
 ### yum
-$ su -c "yum install java-1.8.0-openjdk"
+$ su -c "yum install java-1.8.0-openjdk-devel"
 
 ### apt
 $ sudo apt-get install openjdk-8-jdk
