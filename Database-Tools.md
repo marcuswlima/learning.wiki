@@ -168,7 +168,7 @@ $ sudo yum install mysql-workbench-community*
 **Instalation**
 
 ```
-export PENTAHO_HOME=/opt/pentaho-9.2  >> /etc/profile
+export PENTAHO_HOME=/opt/pentaho-9.3  >> /etc/profile
 export PENTAHO_JAVA_HOME=$JAVA_HOME   >> /etc/profile
 
 # mkdir $PENTAHO_HOME
@@ -197,6 +197,16 @@ export PENTAHO_JAVA_HOME=$JAVA_HOME   >> /etc/profile
 | Data Integrator | $PENTAHO_HOME/data-integration/lib|
 | Reporter Designer | $PENTAHO_HOME/report-designer/lib/jdbc|
 | Schema Workbench | PENTAHO_HOME/schema-workbench/drivers|
+
+
+**Manutenções**
+
+data-integration/spoon.sh   
+- 60, BASEDIR=$PENTAHO_HOME/data-integration
+- 43, export SWT_GTK3=1
+
+data-integration/set-pentaho-env.sh   
+- 80, _PENTAHO_JAVA="$_PENTAHO_JAVA_HOME
 
 **Launcher**
 
