@@ -211,7 +211,7 @@ data-integration/set-pentaho-env.sh
 **Launcher**
 
 ```
-$ sudo ln -sf /opt/pentaho-9.2/data-integration/spoon.sh /usr/local/bin/spoon
+$ sudo ln -sf /opt/pentaho-9.3/data-integration/spoon.sh /usr/local/bin/spoon
 
 # cat << EOF > /usr/share/applications/spoon.desktop
 [Desktop Entry]
@@ -219,7 +219,7 @@ Name=Pentaho Data Integration
 Comment=Pentaho Data Integration
 GenericName=SQL Tool
 Exec=/usr/local/bin/spoon
-Icon=/opt/pentaho-9.2/data-integration/spoon.png
+Icon=/opt/pentaho-9.3/data-integration/spoon.png
 Type=Application
 StartupNotify=true
 Categories=Utility;Oracle;Development;SQL;
