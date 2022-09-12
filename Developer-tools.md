@@ -9,6 +9,9 @@ $ su -c "yum install java-1.8.0-openjdk-devel"
 
 ### apt
 $ sudo apt-get install openjdk-8-jdk
+
+export JAVA_HOME=/usr/bin/java >> /etc/profile
+
 ```
 
 # Java SE Development Kit 11.0.14
