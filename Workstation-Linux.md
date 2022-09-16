@@ -25,14 +25,14 @@ $ sudo apt-get install git
 
 # Projects
 
-**Github**
+## Github
 ```
 $ mkdir -p ~/Developer/github
 ```
 
-## learning
-- [learning](https://github.com/marcuswlima/learning)  
-- [Gerar Token](https://github.com/settings/tokens/new)
+### learning
+- https://github.com/marcuswlima/learning
+- [Gerar Token](https://github.com/settings/tokens)
 
 ```
 $ cd ~/Developer/github
@@ -41,12 +41,15 @@ $ cd ~/Developer/github/learning
 $ git config --global user.name "marcuswlima"
 $ git config --global user.email "marcuswlima@gmail.com"
 $ git config --global core.editor "vim --nofork"
-$ git config remote set-url origin https://<token-gerado>@github.com/marcuswlima/learning.git
+$ git remote set-url origin https://<token-gerado>@github.com/marcuswlima/learning.git
 
 export LEARNING=~/Developer/github/learning >> ~/.bashrc
 ```
 
-- [learning.wiki](https://github.com/marcuswlima/learning/wiki)  
+### learning.wiki
+
+- https://github.com/marcuswlima/learning/wiki
+
 ```
 $ cd ~/Developer/github
 $ git clone https://github.com/marcuswlima/learning.wiki.git
@@ -58,13 +61,15 @@ $ git config remote set-url origin https://<token-gerado>@github.com/marcuswlima
 
 ```
 
-**TJPA**
+## TJPA
 
 ```
 $ mkdir -p ~/Developer/TJPA
 ```
 
- - [Datawarehouse](https://gitlab.tjpa.jus.br/administracao-de-dados/datawarehouse.git)   
+### datawarehouse
+
+ - https://gitlab.tjpa.jus.br/administracao-de-dados/datawarehouse.git
 ```
 $ cd ~/Developer/TJPA  
 $ git clone https://gitlab.tjpa.jus.br/administracao-de-dados/datawarehouse.git
@@ -76,7 +81,9 @@ $ git config --global core.editor "vim --nofork"
 export TJPA=~/Developer/TJPA >> ~/.bashrc
 
 ```  
- - [marcuswilliam](https://gitlab.tjpa.jus.br/administracao-de-dados/marcuswilliam.git)   
+
+### marcuswilliam
+- https://gitlab.tjpa.jus.br/administracao-de-dados/marcuswilliam.git
 ```
 $ cd ~/Developer/TJPA
 $ git clone https://gitlab.tjpa.jus.br/administracao-de-dados/marcuswilliam.git
