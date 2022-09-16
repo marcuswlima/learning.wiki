@@ -30,14 +30,18 @@ $ sudo apt-get install git
 $ mkdir -p ~/Developer/github
 ```
 
+## learning
 - [learning](https://github.com/marcuswlima/learning)  
+- [Gerar Token](https://github.com/settings/tokens/new)
+
 ```
 $ cd ~/Developer/github
 $ git clone https://github.com/marcuswlima/learning.git
 $ cd ~/Developer/github/learning
-$ git config --global user.name "Marcus William"
+$ git config --global user.name "marcuswlima"
 $ git config --global user.email "marcuswlima@gmail.com"
 $ git config --global core.editor "vim --nofork"
+$ git config remote set-url origin https://<token-gerado>@github.com/marcuswlima/learning.git
 
 export LEARNING=~/Developer/github/learning >> ~/.bashrc
 ```
@@ -47,11 +51,11 @@ export LEARNING=~/Developer/github/learning >> ~/.bashrc
 $ cd ~/Developer/github
 $ git clone https://github.com/marcuswlima/learning.wiki.git
 $ cd ~/Developer/github/learning.wiki
-$ git config --global user.name "Marcus William"
+$ git config --global user.name "marcuswlima"
 $ git config --global user.email "marcuswlima@gmail.com"
 $ git config --global core.editor "vim --nofork"
+$ git config remote set-url origin https://<token-gerado>@github.com/marcuswlima/learning.git
 
-export TJPA=~/Developer/TJPA >> ~/.bashrc
 ```
 
 **TJPA**
@@ -68,6 +72,9 @@ $ cd ~/Developer/TJPA/datawarehouse
 $ git config --global user.name "Marcus William"
 $ git config --global user.email "marcus.william@tjpa.jus.br"
 $ git config --global core.editor "vim --nofork"
+
+export TJPA=~/Developer/TJPA >> ~/.bashrc
+
 ```  
  - [marcuswilliam](https://gitlab.tjpa.jus.br/administracao-de-dados/marcuswilliam.git)   
 ```
@@ -77,6 +84,8 @@ $ cd ~/Developer/TJPA/marcuswilliam
 $ git config --global user.name "Marcus William"
 $ git config --global user.email "marcus.william@tjpa.jus.br"
 $ git config --global core.editor "vim --nofork"
+
+export TJPA=~/Developer/TJPA >> ~/.bashrc
 ```
 
 # vim
