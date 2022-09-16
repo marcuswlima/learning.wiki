@@ -57,7 +57,7 @@ $ cd ~/Developer/github/learning.wiki
 $ git config --global user.name "marcuswlima"
 $ git config --global user.email "marcuswlima@gmail.com"
 $ git config --global core.editor "vim --nofork"
-$ git config remote set-url origin https://<token-gerado>@github.com/marcuswlima/learning.git
+$ git remote set-url origin https://<token-gerado>@github.com/marcuswlima/learning.git
 
 ```
 
