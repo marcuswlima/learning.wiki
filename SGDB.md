@@ -14,6 +14,8 @@
    - `$ sudo apt-get install mysql-community-server`
 1. Adminstration
    - `$ sudo systemctl [status|start|stop] mysql`
+1. Running scripts
+   - `$ sudo mysql -v --force < script.sql > script.log`
 
 - https://dev.mysql.com/doc/mysql-apt-repo-quick-guide/en/
 
