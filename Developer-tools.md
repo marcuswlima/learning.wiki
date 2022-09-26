@@ -30,8 +30,9 @@ export JAVA_HOME=/usr/java/jdk-11.0.14/ >> /etc/profile
 
 ### apt
 $ sudo dpkg -i jdk-11.0*
-$ sudo ln -s /usr/lib/jvm/jdk-11/bin/java /usr/bin/java
-$ sudo ln -s /usr/lib/jvm/jdk-11/bin/javac /usr/bin/javac
+$ sudo alternatives --install /usr/bin/java java /usr/lib/jvm/jdk-11/bin/java 2
+$ sudo alternatives --install /usr/bin/javac java /usr/lib/jvm/jdk-11/bin/javac 2
+
 
 export JAVA_HOME=/usr/lib/jvm/jdk-11 >> /etc/profile
 
