@@ -6,6 +6,8 @@
    - https://dev.mysql.com/downloads/repo/apt/
 1. Adding the **MySQL APT Repository**
    - `$  sudo dpkg -i mysql-apt-config_w.x.y-z_all.deb`
+1. Fixing local key
+   - `sudo apt-key export 3A798D29 | sudo gpg --dearmour -o /etc/apt/trusted.gpg.d/mysql-key.gpg`
 1. Update system package information
    - `$ sudo apt-get update`
 1. Installing MySQL
