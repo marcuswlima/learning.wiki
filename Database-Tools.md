@@ -151,6 +151,12 @@ $ ./runInstaller -jreLoc /usr/java/jdk-11.0.14/
 $ sudo yum install mysql-workbench-community*
 ```
 
+**Install .deb**
+```
+$ sudo dpkg -i  mysql-workbench-community*
+
+```
+
 # Pentaho
 
 **Requirements - OpenJDK 8**
