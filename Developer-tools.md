@@ -2,7 +2,6 @@
 
 - https://openjdk.java.net/
 
-
 ```
 ### yum
 $ su -c "yum install java-1.8.0-openjdk-devel"
@@ -30,8 +29,10 @@ export JAVA_HOME=/usr/java/jdk-11.0.14/ >> /etc/profile
 
 ### apt
 $ sudo dpkg -i jdk-11.0*
-$ sudo alternatives --install /usr/bin/java java /usr/lib/jvm/jdk-11/bin/java 2
-$ sudo alternatives --install /usr/bin/javac java /usr/lib/jvm/jdk-11/bin/javac 2
+$ sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk-11/bin/java 2
+$ sudo update-alternatives --install /usr/bin/javac java /usr/lib/jvm/jdk-11/bin/javac 2
+
+$ sudo update-alternatives --config java -- option 2
 
 
 export JAVA_HOME=/usr/lib/jvm/jdk-11 >> /etc/profile
