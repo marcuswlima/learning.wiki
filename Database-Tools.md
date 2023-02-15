@@ -119,9 +119,30 @@ Providenciar `git pull` do projeto marcuswilliam@gitlab.tjpa.jus.br
 
 **3. User Defined Reports**
 
+Os relatórios estão armazenados no arquivo `~/Developer/TJPA/marcuswilliam/OracleSQLDeveloper/UserReports.xml`
+- Linux
 ```
-$ cp -vf ~/Developer/TJPA/marcuswilliam/OracleSQLDeveloper/UserReports.xml ~/.sqldeveloper/
+$ relatorios=~/Developer/TJPA/marcuswilliam/OracleSQLDeveloper/UserReports.xml
+$ cp -vf relatorios ~/.sqldeveloper/
 ```
+- Windows
+
+```
+c:\> set RELATORIOS="~/Developer/TJPA/marcuswilliam/OracleSQLDeveloper/UserReports.xml"
+
+c:\> copy %RELATORIOS %SQL_DEVELOPER_GIT% D:\Users\marcus.william\AppData\Roaming\SQL Developer
+
+```
+
+
+**4. Configuring Englis Language**
+- Adicionar as 2 linhas de contúdo no arquivo `sqldeveloper\sqldeveloper\bin\sqldeveloper.conf`
+```
+AddVMOption -Duser.language=en
+AddVMOption -Duser.country=US
+```
+- Linux 
+- Windows  
 
 # Oracle Data Integrator 11gR1 (11.1.1.9.0)
 
