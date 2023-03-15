@@ -26,40 +26,43 @@ $ sudo apt-get install git
 # Projects
 
 ## Github
-```
-$ mkdir -p ~/Developer/github
-```
 
-### learning
-- https://github.com/marcuswlima/learning
-- [Gerar Token](https://github.com/settings/tokens)
+1. **Criar pasta**
+    ```
+    $ mkdir -p ~/Developer/github
+    ```
+1. **Gerar Token**
+    - https://github.com/settings/tokens
 
-```
-$ cd ~/Developer/github
-$ git clone https://github.com/marcuswlima/learning.git
-$ cd ~/Developer/github/learning
-$ git config --global user.name "marcuswlima"
-$ git config --global user.email "marcuswlima@gmail.com"
-$ git config --global core.editor "vim --nofork"
-$ git remote set-url origin https://<token-gerado>@github.com/marcuswlima/learning.git
+1. **learning**
+    - https://github.com/marcuswlima/learning     
 
-export LEARNING=~/Developer/github/learning >> ~/.bashrc
-```
+    ```
+    $ cd ~/Developer/github
+    $ git clone https://github.com/marcuswlima/learning.git
+    $ cd ~/Developer/github/learning
+    $ git config --global user.name "marcuswlima"
+    $ git config --global user.email "marcuswlima@gmail.com"
+    $ git config --global core.editor "vim --nofork"
+    $ git remote set-url origin https://<token-gerado>@github.com/marcuswlima/learning.git
 
-### learning.wiki
+    export LEARNING=~/Developer/github/learning >> ~/.bashrc
+    ```
 
-- https://github.com/marcuswlima/learning/wiki
+1. **learning.wiki**
 
-```
-$ cd ~/Developer/github
-$ git clone https://github.com/marcuswlima/learning.wiki.git
-$ cd ~/Developer/github/learning.wiki
-$ git config --global user.name "marcuswlima"
-$ git config --global user.email "marcuswlima@gmail.com"
-$ git config --global core.editor "vim --nofork"
-$ git remote set-url origin https://<token-gerado>@github.com/marcuswlima/learning.git
+    - https://github.com/marcuswlima/learning/wiki
 
-```
+    ```
+    $ cd ~/Developer/github
+    $ git clone https://github.com/marcuswlima/learning.wiki.git
+    $ cd ~/Developer/github/learning.wiki
+    $ git config --global user.name "marcuswlima"
+    $ git config --global user.email "marcuswlima@gmail.com"
+    $ git config --global core.editor "vim --nofork"
+    $ git remote set-url origin https://<token-gerado>@github.com/marcuswlima/learning.git
+
+    ```
 
 ## TJPA
 
