@@ -167,4 +167,23 @@ $ sudo apt-get install vpnc
 |  ID | tjpa|
 |  secret | tribunal
 
+**projeto**
+- https://github.com/streambinder/vpnc
 
+# open-ssh
+
+**Install**
+
+```
+$ sudo apt-get update
+$ sudo apt-get install openssh-server net-tools
+```
+
+**star**
+
+```
+$ sudo service ssh start
+```
+
+**projeto**
+- www.openssh.com
