@@ -11,6 +11,26 @@ $ sudo dpkg -i google-chrome-stable_current_amd64.deb
 
 ```
 
+# open-ssh
+
+**Install**
+
+```
+$ sudo apt-get update
+$ sudo apt-get install openssh-server net-tools
+```
+
+**star**
+
+```
+$ sudo service ssh start
+```
+
+**projeto**
+- www.openssh.com
+
+
+
 # Git
 
 ```
@@ -170,20 +190,3 @@ $ sudo apt-get install vpnc
 **projeto**
 - https://github.com/streambinder/vpnc
 
-# open-ssh
-
-**Install**
-
-```
-$ sudo apt-get update
-$ sudo apt-get install openssh-server net-tools
-```
-
-**star**
-
-```
-$ sudo service ssh start
-```
-
-**projeto**
-- www.openssh.com
