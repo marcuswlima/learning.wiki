@@ -58,7 +58,6 @@
     ```
 
 
-
 # SQLDeveloper
 
 1. Requirements
@@ -209,4 +208,44 @@
     Categories=Utility;Oracle;Development;SQL;
     EOF
 
+    ```
+# Spark
+
+1. Requirements - OpenJDK 11
+
+    - https://github.com/marcuswlima/learning/wiki/Developer-tools#open-jdk
+
+1. Download
+
+    - https://hadoop.apache.org/releases.html
+    - Binary download
+
+1. Instalation
+    ```
+    tar –xzvf ~/Downloads/hadoop-3.3.5.tar.gz -C /opt
+    ```
+1. Configuring `Java`
+    ```
+    /opt/hadoop-3.3.5/etc/hadoop/hadoop-env.sh 
+    (line 54) export JAVA_HOME=/usr/lib/jvm/java-11-openjdk-amd64/
+    (line 90) export HADOOP_OPTS="$HADOOP_OPTS -XX:-PrintWarnings -Djava.library.path=${HADOOP_COMMON_LIB_NATIVE_DIR}"
+    ```
+1. Arquivo `~/.bashrc`
+    ```
+    export HDFS_NAMENODE_USER="spark"  ###alterar se nacessário
+    export HADOOP_HOME="/opt/hadoop-3.3.5"
+    export HADOOP_COMMON_HOME="${HADOOP_HOME}"
+    export HADOOP_HDFS_HOME="${HADOOP_HOME}"
+    export HADOOP_MAPRED_HOME="${HADOOP_HOME}"
+    export HADOOP_YARN_HOME="${HADOOP_HOME}"
+    export HADOOP_CONF_DIR="${HADOOP_HOME}/etc/hadoop"
+    export HADOOP_COMMON_LIB_NATIVE_DIR="${HADOOP_HOME}/lib/native"
+    export HADOOP_OPTS="$HADOOP_OPTS -XX:-PrintWarnings -Djava.library.path=${HADOOP_COMMON_LIB_NATIVE_DIR}"
+    export LD_LIBRARY_PATH="${HADOOP_COMMON_LIB_NATIVE_DIR}"
+    export JAVA_HOME="/usr/lib/jvm/java-11-openjdk-amd64/"
+    export HDFS_DATANODE_USER="${HDFS_NAMENODE_USER}"
+    export HDFS_SECONDARYNAMENODE_USER="${HDFS_NAMENODE_USER}"
+    export YARN_RESOURCEMANAGER_USER="${HDFS_NAMENODE_USER}"
+    export YARN_NODEMANAGER_USER="${HDFS_NAMENODE_USER}"
+    export PATH="$PATH:${HADOOP_HOME}/sbin:${HADOOP_HOME}/bin:${JAVA_HOME}/bin"
     ```
