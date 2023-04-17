@@ -209,7 +209,7 @@
     EOF
 
     ```
-# Spark
+# Haddop
 
 1. Requirements - OpenJDK 11
 
