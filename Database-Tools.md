@@ -220,6 +220,11 @@
     - https://hadoop.apache.org/releases.html
     - Binary download
 
+1. User
+    ```
+    # useradd haddop
+    # passwd haddop
+    ```
 1. Instalation
     ```
     tar –xzvf ~/Downloads/hadoop-3.3.5.tar.gz -C /opt
