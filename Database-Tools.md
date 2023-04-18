@@ -211,24 +211,30 @@
     ```
 # Haddop
 
+1. configuring hostname
+    - `/etc/hostname`
+    - `/etc/hosts`
 1. Requirements - OpenJDK 11
 
     - https://github.com/marcuswlima/learning/wiki/Developer-tools#open-jdk
+
+1. User
+    1. Criar usuário
+        ```
+        # useradd <user> -m -s /bin/bash
+        # passwd <user>
+        ```
+    1. Utilizar usuário em ambiente X
 
 1. Download
 
     - https://hadoop.apache.org/releases.html
     - Binary download
 
-1. User
+1. Arquivo `~/.bashrc`
     ```
-    # useradd spark
-    # passwd spark
-    ```
-1. Arquivo `/home/haddop/.bashrc`
-    ```
-    export HDFS_NAMENODE_USER="spark" 
-    export HADOOP_HOME="/home/spark/hadoop-3.3.5"
+    export HDFS_NAMENODE_USER="${USER}" 
+    export HADOOP_HOME="${HOME}/hadoop-3.3.5"
     export HADOOP_COMMON_HOME="${HADOOP_HOME}"
     export HADOOP_HDFS_HOME="${HADOOP_HOME}"
     export HADOOP_MAPRED_HOME="${HADOOP_HOME}"
@@ -247,13 +253,11 @@
     
 1. Instalation
     ```
-    # tar –xzvf ~/Downloads/hadoop-3.3.5.tar.gz -C /opt
-    # mkdir /opt/hadoop-3.3.5/logs
-    # chmod o+w /opt/hadoop-3.3.5/logs
+    # tar –xzvf ~/Downloads/hadoop-3.3.5.tar.gz -C ~
     ```
 1. Configuring `Java`
     ```
-    /opt/hadoop-3.3.5/etc/hadoop/hadoop-env.sh 
+    ~/hadoop-3.3.5/etc/hadoop/hadoop-env.sh 
     (line 54) export JAVA_HOME=/usr/lib/jvm/java-11-openjdk-amd64/
     (line 90) export HADOOP_OPTS="$HADOOP_OPTS -XX:-PrintWarnings -Djava.library.path=${HADOOP_COMMON_LIB_NATIVE_DIR}"
     ```
