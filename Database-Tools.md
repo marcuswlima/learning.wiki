@@ -211,7 +211,7 @@
     ```
 # Haddop
 
-1. configuring hostname
+1. Configuring hostname
     - `/etc/hostname`
     - `/etc/hosts`
 1. Requirements - OpenJDK 11
@@ -260,4 +260,11 @@
     ~/hadoop-3.3.5/etc/hadoop/hadoop-env.sh 
     (line 54) export JAVA_HOME=/usr/lib/jvm/java-11-openjdk-amd64/
     (line 90) export HADOOP_OPTS="$HADOOP_OPTS -XX:-PrintWarnings -Djava.library.path=${HADOOP_COMMON_LIB_NATIVE_DIR}"
+    ```
+
+1. Configuring `ssh`
+    ```
+    ssh-keygen -t rsa -P '' -f ~/.ssh/id_rsa
+    cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
+    chmod 0600 ~/.ssh/authorized_keys
     ```
