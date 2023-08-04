@@ -46,11 +46,15 @@
 
 **Administração**
 
-
 ```
 $ sudo mysql -u root -p //login com usuario root 
 $ sudo mysql -f -v -u root --password=M$ql1974 < script.sql > _script.log // aplicando um script
 ```
+
+**Links Interessantes**
+
+- https://linuxhint.com/change-mysql-root-password-ubuntu/
+
 # OracleXe
 
 **Download**
