@@ -48,7 +48,8 @@
 
 
 ```
-$ mysql -f -v -u root --password=M$ql1974 < script.sql > _script.log
+$ sudo mysql -u root -p //login com usuario root 
+$ sudo mysql -f -v -u root --password=M$ql1974 < script.sql > _script.log // aplicando um script
 ```
 # OracleXe
 
