@@ -143,3 +143,11 @@ Type=Application
 Terminal=0
 EOF
 ```
+
+# c++
+
+**MySQL Connector**
+```
+$ sudo apt install libmsqlcppconn-dev
+```
+
