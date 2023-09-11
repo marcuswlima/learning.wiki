@@ -1,4 +1,7 @@
-# Open JDK
+# Java
+
+
+## Open JDK
 
 - https://openjdk.java.net/
 
@@ -9,34 +12,29 @@ $ su -c "yum install java-1.8.0-openjdk-devel"
 ### apt
 $ sudo apt-get install openjdk-8-jdk
 
-export JAVA_HOME=/usr/bin/java >> /etc/profile
-
 ```
 
-# Java SE Development Kit 11.0.14
+## Oracle Java
 
-**Download**
 
-- https://www.oracle.com/java/technologies/downloads/#java11
-
-**Instalação**
+- https://www.oracle.com/java/technologies/downloads/
 
 ```
 ### rpm 
 $ sudo rpm -ivh jdk-11.0*
 
-# echo export JAVA_HOME=/usr/java/jdk-11.0.14/ >> /etc/profile
-
 ### apt
-$ sudo dpkg -i jdk-11.0*
+$ sudo dpkg -i jdk*
+
+
+```
+
+## `update-alternatives` 
+
+```
 $ sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk-11/bin/java 2
 $ sudo update-alternatives --install /usr/bin/javac java /usr/lib/jvm/jdk-11/bin/javac 2
-
 $ sudo update-alternatives --config java -- option 2
-
-
-# echo export JAVA_HOME=/usr/lib/jvm/jdk-11 >> /etc/profile
-
 ```
 
 # VSCode
