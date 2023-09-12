@@ -4,7 +4,7 @@
     - https://www.oracle.com/tools/downloads/sqlcl-downloads.html
 
 1. Requirements
-    - JDK 11
+    - JDK 11 or above
 
 1. Install
 
@@ -105,10 +105,15 @@
 
 
 1. Requirements
-    - [Java 11](https://www.oracle.com/java/technologies/downloads/#java11)
+    - [Java SE Development Kit 7u21](https://www.oracle.com/java/technologies/javase/javase7-archive-downloads.html)
 
 1. Download
     - https://www.oracle.com/middleware/technologies/data-integrator-downloads.html
+
+	Serão baixados os arquivos  
+	- ofm_odi_generic_11.1.1.9.0_disk1_1of2.zip (2.0Gb)
+	- ofm_odi_generic_11.1.1.9.0_disk1_2of2.zip (1.2Gb)
+
 
 1. Instalação
 
@@ -116,8 +121,7 @@
     $ unzip ofm_odi_generic_11.1.1.9.0_disk1_1of2.zip
     $ unzip ofm_odi_generic_11.1.1.9.0_disk1_2of2.zip
     $ cd Disk1
-    $ DISPLAY=:0; export DISPLAY
-    $ ./runInstaller -jreLoc /usr/java/jdk-11.0.14/
+    $ ./runInstaller -jreLoc /usr/lib/jvm/jdk1.7.0_21 -ignoreSysPrereqs 
     ```
 # MySQL Workbench
 
