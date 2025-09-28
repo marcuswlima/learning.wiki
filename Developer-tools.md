@@ -1,6 +1,5 @@
 # Java
 
-
 ## Open JDK
 
 - https://openjdk.java.net/
@@ -37,6 +36,13 @@ $ sudo update-alternatives --install /usr/bin/javac java /usr/lib/jvm/jdk-11/bin
 $ sudo update-alternatives --config java -- option 2
 ```
 
+## JAVA_HOME
+
+```bash
+export JAVA_HOME=/usr/lib/jvm/java-11-openjdk
+export PATH=$JAVA_HOME/bin:$PATH
+```
+
 # VSCode
 
 ```
@@ -48,6 +54,14 @@ $ sudo sh -c 'echo -e "[code]\nname=Visual Studio Code\nbaseurl=https://packages
 $ yum check-update
 $ sudo yum install code
 ```
+
+# Extensions
+- Oracle
+- markdownlint
+- PlantUML
+- Fabric Studio
+- Power Bi Studio
+
 
 # PyCharm
 
