@@ -4,13 +4,12 @@
 
 - https://openjdk.java.net/
 
-```
+```bash
 ### yum
 $ su -c "yum install java-1.8.0-openjdk-devel"
 
 ### apt
 $ sudo apt-get install openjdk-8-jdk
-
 ```
 
 ## Oracle Java
@@ -18,36 +17,78 @@ $ sudo apt-get install openjdk-8-jdk
 
 - https://www.oracle.com/java/technologies/downloads/
 
-```
+```bash
 ### rpm 
 $ sudo rpm -ivh jdk-11.0*
 
 ### apt
 $ sudo dpkg -i jdk*
-
-
 ```
 
 ## `update-alternatives` 
 
-```
+```bash
 $ sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk-11/bin/java 2
 $ sudo update-alternatives --install /usr/bin/javac java /usr/lib/jvm/jdk-11/bin/javac 2
 $ sudo update-alternatives --config java -- option 2
 ```
 
-## JAVA_HOME
+
+## `JAVA_HOME` em `~/.bash_profile`
 
 ```bash
 export JAVA_HOME=/usr/lib/jvm/java-11-openjdk
 export PATH=$JAVA_HOME/bin:$PATH
 ```
 
+# PowerShell
+
+## Instalação
+
+```bash
+## Obter Chave pública da Microsoft
+$ sudo rpm --import https://packages.microsoft.com/keys/microsoft.asc
+
+## Criar repositório local da Microsoft
+$ curl https://packages.microsoft.com/config/rhel/7/prod.repo | sudo tee /etc/yum.repos.d/microsoft.repo
+
+## Atualizar metadados dos repositórios
+$ sudo dnf makecache
+
+##Instalar
+$ sudo dnf install powershell
+
+##Executar
+$ pwsh
+```
+
+## `powershell.desktop`
+
+```bash
+[Desktop Entry]
+Name=PowerShell
+Comment=Abrir o PowerShell no Fedora
+Exec=pwsh
+Icon=utilities-terminal
+Terminal=true
+Type=Application
+Categories=Development;Utility;
+```
+
+
+```bash
+$ sudo vim /usr/share/applications/powershell.desktop
+$ sudo cp /usr/share/applications/powershell.desktop ~/Desktop
+$ chmod +x ~/Desktop/powershell.desktop
+```
+
 # VSCode
 
-```
-## Adding repository
+```bash
+## Obter Chave pública da Microsoft
 $ sudo rpm --import https://packages.microsoft.com/keys/microsoft.asc
+
+## Criar repositório local da Microsoft
 $ sudo sh -c 'echo -e "[code]\nname=Visual Studio Code\nbaseurl=https://packages.microsoft.com/yumrepos/vscode\nenabled=1\ngpgcheck=1\ngpgkey=https://packages.microsoft.com/keys/microsoft.asc" > /etc/yum.repos.d/vscode.repo'
 
 ## Update cache and install
@@ -75,7 +116,7 @@ $ sudo tar -xvzf pycharm-community-2021.3.2.tar.gz -C /opt
 ```
 
 **pycharm.desktop**
-```
+```bash
 # cat << EOF > /usr/share/applications/pycharm.desktop
 [Desktop Entry]
 Name=PyCharm
@@ -99,17 +140,17 @@ $ sudo ln -sf /opt/pycharm-community-2021.3.2/bin/pycharm.sh /usr/local/bin/pych
 - https://www.eclipse.org/downloads/packages/
 
 **Install**
-```
+```bash
 $ sudo tar -xzvf eclipse-java-2021-12-R-linux-gtk-x86_64.tar.gz -C /opt/
 $ sudo mv /opt/eclipse /opt/eclipse-java
 ```
 **Linking the Eclipse executable**
-```
+```bash
 $ sudo ln -sf /opt/eclipse-java/eclipse /usr/bin/eclipse-java
 ```
 **eclipse-java.desktop**
-```
-# cat << EOF > /usr/share/applications/eclipse-java.desktop
+```bash (root)
+$ cat << EOF > /usr/share/applications/eclipse-java.desktop
 [Desktop Entry]
 Encoding=UTF-8
 Name=Eclipse IDE Java
@@ -130,20 +171,20 @@ EOF
 - https://www.eclipse.org/downloads/packages/
 
 **Install**
-```
+```bash
 $ sudo tar -xzvf eclipse-cpp-2021-12-R-linux-gtk-x86_64.tar.gz -C /opt/
 $ sudo mv /opt/eclipse /opt/eclipse-cpp
 ```
 **Linking the Eclipse executable**
-```
+```bash
 $ sudo ln -sf /opt/eclipse-cpp/eclipse /usr/bin/eclipse-cpp
 ```
 **eclipse-cpp.desktop**
-```
+```bash
 
 $ sudo cp ~/Developer/github/learning.wiki/arquivos/eclipse-c++.png /opt/eclipse-cpp/
 
-# cat << EOF > /usr/share/applications/eclipse-cpp.desktop
+$ cat << EOF > /usr/share/applications/eclipse-cpp.desktop
 [Desktop Entry]
 Encoding=UTF-8
 Name=Eclipse c++
@@ -159,7 +200,7 @@ EOF
 # c++
 
 **MySQL Connector**
-```
+```bash
 $ sudo apt install libmsqlcppconn-dev
 ```
 
