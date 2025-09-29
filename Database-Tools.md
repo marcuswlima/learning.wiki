@@ -1,39 +1,38 @@
 # SQLcl
 
-1. Download
+## Download
     - https://www.oracle.com/tools/downloads/sqlcl-downloads.html
 
-1. Requirements
-    - JDK 11 or above
+## Install
 
-1. Install
+```bash
+### Download
+$ cd ~/Downloads
+$ wget https://download.oracle.com/otn_software/java/sqldeveloper/sqlcl-latest.zip
 
-    ```
-    ### Download
-    $ cd ~/Downloads
-    $ wget https://download.oracle.com/otn_software/java/sqldeveloper/sqlcl-latest.zip
+### Instalação
+$ sudo unzip ~/Downloads/sqlcl-latest.zip -C /opt
+$ sudo ln -sf /opt/sqlcl/bin/sql /usr/local/bin/sqlcl
 
-    ### Instalação
-    $ sudo unzip ~/Downloads/sqlcl-latest.zip -C /opt
-    $ sudo ln -sf /opt/sqlcl/bin/sql /usr/local/bin/sqlcl
+### Icon
+$ cp ~/Developer/github/learning.wiki/arquivos/sqlcl.jpg /opt/sqlcl/
+```
 
-    ### Icon
-    $ cp ~/Developer/github/learning.wiki/arquivos/sqlcl.jpg /opt/sqlcl/
-
-    ```
-
-1. sqlcl.desktop
-    ```
-    # cat << EOF > /usr/share/applications/sqlcl.desktop
-    [Desktop Entry]
-    Name=Oracle SQLcl
-    Exec=/usr/local/bin/sqlcl /nolog
-    Terminal=true
-    Icon=/opt/sqlcl/sqlcl.jpg
-    Type=Application
-    EOF
-    ```
-
+## sqlcl.desktop
+```
+[Desktop Entry]
+Name=Oracle SQLcl
+Exec=/usr/local/bin/sqlcl /nolog
+Terminal=true
+Icon=/opt/sqlcl/sqlcl.jpg
+Type=Application
+EOF
+```
+```bash
+$ sudo vim /usr/share/applications/sqlcl.desktop
+$ sudo cp /usr/share/applications/sqlcl.desktop ~/Desktop
+$ sudo chmod +x ~/Desktop/sqlcl.desktop
+```
 
 # DataModeler
 
