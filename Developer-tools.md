@@ -75,11 +75,10 @@ Type=Application
 Categories=Development;Utility;
 ```
 
-
 ```bash
 $ sudo vim /usr/share/applications/powershell.desktop
 $ sudo cp /usr/share/applications/powershell.desktop ~/Desktop
-$ chmod +x ~/Desktop/powershell.desktop
+$ sudo chmod +x ~/Desktop/powershell.desktop
 ```
 
 # VSCode
