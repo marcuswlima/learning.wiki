@@ -1,6 +1,7 @@
 # SQLcl
 
 ## Download
+
     - https://www.oracle.com/tools/downloads/sqlcl-downloads.html
 
 ## Install
@@ -18,43 +19,52 @@ $ sudo cp ~/Developer/github/learning.wiki/arquivos/sqlcl.jpg /opt/sqlcl/
 ```
 
 ## /opt/sqlcl/sqlcl.sh
-```bash
-/opt/sqlcl/bin/sql $*
-```
 
 ```bash
 $ sudo vim /opt/sqlcl/sqlcl.sh
 $ sudo chmod +x /opt/sqlcl/sqlcl.sh
 ```
 
-## /usr/local/bin/sqlcl
 ```bash
-/opt/sqlcl/sqlcl.sh $*
+#!/bin/bash
+/opt/sqlcl/bin/sql $*
 ```
+
+## /usr/local/bin/sqlcl
+
 ```bash
 $ sudo vim /usr/local/bin/sqlcl
 $ sudo chmod +x /usr/local/bin/sqlcl
 ```
 
+```bash
+#!/bin/bash
+/opt/sqlcl/sqlcl.sh $*
+```
+
 
 ## sqlcl.desktop
+
+```bash
+## Criar arquivo
+$ sudo vim /usr/share/applications/sqlcl.desktop 
 ```
+
+```TXT
 [Desktop Entry]
 Name=Oracle SQLcl
 Exec=/usr/local/bin/sqlcl /nolog
 Terminal=true
 Icon=/opt/sqlcl/sqlcl.jpg
 Type=Application
-EOF
 ```
+
 ```bash
-$ sudo vim /usr/share/applications/sqlcl.desktop
+## Posicionar arquivo do Desktop
 $ sudo cp /usr/share/applications/sqlcl.desktop ~/Desktop
+## Privilégios de execução
 $ sudo chmod +x ~/Desktop/sqlcl.desktop
 ```
-
-
-
 
 # DataModeler
 
