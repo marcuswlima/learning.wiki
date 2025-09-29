@@ -33,11 +33,13 @@ $ sudo update-alternatives --install /usr/bin/javac java /usr/lib/jvm/jdk-11/bin
 $ sudo update-alternatives --config java -- option 2
 ```
 
+$ sudo update-alternatives --install /usr/bin/java java jdk-17.0.2 20
+
 
 ## `JAVA_HOME` em `~/.bash_profile`
 
 ```bash
-export JAVA_HOME=/usr/lib/jvm/java-11-openjdk
+export JAVA_HOME=/usr/lib/jvm/jdk-17.0.16-oracle-x64
 export PATH=$JAVA_HOME/bin:$PATH
 ```
 

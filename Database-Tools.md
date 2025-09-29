@@ -12,7 +12,6 @@ $ wget https://download.oracle.com/otn_software/java/sqldeveloper/sqlcl-latest.z
 
 ## Instalação
 $ sudo unzip ~/Downloads/sqlcl-latest.zip -C /opt
-$ sudo ln -sf /opt/sqlcl/bin/sql /usr/local/bin/sqlcl
 
 ## Icon
 $ sudo cp ~/Developer/github/learning.wiki/arquivos/sqlcl.jpg /opt/sqlcl/
@@ -25,6 +24,7 @@ $ sudo cp ~/Developer/github/learning.wiki/arquivos/sqlcl.jpg /opt/sqlcl/
 
 ```bash
 $ sudo vim /opt/sqlcl/sqlcl.sh
+$ sudo chmod +x /opt/sqlcl/sqlcl.sh
 ```
 
 ## /usr/local/bin/sqlcl
@@ -33,6 +33,7 @@ $ sudo vim /opt/sqlcl/sqlcl.sh
 ```
 ```bash
 $ sudo vim /usr/local/bin/sqlcl
+$ sudo chmod +x /usr/local/bin/sqlcl
 ```
 
 
