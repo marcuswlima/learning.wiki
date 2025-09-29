@@ -58,8 +58,8 @@ $ sudo dnf makecache
 ##Instalar
 $ sudo dnf install powershell
 
-##Executar
-$ pwsh
+## Icon
+$ sudo cp ~/Developer/github/learning.wiki/arquivos/powershell.svg /opt/microsoft/powershell/
 ```
 
 ## `powershell.desktop`
@@ -69,7 +69,7 @@ $ pwsh
 Name=PowerShell
 Comment=Abrir o PowerShell no Fedora
 Exec=pwsh
-Icon=utilities-terminal
+Icon=/opt/microsoft/powershell/powershell.svg
 Terminal=true
 Type=Application
 Categories=Development;Utility;
