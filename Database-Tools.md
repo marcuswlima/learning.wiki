@@ -6,17 +6,35 @@
 ## Install
 
 ```bash
-### Download
+## Download
 $ cd ~/Downloads
 $ wget https://download.oracle.com/otn_software/java/sqldeveloper/sqlcl-latest.zip
 
-### Instalação
+## Instalação
 $ sudo unzip ~/Downloads/sqlcl-latest.zip -C /opt
 $ sudo ln -sf /opt/sqlcl/bin/sql /usr/local/bin/sqlcl
 
-### Icon
-$ cp ~/Developer/github/learning.wiki/arquivos/sqlcl.jpg /opt/sqlcl/
+## Icon
+$ sudo cp ~/Developer/github/learning.wiki/arquivos/sqlcl.jpg /opt/sqlcl/
 ```
+
+## /opt/sqlcl/sqlcl.sh
+```bash
+/opt/sqlcl/bin/sql $*
+```
+
+```bash
+$ sudo vim /opt/sqlcl/sqlcl.sh
+```
+
+## /usr/local/bin/sqlcl
+```bash
+/opt/sqlcl/sqlcl.sh $*
+```
+```bash
+$ sudo vim /usr/local/bin/sqlcl
+```
+
 
 ## sqlcl.desktop
 ```
@@ -33,6 +51,9 @@ $ sudo vim /usr/share/applications/sqlcl.desktop
 $ sudo cp /usr/share/applications/sqlcl.desktop ~/Desktop
 $ sudo chmod +x ~/Desktop/sqlcl.desktop
 ```
+
+
+
 
 # DataModeler
 
