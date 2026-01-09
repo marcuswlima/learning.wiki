@@ -2,7 +2,23 @@
 
 ## Download
 
-    - https://www.oracle.com/tools/downloads/sqlcl-downloads.html
+- https://www.oracle.com/tools/downloads/sqlcl-downloads.html
+
+## /etc/profile.d/sqlcl.sh (Environment)
+
+```bash
+$ sudo vim /etc/profile.d/sqlcl.sh
+```
+
+```bash
+#!/bin/bash
+export SQLCL_HOME=/opt/sqlcl
+export LIB_DIR=$SQLCL_HOME/lib
+export CLASSPATH=$LIB_DIR/*
+export MAIN_CLASS=oracle.dbtools.raptor.scriptrunner.cmdline.SqlCli
+export SQLPATH=
+```
+
 
 ## Install
 
@@ -12,17 +28,20 @@ $ cd ~/Downloads
 $ wget https://download.oracle.com/otn_software/java/sqldeveloper/sqlcl-latest.zip
 
 ## Instalação
-$ sudo unzip ~/Downloads/sqlcl-latest.zip -C /opt
+$ sudo unzip ~/Downloads/sqlcl-latest.zip -d /opt
 
 ## Icon
 $ sudo cp ~/Developer/github/learning.wiki/arquivos/sqlcl.jpg /opt/sqlcl/
+
+## Privileges
+sudo chmod -R a+rX /opt/sqlcl
 ```
 
-## /opt/sqlcl/sqlcl.sh
+## /usr/local/bin/sql (wrapper)
 
 ```bash
-$ sudo vim /opt/sqlcl/sqlcl.sh
-$ sudo chmod +x /opt/sqlcl/sqlcl.sh
+## Criando arquivo
+sudo vim /usr/local/bin/sql
 ```
 
 ```bash
@@ -30,18 +49,10 @@ $ sudo chmod +x /opt/sqlcl/sqlcl.sh
 /opt/sqlcl/bin/sql $*
 ```
 
-## /usr/local/bin/sqlcl
-
 ```bash
-$ sudo vim /usr/local/bin/sqlcl
-$ sudo chmod +x /usr/local/bin/sqlcl
+## Privilegio de execução
+sudo chmod a+x /usr/local/bin/sql
 ```
-
-```bash
-#!/bin/bash
-/opt/sqlcl/sqlcl.sh $*
-```
-
 
 ## sqlcl.desktop
 
