@@ -55,6 +55,11 @@ $ sudo mysql -f -v -u root --password=M$ql1974 < script.sql > _script.log // apl
 
 - https://linuxhint.com/change-mysql-root-password-ubuntu/
 
+# Oracle19c
+
+- https://oracle-base.com/articles/19c/oracle-db-19c-installation-on-fedora-44
+
+
 # OracleXe
 
 **Download**
