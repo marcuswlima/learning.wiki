@@ -83,6 +83,31 @@ $ sudo cp /usr/share/applications/powershell.desktop ~/Desktop
 $ sudo chmod +x ~/Desktop/powershell.desktop
 ```
 
+# remmina
+
+## Instalação
+
+```bash
+$ sudo dnf install remmina remmina-plugins-rdp
+```
+
+## `remmina.desktop`
+
+```
+[Desktop Entry]
+Version=1.0
+Name=Remmina
+GenericName=Cliente de Área de Trabalho Remota
+Comment=Conectar a desktops remotos via RDP, VNC, SSH e mais
+Exec=remmina
+Icon=org.remmina.Remmina
+Terminal=false
+Type=Application
+Categories=Network;RemoteAccess;
+StartupNotify=true
+```
+
+
 # VSCode
 
 ```bash
