@@ -30,92 +30,84 @@ $ sudo service ssh start
 - www.openssh.com
 
 
-
 # Git
 
 ```
 ### rpm 
-$ sudo yum search git
-$ sudo yum install git
+sudo yum search git
+sudo yum install git
 
 ### apt
-$ sudo apt-get update
-$ sudo apt-get install git
+sudo apt-get update
+sudo apt-get install git
 ```
 
-# Projects
 
-## Github
-
-1. **Criar pasta**
-    ```
-    $ mkdir -p ~/Developer/github
-    ```
-1. **Gerar Token**
-    - https://github.com/settings/tokens
-
-1. **learning**
-    - https://github.com/marcuswlima/learning     
-
-    ```
-    $ cd ~/Developer/github
-    $ git clone https://github.com/marcuswlima/learning.git
-    $ cd ~/Developer/github/learning
-    $ git config --global user.name "marcuswlima"
-    $ git config --global user.email "marcuswlima@gmail.com"
-    $ git config --global core.editor "vim --nofork"
-    $ git remote set-url origin https://<token-gerado>@github.com/marcuswlima/learning.git
-
-    export LEARNING=~/Developer/github/learning >> ~/.bashrc
-    ```
-
-1. **learning.wiki**
-
-    - https://github.com/marcuswlima/learning/wiki
-
-    ```
-    $ cd ~/Developer/github
-    $ git clone https://github.com/marcuswlima/learning.wiki.git
-    $ cd ~/Developer/github/learning.wiki
-    $ git config --global user.name "marcuswlima"
-    $ git config --global user.email "marcuswlima@gmail.com"
-    $ git config --global core.editor "vim --nofork"
-    $ git remote set-url origin https://<token-gerado>@github.com/marcuswlima/learning.git
-
-    ```
-
-## TJPA
-
+# Pastas e Variáveis
 ```
-$ mkdir -p ~/Developer/TJPA
+mkdir -p ~/Developer/github
+mkdir -p ~/Developer/gitlab
+echo export DEVELOPER=~/Developer                >> ~/.bashrc
+echo export LEARNING=$DEVELOPER/github/learning >> ~/.bashrc
+
+mkdir -p ~/Developer/gitlab/TJPA
+echo export TJPA_GITLAB=~/Developer/gitlab >> ~/.bashrc
+echo export TJPA_DW=$TJPA_GITLAB/TJPA/datawarehouse >> ~/.bashrc
+echo export TJPA_MARCUS=$TJPA_GITLAB/TJPA/marcuswilliam >> ~/.bashrc
 ```
 
-### datawarehouse
+# Projetos Github
+
+## learning
+
+- https://github.com/marcuswlima/learning     
+
+```
+cd ~/Developer/github
+git clone https://github.com/marcuswlima/learning.git
+cd learning
+git config user.name "marcuswlima"
+git config user.email "marcuswlima@gmail.com"
+```
+
+## learning.wiki
+
+- https://github.com/marcuswlima/learning/wiki
+
+```
+cd ~/Developer/github
+git clone clone https://github.com/marcuswlima/learning.wiki.git
+cd learning.wiki
+git config user.name "marcuswlima"
+git config user.email "marcuswlima@gmail.com"
+```
+# Projetos TJPA
+
+## datawarehouse
 
  - https://gitlab.tjpa.jus.br/administracao-de-dados/datawarehouse.git
+
 ```
-$ cd ~/Developer/TJPA  
-$ git clone https://gitlab.tjpa.jus.br/administracao-de-dados/datawarehouse.git
-$ cd ~/Developer/TJPA/datawarehouse
-$ git config --global user.name "Marcus William"
-$ git config --global user.email "marcus.william@tjpa.jus.br"
-$ git config --global core.editor "vim --nofork"
+cd ~/Developer/TJPA
+git clone https://gitlab.tjpa.jus.br/administracao-de-dados/datawarehouse.git
+cd datawarehouse
+git config user.name "marcus.william"
+git config user.email "marcus.william@tjpa.jus.br"
+```
+## marcuswilliam
 
-export TJPA=~/Developer/TJPA >> ~/.bashrc
-
-```  
-
-### marcuswilliam
 - https://gitlab.tjpa.jus.br/administracao-de-dados/marcuswilliam.git
-```
-$ cd ~/Developer/TJPA
-$ git clone https://gitlab.tjpa.jus.br/administracao-de-dados/marcuswilliam.git
-$ cd ~/Developer/TJPA/marcuswilliam
-$ git config --global user.name "Marcus William"
-$ git config --global user.email "marcus.william@tjpa.jus.br"
-$ git config --global core.editor "vim --nofork"
 
-export TJPA=~/Developer/TJPA >> ~/.bashrc
+```
+cd ~/Developer/TJPA
+git clone https://gitlab.tjpa.jus.br/administracao-de-dados/marcuswilliam.git
+cd marcuswilliam
+git config user.name "marcus.william"
+git config user.email "marcus.william@tjpa.jus.br"
+```
+# Configuration for github
+```
+ssh-keygen -t ed25519 -C "marcuswlima@gmail.com"
 ```
 
 # vim
