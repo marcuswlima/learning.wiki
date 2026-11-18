@@ -77,6 +77,49 @@ $ sudo cp /usr/share/applications/sqlcl.desktop ~/Desktop
 $ sudo chmod +x ~/Desktop/sqlcl.desktop
 ```
 
+## conexões
+
+```
+
+CONNMGR add -folder dw
+CONNMGR add -folder dw/producao
+CONNMGR add -folder dw/homologacao
+CONNMGR add -folder dw/desenv
+CONNMGR add -folder transacional
+CONNMGR add -folder transacional/producao
+CONNMGR add -folder transacional/desenv
+
+
+CONNMGR import Developer/TJPA/marcuswilliam/OracleSQLDeveloper/connections.json
+CONNMGR import connections.json
+
+
+
+CONNMGR move -CONN "dw-db-dsv dw apoio" dw/desenv
+CONNMGR move -CONN "dw-db-dsv dw dimensional" dw/desenv
+CONNMGR move -CONN "dw-db-dsv dw etltje" dw/desenv
+CONNMGR move -CONN "dw-db-dsv dw libra" dw/desenv
+CONNMGR move -CONN "dw-db-dsv dw mentoRH" dw/desenv
+CONNMGR move -CONN "dw-db-dsv dw promag" dw/desenv
+
+CONNMGR move -CONN "dw-db-hm dw dimensional" dw/homologacao
+CONNMGR move -CONN "dw-db-hml dw etltje" dw/homologacao
+
+CONNMGR move -CONN "dw-scan dw apoio" dw/producao
+CONNMGR move -CONN "dw-scan dw etltje" dw/producao
+CONNMGR move -CONN "dw-scan dw seplan_powerbi" dw/producao
+CONNMGR move -CONN "orabidata" dw/producao
+
+CONNMGR move -CONN "tjedb-db-dsv tjedbdg SP - Libra - ArrJud" transacional/desenv
+CONNMGR move -CONN "beta sap2g arrecadacao - ArrExtra" transacional/desenv
+
+CONNMGR move -CONN "tjpa-scan etltje pdba-ArrExtra" transacional/producao
+CONNMGR move -CONN "thema-scan thema etltjpa" transacional/producao
+CONNMGR move -CONN "tjedb-scan libra etltje" transacional/producao
+CONNMGR move -CONN "tjpa-scan etltje pdba-ArrExtra" transacional/producao
+```
+
+
 # DataModeler
 
 1. Requeriments

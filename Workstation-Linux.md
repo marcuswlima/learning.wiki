@@ -42,18 +42,27 @@ sudo apt-get update
 sudo apt-get install git
 ```
 
+# Variáveis Ambiente
 
-# Pastas e Variáveis
+```bash
+$cat << 'EOF' >> ~/.bashrc
+######################
+### github
+######################
+export DEVELOPER=$HOME/Developer
+export GITHUB=$DEVELOPER/github
+export LEARNING=$GITHUB/learning
+EOF
+
+$source ~/.bashrc
 ```
-mkdir -p ~/Developer/github
-mkdir -p ~/Developer/gitlab
-echo export DEVELOPER=~/Developer                >> ~/.bashrc
-echo export LEARNING=$DEVELOPER/github/learning >> ~/.bashrc
 
-mkdir -p ~/Developer/gitlab/TJPA
-echo export TJPA_GITLAB=~/Developer/gitlab >> ~/.bashrc
-echo export TJPA_DW=$TJPA_GITLAB/TJPA/datawarehouse >> ~/.bashrc
-echo export TJPA_MARCUS=$TJPA_GITLAB/TJPA/marcuswilliam >> ~/.bashrc
+
+# Pastas
+```
+mkdir $DEVELOPER
+mkdir $GITHUB
+mkdir $LEARNING
 ```
 
 # Projetos Github
@@ -63,11 +72,14 @@ echo export TJPA_MARCUS=$TJPA_GITLAB/TJPA/marcuswilliam >> ~/.bashrc
 - https://github.com/marcuswlima/learning     
 
 ```
-cd ~/Developer/github
+cd $GITHUB
 git clone https://github.com/marcuswlima/learning.git
-cd learning
+cd $LEARNING
 git config user.name "marcuswlima"
 git config user.email "marcuswlima@gmail.com"
+git config core.editor "vim --nofork"
+git remote set-url origin https://github.com/marcuswlima/learning.git
+
 ```
 
 ## learning.wiki
@@ -75,36 +87,15 @@ git config user.email "marcuswlima@gmail.com"
 - https://github.com/marcuswlima/learning/wiki
 
 ```
-cd ~/Developer/github
+cd $GITHUB
 git clone clone https://github.com/marcuswlima/learning.wiki.git
 cd learning.wiki
 git config user.name "marcuswlima"
 git config user.email "marcuswlima@gmail.com"
+git config core.editor "vim --nofork"
+git remote set-url origin https://github.com/marcuswlima/learning.wiki.git
 ```
-# Projetos TJPA
 
-## datawarehouse
-
- - https://gitlab.tjpa.jus.br/administracao-de-dados/datawarehouse.git
-
-```
-cd ~/Developer/TJPA
-git clone https://gitlab.tjpa.jus.br/administracao-de-dados/datawarehouse.git
-cd datawarehouse
-git config user.name "marcus.william"
-git config user.email "marcus.william@tjpa.jus.br"
-```
-## marcuswilliam
-
-- https://gitlab.tjpa.jus.br/administracao-de-dados/marcuswilliam.git
-
-```
-cd ~/Developer/TJPA
-git clone https://gitlab.tjpa.jus.br/administracao-de-dados/marcuswilliam.git
-cd marcuswilliam
-git config user.name "marcus.william"
-git config user.email "marcus.william@tjpa.jus.br"
-```
 # Configuration for github
 ```
 ssh-keygen -t ed25519 -C "marcuswlima@gmail.com"
@@ -181,4 +172,5 @@ $ sudo apt-get install vpnc
 
 **projeto**
 - https://github.com/streambinder/vpnc
+
 
