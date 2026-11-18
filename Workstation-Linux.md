@@ -62,7 +62,6 @@ $source ~/.bashrc
 ```
 mkdir $DEVELOPER
 mkdir $GITHUB
-mkdir $LEARNING
 ```
 
 # Projetos Github
@@ -78,7 +77,7 @@ cd $LEARNING
 git config user.name "marcuswlima"
 git config user.email "marcuswlima@gmail.com"
 git config core.editor "vim --nofork"
-git remote set-url origin https://github.com/marcuswlima/learning.git
+git remote set-url origin git@github.com:marcuswlima/learning.git
 
 ```
 
@@ -93,7 +92,7 @@ cd learning.wiki
 git config user.name "marcuswlima"
 git config user.email "marcuswlima@gmail.com"
 git config core.editor "vim --nofork"
-git remote set-url origin https://github.com/marcuswlima/learning.wiki.git
+git remote set-url origin git@github.com:marcuswlima/learning.wiki.git
 ```
 
 # Configuration for github
