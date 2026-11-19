@@ -56,7 +56,7 @@ cat << 'EOF' >> ~/.bashrc
 ######################
 export M_DEVELOPER=$HOME/Developer
 export M_GITHUB=$M_DEVELOPER/github
-export M_LEARNING=$M_LEARNING/learning
+export M_LEARNING=$M_GITHUB/learning
 EOF
 
 ##
