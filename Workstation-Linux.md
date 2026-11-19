@@ -98,7 +98,7 @@ www.github.com
 
 ```
 cd $M_GITHUB
-git clone https://github.com/marcuswlima/learning.git
+git clone git@github.com:marcuswlima/learning.git
 cd $M_LEARNING
 git config user.name "marcuswlima"
 git config user.email "marcuswlima@gmail.com"
@@ -113,7 +113,7 @@ git remote set-url origin git@github.com:marcuswlima/learning.git
 
 ```
 cd $M_GITHUB
-git clone clone https://github.com/marcuswlima/learning.wiki.git
+git clone git@github.com:marcuswlima/learning.wiki.git
 cd learning.wiki
 git config user.name "marcuswlima"
 git config user.email "marcuswlima@gmail.com"
