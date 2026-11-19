@@ -40,29 +40,55 @@ sudo yum install git
 ### apt
 sudo apt-get update
 sudo apt-get install git
+
+### pkg
+pkg install git
+
 ```
 
 # Variáveis Ambiente
 
 ```bash
-$cat << 'EOF' >> ~/.bashrc
+## 
+cat << 'EOF' >> ~/.bashrc
 ######################
 ### github
 ######################
-export DEVELOPER=$HOME/Developer
-export GITHUB=$DEVELOPER/github
-export LEARNING=$GITHUB/learning
+export M_DEVELOPER=$HOME/Developer
+export M_GITHUB=$M_DEVELOPER/github
+export M_LEARNING=$M_LEARNING/learning
 EOF
 
-$source ~/.bashrc
+##
+source ~/.bashrc
 ```
 
 
 # Pastas
 ```
-mkdir $DEVELOPER
-mkdir $GITHUB
+mkdir $M_DEVELOPER
+mkdir $M_GITHUB
 ```
+
+# Conexão SSH
+
+## Gerar Chaves
+```
+ssh-keygen -t ed25519 -C "marcuswlima@gmail.com"
+```
+## Obter chave 
+```
+cat $HOME/.ssh/id_ed25519.pub
+```
+## Publicar chave 
+```
+www.github.com
+\---marcuswlima
+    \---Settings
+        \---SSH and GPR keys
+            \---Button `New SSH key`
+```
+
 
 # Projetos Github
 
@@ -71,9 +97,9 @@ mkdir $GITHUB
 - https://github.com/marcuswlima/learning     
 
 ```
-cd $GITHUB
+cd $M_GITHUB
 git clone https://github.com/marcuswlima/learning.git
-cd $LEARNING
+cd $M_LEARNING
 git config user.name "marcuswlima"
 git config user.email "marcuswlima@gmail.com"
 git config core.editor "vim --nofork"
@@ -86,7 +112,7 @@ git remote set-url origin git@github.com:marcuswlima/learning.git
 - https://github.com/marcuswlima/learning/wiki
 
 ```
-cd $GITHUB
+cd $M_GITHUB
 git clone clone https://github.com/marcuswlima/learning.wiki.git
 cd learning.wiki
 git config user.name "marcuswlima"
@@ -95,28 +121,33 @@ git config core.editor "vim --nofork"
 git remote set-url origin git@github.com:marcuswlima/learning.wiki.git
 ```
 
-# Configuration for github
-```
-ssh-keygen -t ed25519 -C "marcuswlima@gmail.com"
-```
-
 # vim
 
-**Yum**
+## Install
 ```
-S sudo yum install vim-enhanced
+### rpm 
+sudo yum search vim
+sudo yum install vim
+
+### apt
+sudo apt-get update
+sudo apt-get install vim
+
+### pkg
+pkg install vim
 ```
 
-**Restore ./vimrc**
+
+## Restore ./vimrc
 
 ```
-$ cd ~/Developer/github/learning/vim
-$ ./restore-vimrc
+cd ~/Developer/github/learning/vim
+./restore-vimrc
 
 alias vi='vim' >> ~/.bashrc  #Eliminar /usr/bin/vi
 ```
 
-**pathogen.vim (plugin manager)**
+## pathogen.vim (plugin manager)
 
 Site
 - https://github.com/tpope/vim-pathogen
@@ -125,8 +156,8 @@ Site
 Install 
 
 ```
-$ mkdir -p ~/.vim/autoload ~/.vim/bundle
-$ curl -LSso ~/.vim/autoload/pathogen.vim https://tpo.pe/pathogen.vim
+mkdir -p ~/.vim/autoload ~/.vim/bundle
+curl -LSso ~/.vim/autoload/pathogen.vim https://tpo.pe/pathogen.vim
 ```
 
 Content to `~/.vimrc`
@@ -136,40 +167,18 @@ syntax on
 filetype plugin indent on
 ```
 
-**The NERDTree (plugin)**  
+## The NERDTree (plugin)
 Site
 - https://github.com/preservim/nerdtree
 
 Install 
 
 ```
-$ cd ~/.vim/bundle
-$ git clone https://github.com/preservim/nerdtree.git 
+cd ~/.vim/bundle
+git clone https://github.com/preservim/nerdtree.git 
 ```
 
 Activig
 ```
 :NERDTree
 ```
-
-# vpnc
-
-**Install**
-
-```
-$ sudo apt-get update
-$ sudo apt-get install vpnc
-```
-
-**Acessing TJPA**
-
-| IPSec | Value | 
-| --| -- | 
-| address | vpn-covid19.tjpa.jus.br
-|  ID | tjpa|
-|  secret | tribunal
-
-**projeto**
-- https://github.com/streambinder/vpnc
-
-
