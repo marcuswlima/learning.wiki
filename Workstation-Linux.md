@@ -76,7 +76,7 @@ mkdir $M_GITHUB
 ```
 ssh-keygen -t ed25519 -C "marcuswlima@gmail.com"
 ```
-## Obter chave 
+## Mostrar chave 
 ```
 cat $HOME/.ssh/id_ed25519.pub
 ```
@@ -88,7 +88,10 @@ www.github.com
         \---SSH and GPR keys
             \---Button `New SSH key`
 ```
-
+## Testar
+```
+ssh -T git@github.com
+```
 
 # Projetos Github
 
