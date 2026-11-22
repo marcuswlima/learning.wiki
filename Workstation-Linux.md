@@ -59,8 +59,12 @@ export M_GITHUB=$M_DEVELOPER/github
 export M_LEARNING=$M_GITHUB/learning
 EOF
 
-##
+## aplicar
 source ~/.bashrc
+
+## confefir
+env | grep '^M_'
+
 ```
 
 
