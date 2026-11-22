@@ -62,7 +62,7 @@ EOF
 ## aplicar
 source ~/.bashrc
 
-## confefir
+## conferir
 env | grep '^M_'
 
 ```
