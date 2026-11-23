@@ -74,11 +74,11 @@ mkdir $M_GITHUB
 
 ## Gerar Chaves
 ```
-ssh-keygen -t ed25519 -C "marcuswlima@gmail.com"
+ssh-keygen -t ed25519 -C "marcuswlima@gmail.com" -f $HOME/.ssh/id_ed25519_github
 ```
 ## Mostrar chave 
 ```
-cat $HOME/.ssh/id_ed25519.pub
+cat $HOME/.ssh/id_ed25519_github
 ```
 ## Publicar chave 
 ```
@@ -88,6 +88,20 @@ www.github.com
         \---SSH and GPR keys
             \---Button `New SSH key`
 ```
+
+## Configurar o arquivo $HOME/.ssh/config
+
+```bash
+## 
+cat << 'EOF' >> $HOME/.ssh/config
+Host github
+    HostName github.com
+    User git
+    IdentityFile ~/.ssh/id_ed25519_github
+    IdentitiesOnly yes
+EOF
+```
+
 ## Testar
 ```
 ssh -T git@github.com
