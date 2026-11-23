@@ -74,17 +74,19 @@ mkdir $M_DEVELOPER
 mkdir $M_GITHUB
 ```
 
-# Conexão SSH
+# Conexão SSH 
 
-## Gerar Chaves
+## github.com
+
+### Gerar Chaves
 ```
 ssh-keygen -t ed25519 -C "marcuswlima@gmail.com" -f $HOME/.ssh/id_ed25519_github
 ```
-## Mostrar chave 
+### Mostrar chave 
 ```
 cat $HOME/.ssh/id_ed25519_github
 ```
-## Publicar chave 
+### Publicar chave 
 ```
 www.github.com
 \---marcuswlima
@@ -93,10 +95,9 @@ www.github.com
             \---Button `New SSH key`
 ```
 
-## Configurar o arquivo $HOME/.ssh/config
+### Configurar o arquivo $HOME/.ssh/config
 
 ```bash
-## 
 cat << 'EOF' >> $HOME/.ssh/config
 Host github
     HostName github.com
@@ -106,7 +107,7 @@ Host github
 EOF
 ```
 
-## Testar
+### Testar
 ```
 ssh -T git@github.com
 ```
