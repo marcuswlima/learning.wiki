@@ -59,8 +59,12 @@ export M_GITHUB=$M_DEVELOPER/github
 export M_LEARNING=$M_GITHUB/learning
 EOF
 
-##
+## aplicar
 source ~/.bashrc
+
+## conferir
+env | grep '^M_'
+
 ```
 
 
@@ -158,10 +162,9 @@ pkg install vim
 ## Restore ./vimrc
 
 ```
-cd ~/Developer/github/learning/vim
+cd $M_LEARNING/vim
 ./restore-vimrc
 
-alias vi='vim' >> ~/.bashrc  #Eliminar /usr/bin/vi
 ```
 
 ## pathogen.vim (plugin manager)
