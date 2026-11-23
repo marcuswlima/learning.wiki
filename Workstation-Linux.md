@@ -99,7 +99,7 @@ www.github.com
 
 ```bash
 cat << 'EOF' >> $HOME/.ssh/config
-Host github
+Host github.com
     HostName github.com
     User git
     IdentityFile ~/.ssh/id_ed25519_github
