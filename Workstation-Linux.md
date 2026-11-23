@@ -84,7 +84,7 @@ ssh-keygen -t ed25519 -C "marcuswlima@gmail.com" -f $HOME/.ssh/id_ed25519_github
 ```
 ### Mostrar chave 
 ```
-cat $HOME/.ssh/id_ed25519_github
+cat $HOME/.ssh/id_ed25519_github.pub
 ```
 ### Publicar chave 
 ```
