@@ -27,8 +27,8 @@
 | 1 | audi |
 | 2 | bmw |
 | 3 | chevrolet |
-| 4 | viat |
-| 5 | vord |
+| 4 | fiat |
+| 5 | ford |
 | 6 | honda |
 | 7 | hyundai |
 | 8 | jeep |
