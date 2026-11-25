@@ -1,23 +1,37 @@
-# TODO list
-1. ODI
-1. Finalizar OracleXE
+# Roteiro
+1. Chrome
+1. Git
+1. Variaveis de ambiente
+1. pastas
+1. ssh
+   1. github.com
+   1. gitlab-ca.tjpa.jus.br
+1. Projetos git
+   1. github.com
+   1. gitlab-ca.tjpa.jus.br
+1. Vim
+1. Java 11
+1. SQLcl
 
-# [Linux Workstation](https://github.com/marcuswlima/learning/wiki/Workstation-Linux)
 
-# [Database Tools](https://github.com/marcuswlima/learning/wiki/Database-Tools)
+# Links 
 
-# [Developer Tools](https://github.com/marcuswlima/learning/wiki/Developer-tools)
+- [Linux Workstation](https://github.com/marcuswlima/learning/wiki/Workstation-Linux)
 
-# [SGDB](https://github.com/marcuswlima/learning/wiki/SGDB)
+- [Database Tools](https://github.com/marcuswlima/learning/wiki/Database-Tools)
+
+- [Developer Tools](https://github.com/marcuswlima/learning/wiki/Developer-tools)
+
+- [SGDB](https://github.com/marcuswlima/learning/wiki/SGDB)
 
 
 # Constrole VM
 
 ## Criados
 
-| VM  | SO | host | IP
-| :---: | :------:| :------: | :------: |
-|audi | Ubuntu26 | 246417A | 10.250.62.26 |
+| VM  | SO | host | IP | acesso ssh |
+| :---: | :------:| :------: | :------: |  :------: |
+|audi | Ubuntu26 | 246417A | 10.250.62.26 | ssh audi -l marcuswlima
 
 
 ## Ordem Criação
