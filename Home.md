@@ -10,6 +10,9 @@
    1. github.com
    1. gitlab-ca.tjpa.jus.br
 1. Vim
+   1. ./vimrc
+   1. pathogen.vim
+   1. NERDTree
 1. Java 11
 1. SQLcl
 
