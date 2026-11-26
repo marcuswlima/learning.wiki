@@ -1,7 +1,7 @@
 # Roteiro
 1. Chrome
 1. Git
-1. Variaveis de ambiente
+1. Variáveis de ambiente
 1. pastas
 1. ssh
    1. github.com
@@ -28,7 +28,7 @@
 - [SGDB](https://github.com/marcuswlima/learning/wiki/SGDB)
 
 
-# Máqinas 
+# Máquinas
 
 ## Hosts
 
