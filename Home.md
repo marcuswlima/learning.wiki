@@ -1,53 +1,48 @@
 # Roteiro
-1. Chrome
-1. Git
-1. Variáveis de ambiente
-1. pastas
-1. ssh
+
+1. [Chrome](Workstation-Linux#google-chrome)
+1. [Git](Workstation-Linux#git)
+1. [Variáveis de ambiente](Workstation-Linux#variáveis-de-ambiente)
+1. [Pastas](Workstation-Linux#pastas)
+1. [SSH](Workstation-Linux#conexão-ssh)
+   1. [github.com](Workstation-Linux#githubcom)
+   1. gitlab-ca.tjpa.jus.br
+1. [Projetos git](Workstation-Linux#projetos-github)
    1. github.com
    1. gitlab-ca.tjpa.jus.br
-1. Projetos git
-   1. github.com
-   1. gitlab-ca.tjpa.jus.br
-1. Vim
-   1. ./vimrc
-   1. pathogen.vim
-   1. NERDTree
-1. Java 11
-1. SQLcl
+1. [Vim](Workstation-Linux#vim)
+   1. [.vimrc](Workstation-Linux#restore-vimrc)
+   1. [pathogen.vim](Workstation-Linux#pathogenvim-plugin-manager)
+   1. [NERDTree](Workstation-Linux#the-nerdtree-plugin)
+1. [Java 11](Developer-tools#oracle-java)
+1. [SQLcl](Database-Tools#sqlcl)
 
+# Links
 
-# Links 
-
-- [Linux Workstation](https://github.com/marcuswlima/learning/wiki/Workstation-Linux)
-
-- [Database Tools](https://github.com/marcuswlima/learning/wiki/Database-Tools)
-
-- [Developer Tools](https://github.com/marcuswlima/learning/wiki/Developer-tools)
-
-- [SGDB](https://github.com/marcuswlima/learning/wiki/SGDB)
-
+- [Linux Workstation](Workstation-Linux)
+- [Database Tools](Database-Tools)
+- [Developer Tools](Developer-tools)
+- [SGBD](SGDB)
 
 # Máquinas
 
 ## Hosts
 
-|hostname | S.O. | IP | ssh
-| :---: | :------:| :------: | :------: | 
-|161030A | Fedora44 | 192.168.0.20 | ssh 246417A -l marcuswlima
-|246417A | Windows 11 | 10.250.62.26 | -
+| hostname | S.O. | IP | ssh |
+| :---: | :---: | :---: | :---: |
+| 161030A | Fedora 44 | 192.168.0.20 | `ssh 246417A -l marcuswlima` |
+| 246417A | Windows 11 | 10.250.62.26 | - |
 
 ## Virtuais
 
-| VM  | S.O. | host | IP | acesso ssh |
-| :---: | :------:| :------: | :------: |  :------: |
-|audi | Ubuntu26 | 246417A | 10.250.62.26 | ssh audi -l marcuswlima
+| VM | S.O. | host | IP | acesso ssh |
+| :---: | :---: | :---: | :---: | :---: |
+| audi | Ubuntu 26 | 246417A | 10.250.62.26 | `ssh audi -l marcuswlima` |
 
-
-### Ordem Criação
+### Ordem de criação
 
 | # | Fabricante |
-|---|------------|
+| --- | --- |
 | 1 | audi |
 | 2 | bmw |
 | 3 | chevrolet |
@@ -58,6 +53,3 @@
 | 8 | jeep |
 | 9 | toyota |
 | 10 | volkswagen |
-
--TestePush
-

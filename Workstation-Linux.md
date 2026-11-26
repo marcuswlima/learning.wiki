@@ -1,55 +1,52 @@
 # Google Chrome
-```
-### Fedora 35
-$ sudo dnf install fedora-workstation-repositories
-$ sudo dnf config-manager --set-enabled google-chrome
-$ sudo dnf install google-chrome-stable
 
-### apt
-$ wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
-$ sudo dpkg -i google-chrome-stable_current_amd64.deb
+```bash
+## dnf (Fedora)
+sudo dnf install fedora-workstation-repositories
+sudo dnf config-manager --set-enabled google-chrome
+sudo dnf install google-chrome-stable
 
+## apt
+wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+sudo dpkg -i google-chrome-stable_current_amd64.deb
 ```
 
 # open-ssh
 
+- Projeto: https://www.openssh.com
+
 **Install**
 
-```
-$ sudo apt-get update
-$ sudo apt-get install openssh-server net-tools
-```
-
-**star**
-
-```
-$ sudo service ssh start
+```bash
+sudo apt-get update
+sudo apt-get install openssh-server net-tools
 ```
 
-**projeto**
-- www.openssh.com
+**Start**
 
+```bash
+sudo service ssh start
+```
 
 # Git
 
-```
-### rpm 
+```bash
+## rpm
 sudo yum search git
 sudo yum install git
 
-### apt
+## apt
 sudo apt-get update
 sudo apt-get install git
 
-### pkg
+## pkg
 pkg install git
-
 ```
 
-# Variáveis Ambiente
+# Variáveis de Ambiente
 
 ```bash
-## 
+## incluir no ~/.bashrc
 cat << 'EOF' >> ~/.bashrc
 ######################
 ### github
@@ -64,38 +61,41 @@ source ~/.bashrc
 
 ## conferir
 env | grep '^M_'
-
 ```
-
 
 # Pastas
-```
-mkdir $M_DEVELOPER
-mkdir $M_GITHUB
+
+```bash
+mkdir -p $M_GITHUB
 ```
 
-# Conexão SSH 
+# Conexão SSH
 
 ## github.com
 
-### Gerar Chaves
-```
+### Gerar chaves
+
+```bash
 ssh-keygen -t ed25519 -C "marcuswlima@gmail.com" -f $HOME/.ssh/id_ed25519_github
 ```
-### Mostrar chave 
-```
+
+### Mostrar chave
+
+```bash
 cat $HOME/.ssh/id_ed25519_github.pub
 ```
-### Publicar chave 
-```
+
+### Publicar chave
+
+```text
 www.github.com
 \---marcuswlima
     \---Settings
-        \---SSH and GPR keys
+        \---SSH and GPG keys
             \---Button `New SSH key`
 ```
 
-### Configurar o arquivo $HOME/.ssh/config
+### Configurar o arquivo `$HOME/.ssh/config`
 
 ```bash
 cat << 'EOF' >> $HOME/.ssh/config
@@ -108,7 +108,8 @@ EOF
 ```
 
 ### Testar
-```
+
+```bash
 ssh -T git@github.com
 ```
 
@@ -116,9 +117,9 @@ ssh -T git@github.com
 
 ## learning
 
-- https://github.com/marcuswlima/learning     
+- https://github.com/marcuswlima/learning
 
-```
+```bash
 cd $M_GITHUB
 git clone git@github.com:marcuswlima/learning.git
 cd $M_LEARNING
@@ -126,14 +127,13 @@ git config user.name "marcuswlima"
 git config user.email "marcuswlima@gmail.com"
 git config core.editor "vim --nofork"
 git remote set-url origin git@github.com:marcuswlima/learning.git
-
 ```
 
 ## learning.wiki
 
 - https://github.com/marcuswlima/learning/wiki
 
-```
+```bash
 cd $M_GITHUB
 git clone git@github.com:marcuswlima/learning.wiki.git
 cd learning.wiki
@@ -146,60 +146,59 @@ git remote set-url origin git@github.com:marcuswlima/learning.wiki.git
 # vim
 
 ## Install
-```
-### rpm 
+
+```bash
+## rpm
 sudo yum search vim
 sudo yum install vim
 
-### apt
+## apt
 sudo apt-get update
 sudo apt-get install vim
 
-### pkg
+## pkg
 pkg install vim
 ```
 
+## Restore .vimrc
 
-## Restore ./vimrc
-
-```
+```bash
 cd $M_LEARNING/vim
 ./restore-vimrc
-
 ```
 
 ## pathogen.vim (plugin manager)
 
-Site
-- https://github.com/tpope/vim-pathogen
+- Site: https://github.com/tpope/vim-pathogen
 
+**Install**
 
-Install 
-
-```
+```bash
 mkdir -p ~/.vim/autoload ~/.vim/bundle
 curl -LSso ~/.vim/autoload/pathogen.vim https://tpo.pe/pathogen.vim
 ```
 
-Content to `~/.vimrc`
-```
+**Conteúdo para `~/.vimrc`**
+
+```vim
 execute pathogen#infect()
 syntax on
 filetype plugin indent on
 ```
 
 ## The NERDTree (plugin)
-Site
-- https://github.com/preservim/nerdtree
 
-Install 
+- Site: https://github.com/preservim/nerdtree
 
-```
+**Install**
+
+```bash
 cd ~/.vim/bundle
-git clone https://github.com/preservim/nerdtree.git 
+git clone https://github.com/preservim/nerdtree.git
 ```
 
-Activig
-```
+**Ativar**
+
+```vim
 :NERDTree
 ```

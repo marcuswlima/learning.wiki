@@ -5,36 +5,38 @@
 - https://openjdk.java.net/
 
 ```bash
-### yum
-$ su -c "yum install java-1.8.0-openjdk-devel"
+## yum
+su -c "yum install java-1.8.0-openjdk-devel"
 
-### apt
-$ sudo apt-get install openjdk-8-jdk
+## apt
+sudo apt-get install openjdk-8-jdk
 ```
 
 ## Oracle Java
 
-
 - https://www.oracle.com/java/technologies/downloads/
 
 ```bash
-### rpm 
-$ sudo rpm -ivh jdk-11.0*
+## rpm
+sudo rpm -ivh jdk-11.0*
 
-### apt
-$ sudo dpkg -i jdk*
+## apt
+sudo dpkg -i jdk*
 ```
 
-## `update-alternatives` 
+## `update-alternatives`
 
 ```bash
-$ sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk-11/bin/java 2
-$ sudo update-alternatives --install /usr/bin/javac java /usr/lib/jvm/jdk-11/bin/javac 2
-$ sudo update-alternatives --config java -- option 2
+## JDK 11
+sudo update-alternatives --install /usr/bin/java  java  /usr/lib/jvm/jdk-11/bin/java  2
+sudo update-alternatives --install /usr/bin/javac javac /usr/lib/jvm/jdk-11/bin/javac 2
+
+## JDK 17
+sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk-17.0.2/bin/java 20
+
+## escolher a versão padrão
+sudo update-alternatives --config java
 ```
-
-$ sudo update-alternatives --install /usr/bin/java java jdk-17.0.2 20
-
 
 ## `JAVA_HOME` em `~/.bash_profile`
 
@@ -48,25 +50,29 @@ export PATH=$JAVA_HOME/bin:$PATH
 ## Instalação
 
 ```bash
-## Obter Chave pública da Microsoft
-$ sudo rpm --import https://packages.microsoft.com/keys/microsoft.asc
+## Obter chave pública da Microsoft
+sudo rpm --import https://packages.microsoft.com/keys/microsoft.asc
 
 ## Criar repositório local da Microsoft
-$ curl https://packages.microsoft.com/config/rhel/7/prod.repo | sudo tee /etc/yum.repos.d/microsoft.repo
+curl https://packages.microsoft.com/config/rhel/7/prod.repo | sudo tee /etc/yum.repos.d/microsoft.repo
 
 ## Atualizar metadados dos repositórios
-$ sudo dnf makecache
+sudo dnf makecache
 
-##Instalar
-$ sudo dnf install powershell
+## Instalar
+sudo dnf install powershell
 
-## Icon
-$ sudo cp ~/Developer/github/learning.wiki/arquivos/powershell.svg /opt/microsoft/powershell/
+## Ícone
+sudo cp ~/Developer/github/learning.wiki/arquivos/powershell.svg /opt/microsoft/powershell/
 ```
 
 ## `powershell.desktop`
 
 ```bash
+sudo vim /usr/share/applications/powershell.desktop
+```
+
+```ini
 [Desktop Entry]
 Name=PowerShell
 Comment=Abrir o PowerShell no Fedora
@@ -78,22 +84,21 @@ Categories=Development;Utility;
 ```
 
 ```bash
-$ sudo vim /usr/share/applications/powershell.desktop
-$ sudo cp /usr/share/applications/powershell.desktop ~/Desktop
-$ sudo chmod +x ~/Desktop/powershell.desktop
+cp /usr/share/applications/powershell.desktop ~/Desktop
+chmod +x ~/Desktop/powershell.desktop
 ```
 
-# remmina
+# Remmina
 
 ## Instalação
 
 ```bash
-$ sudo dnf install remmina remmina-plugins-rdp
+sudo dnf install remmina remmina-plugins-rdp
 ```
 
 ## `remmina.desktop`
 
-```
+```ini
 [Desktop Entry]
 Version=1.0
 Name=Remmina
@@ -107,28 +112,29 @@ Categories=Network;RemoteAccess;
 StartupNotify=true
 ```
 
-
 # VSCode
 
+## Instalação
+
 ```bash
-## Obter Chave pública da Microsoft
-$ sudo rpm --import https://packages.microsoft.com/keys/microsoft.asc
+## Obter chave pública da Microsoft
+sudo rpm --import https://packages.microsoft.com/keys/microsoft.asc
 
 ## Criar repositório local da Microsoft
-$ sudo sh -c 'echo -e "[code]\nname=Visual Studio Code\nbaseurl=https://packages.microsoft.com/yumrepos/vscode\nenabled=1\ngpgcheck=1\ngpgkey=https://packages.microsoft.com/keys/microsoft.asc" > /etc/yum.repos.d/vscode.repo'
+sudo sh -c 'echo -e "[code]\nname=Visual Studio Code\nbaseurl=https://packages.microsoft.com/yumrepos/vscode\nenabled=1\ngpgcheck=1\ngpgkey=https://packages.microsoft.com/keys/microsoft.asc" > /etc/yum.repos.d/vscode.repo'
 
-## Update cache and install
-$ yum check-update
-$ sudo yum install code
+## Atualizar cache e instalar
+yum check-update
+sudo yum install code
 ```
 
-# Extensions
+## Extensões
+
 - Oracle
 - markdownlint
 - PlantUML
 - Fabric Studio
-- Power Bi Studio
-
+- Power BI Studio
 
 # PyCharm
 
@@ -137,46 +143,50 @@ $ sudo yum install code
 - https://www.jetbrains.com/pycharm/download/#section=linux
 
 **Install**
-```
-$ sudo tar -xvzf pycharm-community-2021.3.2.tar.gz -C /opt
+
+```bash
+sudo tar -xvzf pycharm-community-2021.3.2.tar.gz -C /opt
+sudo ln -sf /opt/pycharm-community-2021.3.2/bin/pycharm.sh /usr/local/bin/pycharm
 ```
 
 **pycharm.desktop**
+
 ```bash
-# cat << EOF > /usr/share/applications/pycharm.desktop
+sudo tee /usr/share/applications/pycharm.desktop > /dev/null << 'EOF'
 [Desktop Entry]
 Name=PyCharm
-Comment=PyCharm 2121.3.2 (Community Edition)
+Comment=PyCharm 2021.3.2 (Community Edition)
 GenericName=Python Tool
 Exec=/usr/local/bin/pycharm
 Icon=/opt/pycharm-community-2021.3.2/bin/pycharm.png
 Type=Application
 StartupNotify=true
 EOF
-
-$ sudo ln -sf /opt/pycharm-community-2021.3.2/bin/pycharm.sh /usr/local/bin/pycharm
-
 ```
-
 
 # Eclipse IDE for Java Developers
 
-**Download(packages)**
+**Download (packages)**
 
 - https://www.eclipse.org/downloads/packages/
 
 **Install**
+
 ```bash
-$ sudo tar -xzvf eclipse-java-2021-12-R-linux-gtk-x86_64.tar.gz -C /opt/
-$ sudo mv /opt/eclipse /opt/eclipse-java
+sudo tar -xzvf eclipse-java-2021-12-R-linux-gtk-x86_64.tar.gz -C /opt/
+sudo mv /opt/eclipse /opt/eclipse-java
 ```
+
 **Linking the Eclipse executable**
+
 ```bash
-$ sudo ln -sf /opt/eclipse-java/eclipse /usr/bin/eclipse-java
+sudo ln -sf /opt/eclipse-java/eclipse /usr/bin/eclipse-java
 ```
+
 **eclipse-java.desktop**
-```bash (root)
-$ cat << EOF > /usr/share/applications/eclipse-java.desktop
+
+```bash
+sudo tee /usr/share/applications/eclipse-java.desktop > /dev/null << 'EOF'
 [Desktop Entry]
 Encoding=UTF-8
 Name=Eclipse IDE Java
@@ -185,48 +195,51 @@ Exec=/usr/bin/eclipse-java
 Icon=/opt/eclipse-java/icon.xpm
 Categories=Application;Development;Java;IDE
 Type=Application
-Terminal=0
+Terminal=false
 EOF
 ```
 
-
 # Eclipse IDE for C++ Developers
 
-**Download(packages)**
+**Download (packages)**
 
 - https://www.eclipse.org/downloads/packages/
 
 **Install**
+
 ```bash
-$ sudo tar -xzvf eclipse-cpp-2021-12-R-linux-gtk-x86_64.tar.gz -C /opt/
-$ sudo mv /opt/eclipse /opt/eclipse-cpp
+sudo tar -xzvf eclipse-cpp-2021-12-R-linux-gtk-x86_64.tar.gz -C /opt/
+sudo mv /opt/eclipse /opt/eclipse-cpp
 ```
+
 **Linking the Eclipse executable**
+
 ```bash
-$ sudo ln -sf /opt/eclipse-cpp/eclipse /usr/bin/eclipse-cpp
+sudo ln -sf /opt/eclipse-cpp/eclipse /usr/bin/eclipse-cpp
 ```
+
 **eclipse-cpp.desktop**
+
 ```bash
+sudo cp ~/Developer/github/learning.wiki/arquivos/eclipse-c++.png /opt/eclipse-cpp/
 
-$ sudo cp ~/Developer/github/learning.wiki/arquivos/eclipse-c++.png /opt/eclipse-cpp/
-
-$ cat << EOF > /usr/share/applications/eclipse-cpp.desktop
+sudo tee /usr/share/applications/eclipse-cpp.desktop > /dev/null << 'EOF'
 [Desktop Entry]
 Encoding=UTF-8
-Name=Eclipse c++
-Comment=Eclipse IDE for c++ Developers
+Name=Eclipse C++
+Comment=Eclipse IDE for C++ Developers
 Exec=/usr/bin/eclipse-cpp
 Icon=/opt/eclipse-cpp/eclipse-c++.png
-Categories=Application;Development;Java;IDE
+Categories=Application;Development;IDE
 Type=Application
-Terminal=0
+Terminal=false
 EOF
 ```
 
-# c++
+# C++
 
 **MySQL Connector**
-```bash
-$ sudo apt install libmsqlcppconn-dev
-```
 
+```bash
+sudo apt install libmysqlcppconn-dev
+```
