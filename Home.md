@@ -28,16 +28,23 @@
 - [SGDB](https://github.com/marcuswlima/learning/wiki/SGDB)
 
 
-# Constrole VM
+# Máqinas 
 
-## Criados
+## Hosts
 
-| VM  | SO | host | IP | acesso ssh |
+|hostname | S.O. | IP | ssh
+| :---: | :------:| :------: | :------: | 
+|161030A | Fedora44 | 192.168.0.20 | ssh 246417A -l marcuswlima
+|246417A | Windows 11 | 10.250.62.26 | -
+
+## Virtuais
+
+| VM  | S.O. | host | IP | acesso ssh |
 | :---: | :------:| :------: | :------: |  :------: |
 |audi | Ubuntu26 | 246417A | 10.250.62.26 | ssh audi -l marcuswlima
 
 
-## Ordem Criação
+### Ordem Criação
 
 | # | Fabricante |
 |---|------------|
