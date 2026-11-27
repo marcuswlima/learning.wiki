@@ -87,7 +87,7 @@ CONNMGR add -folder transacional
 CONNMGR add -folder transacional/producao
 CONNMGR add -folder transacional/desenv
 
-CONNMGR import Developer/TJPA/marcuswilliam/OracleSQLDeveloper/connections.json
+CONNMGR import $M_TJPA_MARCUS/OracleSQLDeveloper/connections.json
 CONNMGR import connections.json
 
 CONNMGR move -CONN "dw-db-dsv dw apoio" dw/desenv
