@@ -15,7 +15,10 @@
    1. [pathogen.vim](Workstation-Linux#pathogenvim-plugin-manager)
    1. [NERDTree](Workstation-Linux#the-nerdtree-plugin)
 1. [Java 11](Developer-tools#oracle-java)
-1. [SQLcl](Database-Tools#sqlcl)
+1. Oracle
+   1. [SQLcl](Database-Tools#sqlcl)
+   1. [Oracle19c]
+   1. [Oracle24i]
 
 # Links
 
