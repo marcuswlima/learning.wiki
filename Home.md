@@ -17,8 +17,8 @@
 1. [Java 11](Developer-tools#oracle-java)
 1. Oracle
    1. [SQLcl](Database-Tools#sqlcl)
-   1. [Oracle19c]
-   1. [Oracle24i]
+   1. Oracle19c
+   1. Oracle23i
 
 # Links
 
