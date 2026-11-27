@@ -18,7 +18,7 @@
 1. Oracle
    1. [SQLcl](Database-Tools#sqlcl)
    1. Oracle19c
-   1. Oracle23i
+   1. Oracle23ai
 
 # Links
 
