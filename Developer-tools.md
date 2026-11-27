@@ -14,13 +14,9 @@ sudo apt-get install openjdk-8-jdk
 
 ## Oracle Java
 
-<<<<<<< HEAD
-=======
 ### Download
 
->>>>>>> c1e16db (docs(Developer-tools): detalha instalação do Oracle Java por distro)
 - https://www.oracle.com/java/technologies/downloads/
-
 
 ### Ubuntu 26
 
@@ -47,28 +43,21 @@ sudo rpm -ivh jdk-11.0*
 sudo dpkg -i jdk*
 ```
 
-<<<<<<< HEAD
-## `update-alternatives`
-=======
 ### /etc/profile.d/java.sh
 
 ```bash
-#Criar
+## Criar
 sudo vi /etc/profile.d/java.sh
 
-#Conteúdo
+## Conteúdo
 export JAVA_HOME=/opt/java/jdk-xx.x.xx
 export PATH=$JAVA_HOME/bin:$PATH
 
-#Privilégio
+## Privilégio
 sudo chmod +x /etc/profile.d/java.sh
 ```
 
-
-
-
-## `update-alternatives` 
->>>>>>> c1e16db (docs(Developer-tools): detalha instalação do Oracle Java por distro)
+## `update-alternatives`
 
 ```bash
 ## JDK 11
