@@ -60,22 +60,12 @@ sudo chmod +x /etc/profile.d/java.sh
 ## `update-alternatives`
 
 ```bash
-## JDK 11
-sudo update-alternatives --install /usr/bin/java  java  /usr/lib/jvm/jdk-11/bin/java  2
-sudo update-alternatives --install /usr/bin/javac javac /usr/lib/jvm/jdk-11/bin/javac 2
+sudo update-alternatives --install /usr/bin/java java /opt/java/jdk-xx.x.xx/bin/java 1100
 
-## JDK 17
-sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk-17.0.2/bin/java 20
+sudo update-alternatives --install /usr/bin/javac javac /opt/java/jdk-xx.x.xx/bin/javac 1100
 
 ## escolher a versão padrão
 sudo update-alternatives --config java
-```
-
-## `JAVA_HOME` em `~/.bash_profile`
-
-```bash
-export JAVA_HOME=/usr/lib/jvm/jdk-17.0.16-oracle-x64
-export PATH=$JAVA_HOME/bin:$PATH
 ```
 
 # PowerShell
