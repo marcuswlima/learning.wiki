@@ -26,34 +26,6 @@ sudo cp ~/Developer/github/learning.wiki/arquivos/sqlcl.jpg /opt/sqlcl/
 sudo chmod -R a+rX /opt/sqlcl
 ```
 
-## `/etc/profile.d/sqlcl.sh` (environment)
-
-### Criar arquivo
-```bash
-sudo vim /etc/profile.d/sqlcl.sh
-```
-
-### Conteúdo
-```bash
-#!/bin/bash
-export SQLCL_HOME=/opt/sqlcl
-export LIB_DIR=$SQLCL_HOME/lib
-export CLASSPATH=$LIB_DIR/*
-export MAIN_CLASS=oracle.dbtools.raptor.scriptrunner.cmdline.SqlCli
-export SQLPATH=
-```
-
-### Tornar Executável
-```bash
-sudo chmod +x /etc/profile.d/sqlcl.sh
-```
-
-### Efetivar
-```bash
-source /etc/profile.d/sqlcl.sh
-```
-
-
 ## `/usr/local/bin/sql` (wrapper)
 
 ### Criar arquivo
@@ -65,7 +37,13 @@ sudo vim /usr/local/bin/sql
 ### Conteúdo
 ```bash
 #!/bin/bash
-/opt/sqlcl/bin/sql "$@"
+export SQLCL_HOME=/opt/sqlcl
+export LIB_DIR=$SQLCL_HOME/lib
+export CLASSPATH=$LIB_DIR/*
+export MAIN_CLASS=oracle.dbtools.raptor.scriptrunner.cmdline.SqlCli
+export SQLPATH=
+
+$SQLCL_HOME/bin/sql "$@"
 ```
 
 ### Tornar Executável

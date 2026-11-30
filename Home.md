@@ -41,7 +41,7 @@
 | VM | S.O. | host | IP | acesso ssh |
 | :---: | :---: | :---: | :---: | :---: |
 | audi | Ubuntu 26 | 246417A | 10.250.62.26 | `ssh audi -l marcuswlima` |
-| chevrotel | Oracle Linux 10 | 246417A | 10.250.62.61 | `ssh chevrolet -l marcuswilliam` |
+| chevrolet | Oracle Linux 10 | 246417A | 10.250.62.61 | `ssh chevrolet -l marcuswilliam` |
 
 ### Ordem de criação
 
