@@ -12,6 +12,8 @@ sudo apt-get install openssh-server net-tools
 
 ## dnf
 sudo dnf install openssh openssh-server
+
+## Acionar
 sudo systemctl start sshd
 sudo systemctl enable sshd
 

@@ -34,13 +34,14 @@
 | hostname | S.O. | IP | ssh |
 | :---: | :---: | :---: | :---: |
 | 161030A | Fedora 44 | 192.168.0.20 | `ssh 246417A -l marcuswlima` |
-| 246417A | Windows 11 | 10.250.62.26 | - |
+| 246417A | Windows 11 | 10.250.62.66 | - |
 
 ## Virtuais
 
 | VM | S.O. | host | IP | acesso ssh |
 | :---: | :---: | :---: | :---: | :---: |
 | audi | Ubuntu 26 | 246417A | 10.250.62.26 | `ssh audi -l marcuswlima` |
+| chevrotel | Oracle Linux 10 | 246417A | 10.250.62.61 | `ssh audi -l marcuswlima` |
 
 ### Ordem de criação
 
