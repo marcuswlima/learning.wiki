@@ -1,3 +1,28 @@
+# open-ssh
+
+- Projeto: https://www.openssh.com
+
+**Install**
+
+```bash
+## apt-get
+sudo apt-get update
+sudo apt-get install openssh-server net-tools
+
+
+## dnf
+sudo dnf install openssh openssh-server
+sudo systemctl start sshd
+sudo systemctl enable sshd
+
+```
+
+**Start**
+
+```bash
+sudo service ssh start
+```
+
 # Google Chrome
 
 ```bash
@@ -9,23 +34,6 @@ sudo dnf install google-chrome-stable
 ## apt
 wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
 sudo dpkg -i google-chrome-stable_current_amd64.deb
-```
-
-# open-ssh
-
-- Projeto: https://www.openssh.com
-
-**Install**
-
-```bash
-sudo apt-get update
-sudo apt-get install openssh-server net-tools
-```
-
-**Start**
-
-```bash
-sudo service ssh start
 ```
 
 # Git
