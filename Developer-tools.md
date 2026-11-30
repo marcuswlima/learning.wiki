@@ -18,9 +18,7 @@ sudo apt-get install openjdk-8-jdk
 
 - https://www.oracle.com/java/technologies/downloads/
 
-### Ubuntu 26
-
-- x64 Compressed Archive
+### x64 Compressed Archive
 
 ```bash
 ## Criar pasta
@@ -31,9 +29,7 @@ cd /opt/java
 sudo tar -xzf ~/Downloads/jdk-xx.x.xx_linux-x64_bin.tar.gz
 ```
 
-### Fedora
-
-- x64 RPM Package
+### x64 RPM Package
 
 ```bash
 ## rpm
